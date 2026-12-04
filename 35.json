@@ -130,9 +130,9 @@
     ]
   },
   "announcementcenter": {
-    "hash": "sha256-OoSU4/dWG8x5d6dSICvnKinqNb4KXJtbmV8q7wI+m7w=",
-    "url": "https://github.com/nextcloud-releases/announcementcenter/releases/download/v7.5.1/announcementcenter-v7.5.1.tar.gz",
-    "version": "7.5.1",
+    "hash": "sha256-/kbznqtaQbfT0OfHqBk2koahboNcn4A05TTzj12FgI0=",
+    "url": "https://github.com/nextcloud-releases/announcementcenter/releases/download/v7.5.2/announcementcenter-v7.5.2.tar.gz",
+    "version": "7.5.2",
     "description": "Announce your maintenance window 🎛️, introduce a new colleague 👤 or make sure everyone knows about the big event next month 📅\n\n🖌️ Markdown support\n\n📑 Comments including @-mentions\n\n👪 Group permissions\n\n⭕ Dashboard integration\n\n⚡ Activities integration\n\n🔔 Notifications integration",
     "homepage": "https://github.com/nextcloud/announcementcenter",
     "licenses": [
@@ -280,9 +280,9 @@
     ]
   },
   "astrolabe": {
-    "hash": "sha256-58JfbmG/vfPFkB1iKkeut3UCdt8BjWyfgc62AqL/Sco=",
-    "url": "https://github.com/cbcoutinho/astrolabe/releases/download/v0.56.1/astrolabe-0.56.1.tar.gz",
-    "version": "0.56.1",
+    "hash": "sha256-qY5IGqTtUbYZyQx/G2QNGqFrSmkNhg46ibYGp3Z5960=",
+    "url": "https://github.com/cbcoutinho/astrolabe/releases/download/v0.56.2/astrolabe-0.56.2.tar.gz",
+    "version": "0.56.2",
     "description": "# Astrolabe - Semantic Search for Nextcloud\n\nFind your content by meaning, not just keywords. Astrolabe brings AI-powered semantic search to your Nextcloud, helping you discover documents, notes, calendar events, and files through natural language.\n\n## Features\n\n- **Semantic Search**: Search across Notes, Files, Calendar, Deck, and more using natural language queries\n- **Unified Search Integration**: Results appear in Nextcloud's global search bar alongside traditional results\n- **Background Indexing**: Your content is automatically indexed for instant semantic search\n- **Vector Visualization**: Explore your content in an interactive 2D visualization showing semantic relationships\n- **Hybrid Search**: Combines semantic understanding with keyword matching for best results\n\n## How It Works\n\nAstrolabe connects to a semantic search service that understands the meaning of your content. Instead of exact keyword matches, you can search for concepts - ask \"meeting notes from last week\" or \"recipes with chicken\" and find relevant documents even if they don't contain those exact words.\n\n## Getting Started\n\n1. Install and enable the app\n2. Grant background access to allow indexing of your content\n3. Start searching with natural language in Nextcloud's search bar\n\nSee [documentation](https://github.com/cbcoutinho/astrolabe) for configuration details.",
     "homepage": "",
     "licenses": [
@@ -420,10 +420,10 @@
     ]
   },
   "azure_theme": {
-    "hash": "sha256-GZCFmGXwMiaHELA8YuQbX9ccOe7D3KBku6Q25c3skJI=",
-    "url": "https://github.com/Azure-Informatique/nextcloud-azure-theme/releases/download/v1.1.5/azure_theme-1.1.5.tar.gz",
-    "version": "1.1.5",
-    "description": "**Azure Theme gives Nextcloud a clean, modern look by Azure Informatique: light, dark, or matching the device's light or dark setting.**\n\nThe theme is active for everyone by default and follows the device's light or dark setting. Each user can choose another variant or turn it off; turning it off brings back their own Nextcloud appearance settings, which the theme never changes.\n\n### What Azure Theme does\n\n- **System default, Light and Dark** – Azure Light and Azure Dark, plus a System default option that matches the device's light or dark setting and follows it when it changes. Users choose under *Personal settings → Appearance and accessibility*, and the choice follows them on every device.\n- **The whole interface** – restyled navigation, header menus, dialogs, sidebars, search, settings pages, profile pages and the app store.\n- **Your everyday apps** – tailored layouts for Files, Photos, Dashboard, Activity, Calendar, Contacts, Deck, Notes, Tasks, Talk, Teams, Text, Mail, Office and Cospend.\n- **Login page** – the sign-in page uses the Azure look for every visitor. Administrators can switch this off under *Personal settings → Appearance and accessibility*.\n- **App menu entry** – administrators can hide the Azure Theme icon from the app menu; everyone still picks a variant in *Appearance and accessibility*.\n- **Fast** – no slower than Nextcloud without the theme: each page loads only the styles it needs, with no costly selectors or animations.\n- **Accessibility kept** – the OpenDyslexic font stays on for users who chose it.\n- **Your language** – available in English and French.\n\n### Privacy\n\nThe theme runs fully inside your Nextcloud and loads nothing from outside services. For each user it stores the chosen variant, which is included when the user exports their account with Nextcloud's account migration. For the whole instance it stores whether the login page uses the Azure look and whether the app appears in the app menu, which hold no personal data. Disabling the app keeps these settings; `occ azure_theme:purge-settings --force` erases them before you remove the app.\n\n### Requirements\n\n- Nextcloud 34, 35 or 36.\n- No background jobs, email server or extra apps are needed.",
+    "hash": "sha256-jWqg2Klsm5QOuZIn0nYAINVOc2twMgE+X/qMvXkwTHA=",
+    "url": "https://github.com/Azure-Informatique/nextcloud-azure-theme/releases/download/v2.0.2/azure_theme-2.0.2.tar.gz",
+    "version": "2.0.2",
+    "description": "**Azure Theme gives Nextcloud a clean, modern look by Azure Informatique: light, dark, or matching the device's light or dark setting.**\n\nVersion 2.0 brings a new frame, a redesigned login page and one consistent design system across the apps.\n\nThe theme is active for everyone by default and follows the device's light or dark setting. Each user can choose another variant or turn it off; turning it off brings back their own Nextcloud appearance settings, which the theme never changes.\n\n### What Azure Theme does\n\n- **System default, Light and Dark** – a System default option follows the device and its changes. Users choose under *Personal settings → Appearance and accessibility*, and the choice follows them on every device.\n- **A brand frame** – the header and the app navigation sit in the deep blue of the Azure Informatique brand, in light and in dark.\n- **The whole interface** – navigation, menus, dialogs, sidebars, search, settings and profile pages, app store, public shares, forms and appointments.\n- **Your everyday apps** – reworked layouts for Files, Photos, Dashboard, Activity, Calendar, Contacts, Deck, Notes, Tasks, Talk, Mail, Collectives and more, built on shared components so they look and behave alike.\n- **Login page** – a redesigned sign-in page for every visitor. Administrators can switch it off under *Personal settings → Appearance and accessibility*.\n- **Made for touch** – 44 px targets on any touch screen, tablets included.\n- **Light on the wire** – each page loads only the styles it needs; the delivered CSS dropped from 6.74 MB to 2.49 MB.\n- **Accessibility kept** – WCAG AA contrasts and visible keyboard focus; Nextcloud's high-contrast themes and the OpenDyslexic font keep working.\n- **Your language** – English and French.\n\n### Upgrading from 1.x\n\nNothing to do. The \"Azure Theme\" entry of the app menu and its presentation page are gone: the old address redirects to *Appearance and accessibility*. Each user's chosen variant is kept.\n\n### Privacy\n\nThe theme loads nothing from outside services. For each user it stores the chosen variant, included in Nextcloud's account migration; for the whole instance, whether the login page uses the Azure look (no personal data). `occ azure_theme:purge-settings --force` erases these settings before you remove the app.\n\n### Requirements\n\n- Nextcloud 34, 35 or 36 (verified on 34 and 35).\n- No background jobs, email server or extra apps needed.",
     "homepage": "https://github.com/Azure-Informatique/nextcloud-azure-theme",
     "licenses": [
       "AGPL-3.0-or-later"
@@ -519,6 +519,16 @@
       "AGPL-3.0-or-later"
     ]
   },
+  "brsprechstundenbuch": {
+    "hash": "sha256-mcPHE20TVc9olRVLgtUjvChbo8Xm/+HwuOqLRXt9ogU=",
+    "url": "https://github.com/Filzmann/nextcloud-brsprechstundenbuch/releases/download/v0.1.2/brsprechstundenbuch-store-v0.1.2-signed.tar.gz",
+    "version": "0.1.2",
+    "description": "Documents works-council consultation hours centrally and traceably.\n\n**Features**\n- Record handled concerns per configurable area (sender/participants, short content, action taken, filing digital or analog)\n- Mark important entries and link individual cases\n- Provide consultation reports for the minutes of the following meeting\n\nServer-side permissions (app-locally selected council group), council data retention by deadline. Open app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "homepage": "https://github.com/Filzmann/flz-full-suite",
+    "licenses": [
+      "agpl"
+    ]
+  },
   "budget": {
     "hash": "sha256-VqnDNPZkVrmt8K+4osmNFGMkuJ07/H1i4C1CkT+9eQ4=",
     "url": "https://github.com/otherworld-dev/Budget/releases/download/v3.4.0/budget.tar.gz",
@@ -537,6 +547,16 @@
     "homepage": "https://nextcloud.software-by-design.de",
     "licenses": [
       "AGPL-3.0-or-later"
+    ]
+  },
+  "bulktransfer": {
+    "hash": "sha256-0Aa4mPcLWYBTMMZzf6bl5fsAHAJxVgh5A6Fd74qU77w=",
+    "url": "https://github.com/maliviu/bulktransfer/releases/download/v1.0.0/bulktransfer.tar.gz",
+    "version": "1.0.0",
+    "description": "Bulk Transfer copies or moves large amounts of files between any two locations a user can access\n(their own files, group folders, shares, external storage) as a background job instead of inside a web request.\n\n* **Runs in the background**: closing the browser does not stop the transfer.\n* **Speed limit** per transfer, adjustable while it runs, plus an optional global cap set by the admin.\n* **Progress**: files, bytes, current file, speed and time remaining.\n* **Pause, resume and cancel** at any time.\n* **Survives interruptions**: after a crash, reboot or maintenance window the transfer continues where it stopped.\n* **Safe moves**: every file is copied and checked (size, and optionally a content checksum) before the original is deleted.\n* **Conflict handling**: skip identical files and replace different ones, keep both, or never touch existing files.\n* **Re-index** folders so files added outside Nextcloud (FTP, directly on the server) show up.\n* Uses Nextcloud's own file layer, so permissions, quotas, encryption and access control rules apply.\n\nTransfers are processed by Nextcloud's background jobs, which must run via system cron. For faster processing an optional\ndedicated worker (`occ bulktransfer:worker`) can be run as a service. See the [README](https://github.com/maliviu/bulktransfer#readme) for details.",
+    "homepage": "https://github.com/maliviu/bulktransfer",
+    "licenses": [
+      "agpl"
     ]
   },
   "cad_viewer": {
@@ -680,9 +700,9 @@
     ]
   },
   "chat_archive": {
-    "hash": "sha256-FdLQorTGfIcn2vIQnBCPEjoVWz8OJQBLT50iL3Tn4yM=",
-    "url": "https://github.com/amsys/chat_archive/releases/download/v0.2.2/chat_archive-v0.2.2.tar.gz",
-    "version": "0.2.2",
+    "hash": "sha256-5QedVQmhbf0PWE1YpB87NZhbAh3Wp3UPmyPMqJZ1+XA=",
+    "url": "https://github.com/amsys/chat_archive/releases/download/v0.2.3/chat_archive-v0.2.3.tar.gz",
+    "version": "0.2.3",
     "description": "Chat Archive turns the WhatsApp backup of your phone into a private, searchable archive on your own Nextcloud: every chat, every message and every call, with the photos, videos, voice notes and documents that came with them.\n\n**How it works**\n\nWhatsApp writes an end-to-end encrypted backup on your phone. The Nextcloud mobile app uploads that backup and the media files to a folder in your Nextcloud. You give Chat Archive the folder and the 64-digit key of the backup. From then on it imports each new backup by itself. Nothing leaves your server.\n\n**What you get**\n\n- **Your chats, as you know them**: private chats and groups with messages, captions, calls and media, newest first.\n- **Search across all chats** at one time, with filters for the chat, the sender, the type and the date. Find that address, invoice or photo from three years ago.\n- **Every photo, document or link in one list**, from all chats.\n- **The call history**, with duration and result.\n- **Names, not numbers**: contact names come from your Nextcloud address books.\n- **Files you can move**: the archive points at each file by its Nextcloud file id. Move or rename a file anywhere in your storage, and the chat still opens it.\n- **A record of what changed**: a message that was deleted or edited on the phone stays in the archive, with a mark.\n- **Nextcloud search**: the search box of Nextcloud finds your messages too. The Full text search app is optional and gives ranked results.\n- **MCP support for AI agents**: through the Context Agent MCP server, an AI agent such as Claude Code can search your chats with the same filters and open the photos and documents of a result. Ask \"what did we agree about the invoice in March?\" and the agent finds the messages on your server.\n- **WhatsApp and WhatsApp Business** side by side, each as its own source.\n\n**What it is not**\n\nChat Archive is not a WhatsApp client. It does not send messages. An administrator can allow an optional, read-only live sync through a WAHA server, which brings in new messages between two backups. Live sync uses an unofficial connection to WhatsApp and has a risk for your number: read the user guide first.\n\n**Requirements**\n\nA working Nextcloud background job (cron). On the phone: WhatsApp with end-to-end encrypted backup and a 64-digit key, and the Nextcloud mobile app with auto upload.\n\nThe [user guide](https://github.com/amsys/chat_archive/blob/main/docs/USER-GUIDE.md) gives each step. This is a beta release.",
     "homepage": "https://github.com/amsys/chat_archive",
     "licenses": [
@@ -840,9 +860,9 @@
     ]
   },
   "contractmanager": {
-    "hash": "sha256-RokKDpmyWpu1ubaWfVfS+V0rj8+jzSlMdrYcfmdjRU8=",
-    "url": "https://github.com/cpcMomentum/contractmanager/releases/download/v1.14.1/contractmanager-v1.14.1.tar.gz",
-    "version": "1.14.1",
+    "hash": "sha256-v/SANk4gTjM7RvyaP1H9/2ex8DfcjYx2yPgrWQ02YLw=",
+    "url": "https://github.com/cpcMomentum/contractmanager/releases/download/v1.15.0/contractmanager-v1.15.0.tar.gz",
+    "version": "1.15.0",
     "description": "# VertragsWerk\n\nVerwalten Sie Ihre Verträge zentral in Nextcloud:\n\n- **Vertragsübersicht** mit allen wichtigen Daten\n- **Automatische Erinnerungen** vor Kündigungsfristen\n- **Kategorien** zur Organisation\n- **Archiv** für beendete Verträge\n- **Dateianhänge** aus Nextcloud Files\n\nBehalten Sie den Überblick über Laufzeiten, Kosten und Kündigungsfristen.\n\n## WerkPlus (optional)\n\nVertragsWerk ist kostenlos und Open Source (AGPL-3.0-or-later).\nDamit die Werk-Apps gepflegt bleiben, gibt es WerkPlus: Zusatzfunktionen in allen\nWerk-Apps. Alle bisherigen Funktionen von VertragsWerk sind ohne Lizenz nutzbar.\nUnter Verwaltung › WerkPlus lässt sich WerkPlus 30 Tage kostenlos testen.\nEin Schlüssel gilt für alle Werk-Apps einer Nextcloud. Welche Funktionen WerkPlus in VertragsWerk freischaltet, steht auf https://werkwolke.de/funktionen#vertragswerk.\n\nOhne Lizenzschlüssel nimmt die App erst Kontakt zu unserem Server auf, wenn Sie den\nTestzeitraum starten. Übertragen werden dann eine aus der Nextcloud abgeleitete Kennung\nund die Versionen der aktivierten Werk-Apps, mit Schlüssel zusätzlich der Lizenzschlüssel.\nKeine Verträge, keine Vertragspartner, keine Personendaten, keine Nextcloud-Benutzer- oder\nDatei-IDs. Ist der Server nicht erreichbar, arbeitet VertragsWerk normal weiter.",
     "homepage": "",
     "licenses": [
@@ -897,6 +917,16 @@
     "homepage": "",
     "licenses": [
       "AGPL-3.0-or-later"
+    ]
+  },
+  "crewledger": {
+    "hash": "sha256-cQhXrvOYxQicPNnL0+d5tquiNfK299tDNKA9VsD1IV8=",
+    "url": "https://github.com/jnovgrod/crewledger/releases/download/v0.1.2/crewledger-0.1.2.tar.gz",
+    "version": "0.1.2",
+    "description": "CrewLedger tracks crew hours against jobs for small fabrication, machining and field-service shops.\n\n- Phone time entry by each worker or by a foreman for a whole crew\n- Job, quote and overhead codes, with work location recorded on every hour\n- Approvals, pay-period close and payroll spreadsheet export\n- Office page for companies, people and jobs",
+    "homepage": "https://github.com/jnovgrod/crewledger",
+    "licenses": [
+      "agpl"
     ]
   },
   "cristal": {
@@ -1400,9 +1430,9 @@
     ]
   },
   "eurooffice": {
-    "hash": "sha256-EqDLQWlL354pqZ1WkGnRXMcRv1QpDviuJNS2aM7quf0=",
-    "url": "https://github.com/nextcloud-releases/eurooffice/releases/download/v11.0.6/eurooffice-v11.0.6.tar.gz",
-    "version": "11.0.6",
+    "hash": "sha256-MJ6M0fC2BAqHp5V+qXJ1fMZ7ptT5Lxbo9teRnFb7M20=",
+    "url": "https://github.com/nextcloud-releases/eurooffice/releases/download/v11.0.7/eurooffice-v11.0.7.tar.gz",
+    "version": "11.0.7",
     "description": "The Nextcloud Office app for Nextcloud brings powerful document editing and collaboration tools directly to your Nextcloud environment. With this integration, you can seamlessly create, edit, and co-author text documents, spreadsheets, presentations, and PDFs, as well as build and fill out PDF forms.\n\nCollaborate with your team in real time, make use of Track Changes, version history, comments, integrated chat, and more. Work together on files with federated cloud sharing. Flexible access permissions allow you to control who can view, edit, or comment, ensuring secure role-based collaboration tailored to your needs. Documents can also be protected with watermarks, password settings, and encryption for added security.\n\nThe app offers support for over 50 file formats, including DOCX, XLSX, PPTX, PDF, RTF, TXT, CSV, ODT, ODS, ODP, EPUB, FB2, HTML, HWP, HWPX, Pages, Numbers, Keynote, etc. Seamless desktop and mobile app integration means you'll have access to your Nextcloud files wherever you go.\n\nFurthermore, you can seamlessly connect any AI assistant, including local ones, directly to the editors to work faster and more efficient. This allows you to leverage various AI models for tasks like chatbot interactions, translations, OCR, and more.\n\nWhether you’re working with internal teams or external collaborators, the Nextcloud Office app for Nextcloud enhances productivity, simplifies workflows, and ensures your files remain secure.",
     "homepage": "https://nextcloud.com/office/",
     "licenses": [
@@ -1479,6 +1509,16 @@
       "agpl"
     ]
   },
+  "familytable": {
+    "hash": "sha256-fXyCYxxr/FXi/zVFz5dS9dX6MgwbQpB+tvjibCQrF1A=",
+    "url": "https://github.com/holger-dev/nc_familytable/releases/download/v0.7.0/familytable-v0.7.0.tar.gz",
+    "version": "0.7.0",
+    "description": "Familytable is a shared weekly meal plan for families.\n\n- **Vote:** everyone suggests dishes (free text or recipes from the Cookbook app) and votes with 👍.\n- **Decide:** until a deadline in the previous week everyone can join in, afterwards the parents decide – one by one or with \"take the leaders\".\n- **Shop:** the ingredients of the chosen recipes land on the shopping list as suggestions: need it, partly have it, or have it.\n- **Shopping list** with quantities, partial amounts (\"need 1 l, have 0.5 l\"), units that merge automatically (500 ml + 1 l = 1.5 l), quick-add tiles with icons, autocomplete and \"often bought\".\n- **Members in the app:** add Nextcloud accounts as parents or children, no group needed. Several families (patchwork) are supported.\n- **Recipes** are read directly from the Cookbook folder.\n- **JSON API** with app passwords (Login Flow v2) for mobile apps, e.g. the Familytable iOS app with an iPad kitchen display mode.\n\nFamilytable has no public pages: everything needs a Nextcloud login. The user interface is currently in German.",
+    "homepage": "https://github.com/holger-dev/nc_familytable",
+    "licenses": [
+      "agpl"
+    ]
+  },
   "file_checksum_search": {
     "hash": "sha256-OrnWrsPvsMCSSIVHm3n5xsOOwUgifUWR2ttcEk5dDJg=",
     "url": "https://github.com/metaworx/file_checksum_search/releases/download/v0.31.0/file_checksum_search-0.31.0.tar.gz",
@@ -1520,10 +1560,10 @@
     ]
   },
   "files_activitymonitor": {
-    "hash": "sha256-Iq+oN3P9G2b3gyHa75N2D4wm5oPynXyDC4/PbRzWjrc=",
-    "url": "https://gitlab.com/api/v4/projects/75273522/packages/generic/files_activitymonitor/1.2.0-signed/files_activitymonitor-1.2.0.tar.gz",
-    "version": "1.2.0",
-    "description": "File Activity Monitor provides administrators with a search interface to track user actions on files in Nextcloud.\n\n**Requirement:** the Activity app must be enabled. This app searches the records written by Nextcloud's built-in Activity app; without it there is nothing to search and every query returns an error. Activity ships with Nextcloud and is enabled by default.\n\n**Use Cases:**\n- Troubleshoot broken file synchronization caused by removed shares\n- Identify who deleted or moved important files or folders\n- Investigate sync conflicts and permission issues\n- Track accidental deletions before they impact the team\n- Audit file access and modifications for compliance\n\n**Features:**\n- Search activities by user, filename, action type, and date range\n- User autocomplete for easy selection\n- Support for multiple activity types (modified, deleted, shared, etc.)\n- Admin-only access for security\n\n**Security:**\nThis application requires administrator privileges and should only be accessible to trusted administrators as it provides access to all user file activities.",
+    "hash": "sha256-pkfVfaLhIdcoZD5fdQyZos3ZfroOffuKNdxmXnLWqYY=",
+    "url": "https://gitlab.com/api/v4/projects/75273522/packages/generic/files_activitymonitor/1.3.0-signed/files_activitymonitor-1.3.0.tar.gz",
+    "version": "1.3.0",
+    "description": "File Activity Monitor provides administrators with a search interface to track user actions on files in Nextcloud.\n\n**Requirement:** the Activity app must be enabled. This app searches the records written by Nextcloud's built-in Activity app; without it there is nothing to search and every query returns an error. Activity ships with Nextcloud and is enabled by default.\n\n**Use Cases:**\n- Troubleshoot broken file synchronization caused by removed shares\n- Identify who deleted or moved important files or folders\n- Investigate sync conflicts and permission issues\n- Track accidental deletions before they impact the team\n- Audit file access and modifications for compliance\n\n**Features:**\n- Search activities by user, filename, action type, and date range\n- User autocomplete for easy selection\n- Support for multiple activity types (modified, deleted, shared, etc.)\n- Parent folders: a search by file name also shows who unshared, moved, renamed or deleted the folders that contain the files found\n- Share recipients: every share and unshare names the user, group, team or public link it concerns\n- File history: follow one file or folder through renames, moves, deletion and restore\n- Admin-only access for security\n\n**Security:**\nThis application requires administrator privileges and should only be accessible to trusted administrators as it provides access to all user file activities.",
     "homepage": "https://gitlab.com/Ezeo/files_activitymonitor",
     "licenses": [
       "agpl"
@@ -1710,9 +1750,9 @@
     ]
   },
   "files_set_target": {
-    "hash": "sha256-KDqjBrfEIqZCneLaieMteYe3Mj8mFcfKT9cICppDHfQ=",
-    "url": "https://github.com/amsys/files_set_target/releases/download/v1.1.0/files_set_target-v1.1.0.tar.gz",
-    "version": "1.1.0",
+    "hash": "sha256-Din51NO5L+/kO4nxgQy++HiBnD6pJi96xNrz/rmGKd4=",
+    "url": "https://github.com/amsys/files_set_target/releases/download/v1.1.1/files_set_target-v1.1.1.tar.gz",
+    "version": "1.1.1",
     "description": "Share Target adds one field to the sharing sidebar: the path the share gets\nin the account of the recipient.\n\nNextcloud puts every incoming share in the share folder of the recipient,\nunder the name of the file or folder. This app lets the sharer pick the path\ninstead. A folder `Docs` sent to `Work/Client Files` shows as `Client Files`\ninside `Work`.\n\n- The field shows for account shares and for group shares.\n- An administrator decides who may use it: everybody, or a list of accounts\n  and groups.\n- The app can make the parent folder in the account of the recipient, and\n  remove it again when the share goes and the folder is empty. Both switches\n  are off by default.\n- Every path passes the same check in the browser and on the server: no\n  traversal, no reserved name, no control character, no empty segment.\n- The recipient gets a notification that names the new path.",
     "homepage": "",
     "licenses": [
@@ -1840,30 +1880,30 @@
     ]
   },
   "flzcalendar": {
-    "hash": "sha256-W2WpEmBcxROdtGytd/1SwwtHEh1Vf6P8jfJituyo8ks=",
-    "url": "https://github.com/Filzmann/nextcloud-flzcalendar/releases/download/v0.15.2/flzcalendar-store-flzcalendar-stable-3-signed.tar.gz",
-    "version": "0.15.2",
-    "description": "Shift and appointment planning with weekly/monthly matrix, shifts, appointments, meeting gap search, standard shift times, absence markers and optional CalDAV sync. Open app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "hash": "sha256-aBL78C5M0/fVkLKXtClGYCjkZizg3q4Grs/OpVg8T44=",
+    "url": "https://github.com/Filzmann/nextcloud-flzcalendar/releases/download/v0.15.5/flzcalendar-store-v0.15.5-signed.tar.gz",
+    "version": "0.15.5",
+    "description": "Shift and appointment planning in one shared overview – without parallel personal calendars and lists.\n\n**Features**\n- Weekly and monthly matrix with person and group filters\n- Shifts, appointments, standard shift times and meeting gap search\n- Optional CalDAV calendar sync and absence markers\n\n**Without `flz_organization` (Filzmann Organization):** all users see all calendars and manage their own entries; restriction happens via Nextcloud app groups. With `flz_organization`, role- and area-based filters and the hierarchy are added.\n\nServer-side permissions, least privilege and privacy/security by design.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
     "homepage": "https://github.com/Filzmann/flz-full-suite",
     "licenses": [
       "agpl"
     ]
   },
   "flzrooms": {
-    "hash": "sha256-bpL0KUnHUatQ+IN3rXlp3QBo+ahOO6B/xTi2yTaIp7c=",
-    "url": "https://github.com/Filzmann/nextcloud-flzrooms/releases/download/v0.13.2/flzrooms-store-flzrooms-stable-2-signed.tar.gz",
-    "version": "0.13.1",
-    "description": "Manages rooms and own as well as administrative bookings in a compact monthly matrix. Provides server-side permissions, least privilege and privacy/security by design. Fully standalone operational without other Filzmann apps. Open app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "hash": "sha256-+w5DqqXywdFTNs/GWlQp4IKWfqchAH7J8+yzqvXtAZs=",
+    "url": "https://github.com/Filzmann/nextcloud-flzrooms/releases/download/v0.13.4/flzrooms-store-store-2026-12-04-signed.tar.gz",
+    "version": "0.13.4",
+    "description": "Manages rooms and own as well as administrative bookings in a compact monthly matrix.\n\n**Features**\n- Monthly room occupancy with booking dialog (date, time, purpose, title)\n- Booking conflict checks\n- Room administration with role-based access\n\nServer-side permissions, least privilege and privacy/security by design. Fully standalone operational without other Filzmann apps.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
     "homepage": "https://github.com/Filzmann/nextcloud-flzrooms",
     "licenses": [
       "agpl"
     ]
   },
   "flzurlaub": {
-    "hash": "sha256-Y2YD2Cmy2xOE9ijue9BDmSU42kfIJoXE7X3bMz+PI5I=",
-    "url": "https://github.com/Filzmann/nextcloud-flzurlaub/releases/download/v0.7.1/flzurlaub-store-flzurlaub-stable-2-signed.tar.gz",
-    "version": "0.7.0",
-    "description": "Vacation management for all Filzmann teams: plan, approve and clearly display full-day vacation periods in the yearly matrix with school holidays and public holidays; approved vacations are provided read-only to other local apps. Open app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "hash": "sha256-HlQvAUI/YYr9DoAeIbnvuHWhnmDP7icS/EXCsMjH3Zc=",
+    "url": "https://github.com/Filzmann/nextcloud-flzurlaub/releases/download/v0.8.2/flzurlaub-store-v0.8.2-signed.tar.gz",
+    "version": "0.8.2",
+    "description": "Plan, approve and keep track of vacation periods in one central place.\n\n**Features**\n- Record full-day vacation periods and distinguish planned from approved times\n- Yearly overview with school holidays and public holidays (with configured organization interface)\n- Approved absences provided read-only to other local apps\n\n**Without `flz_organization` (Filzmann Organization):** all users see all vacation periods and manage their own requests; restriction happens via Nextcloud app groups. With `flz_organization`, role- and area-based visibility and approval workflows apply in addition.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
     "homepage": "https://github.com/Filzmann/flz-full-suite",
     "licenses": [
       "agpl"
@@ -1890,10 +1930,10 @@
     ]
   },
   "folderdrop": {
-    "hash": "sha256-K/w8XULV0CQ2TosYRGvcmsfyrk6kYGKUhDJ9n5ZTBKY=",
-    "url": "https://github.com/coreee7x/folderdrop/releases/download/v0.2.4/folderdrop-0.2.4.tar.gz",
-    "version": "0.2.4",
-    "description": "Collect photos and files in the right folder, without giving guests access to existing files.\n\nFolderDrop adds **Upload with folder selection** to Nextcloud's native public-folder sharing dialog. Share one upload link: guests choose an existing subfolder and upload directly to it, without a Nextcloud account. Existing files, previews and downloads stay inaccessible.\n\n## Made for collecting files\n\nGather event photos, scout camp pictures, club documents or project contributions. Let contributors choose the right event, day or group instead of sorting every upload afterwards.\n\n## What you get\n\n- Browse existing folders and navigate with breadcrumbs.\n- Upload several files with progress and a result for each file.\n- Keep one native public link with upload-only permissions.\n- Use Nextcloud's passwords, expiration dates and link revocation.\n- Preserve existing files when an uploaded name is already in use.\n- Use the interface in English or German.\n\n## Start in the sharing sidebar\n\nOpen your folder's sharing settings, choose **Customize link**, and enable **Upload with folder selection** under **Advanced settings**. Save the share, then send its normal link. FolderDrop immediately selects upload-only permissions and prevents conflicting choices in the editor.\n\n## Requirements and privacy\n\nNextcloud 34–35 and PHP 8.3 or newer. Supports public links to folders you own. Folder names within the share are visible to guests; existing files are not. Team Folders, reshares of another user's folders, chunked uploads and resumable uploads are not supported.\n\nUploads stay on your Nextcloud through native Public DAV. No external upload service, telemetry or extra database table is required.",
+    "hash": "sha256-vHiqQg04bMXbQZwi+Cv4BW1vigud374BH09Sg/y4wdA=",
+    "url": "https://github.com/coreee7x/folderdrop/releases/download/v0.2.5/folderdrop-0.2.5.tar.gz",
+    "version": "0.2.5",
+    "description": "Collect photos and files in the right folder, without giving guests access to existing files.\n\nFolderDrop adds **Upload with folder selection** to Nextcloud's native public-folder sharing dialog. Share one upload link: guests choose an existing subfolder and upload directly to it, without a Nextcloud account. Existing files, previews and downloads stay inaccessible.\n\n## Made for collecting files\n\nGather event photos, scout camp pictures, club documents or project contributions. Let contributors choose the right event, day or group instead of sorting every upload afterwards.\n\n## What you get\n\n- Browse existing folders and navigate with breadcrumbs.\n- Upload several files with progress and a result for each file.\n- Keep one native public link with upload-only permissions.\n- Use Nextcloud's passwords, expiration dates and link revocation.\n- Preserve existing files when an uploaded name is already in use.\n- Use the interface in English or German.\n\n## Start in the sharing sidebar\n\nOpen your folder's sharing settings, choose **Customize link**, and enable **Upload with folder selection** under **Advanced settings**. Save the share, then send its normal link. FolderDrop immediately selects upload-only permissions and prevents conflicting choices in the editor.\n\n## Requirements and privacy\n\nNextcloud 34–35 and PHP 8.3 or newer. Supports public links to your own folders and folders received through regular user or group shares with permission to read, create files and reshare. Folder names within the share are visible to guests; existing files are not. Team Folders, chunked uploads and resumable uploads are not supported.\n\nUploads stay on your Nextcloud through native Public DAV. No external upload service, telemetry or extra database table is required.",
     "homepage": "https://github.com/coreee7x/folderdrop",
     "licenses": [
       "AGPL-3.0-or-later"
@@ -2249,11 +2289,21 @@
       "agpl"
     ]
   },
+  "habitica": {
+    "hash": "sha256-k8w9vODjHxpwN2v0gHk1hdrPrCjttL0q7qSsbfX+z/0=",
+    "url": "https://github.com/chenasraf/nextcloud-habitica/releases/download/v1.0.0/habitica-v1.0.0.tar.gz",
+    "version": "1.0.0",
+    "description": "Keep your Nextcloud Tasks and your [Habitica](https://habitica.com) To-Dos in step. Tick a task off in the Tasks app, on your phone over CalDAV or in Habitica, and the other side follows — and Habitica hands out the experience and gold for it.\n\n**What syncs**\n\n- Titles, descriptions and completion\n- Due dates (as days) and reminders\n- Priority ↔ difficulty, through a table you can adjust\n- Categories ↔ tags\n- First-level subtasks ↔ checklist items; deeper subtasks appear as an outline in the To-Do's notes\n- Several task lists, each represented by a Habitica tag of its own\n\n**Also**\n\n- Review what the first sync will match and create before it starts\n- See recent activity, including the XP and gold each completed task earned\n- Optional Habitica reminders at a task's due time\n\nOnly To-Dos sync: Dailies, Habits and Rewards are left alone. Deleting an open task deletes its To-Do and the other way around; deleting a completed one only stops syncing it.\n\nHabitica Sync is an independent project, not affiliated with or endorsed by HabitRPG, Inc., the makers of Habitica.\n\nChanges made in Nextcloud reach Habitica right away. Changes made in Habitica arrive within seconds when Habitica can reach your server over the internet, and within about 20 minutes otherwise. Background jobs should run through system cron.",
+    "homepage": "https://github.com/chenasraf/nextcloud-habitica",
+    "licenses": [
+      "agpl"
+    ]
+  },
   "hc_familytree": {
-    "hash": "sha256-YkmeDxTqqcKjujivY5ZatE/oXrcfTLQ2DaavP5DluxY=",
-    "url": "https://github.com/hacesoft/FamilyTree/releases/download/v1.4.10/hc_familytree-1.4.10.tar.gz",
-    "version": "1.4.10",
-    "description": "# FamilyTree\n\nKeep family history in your own Nextcloud instance. Create, explore and share family trees without publishing personal records to an external service.\n\n## Features\n- Interactive classic and circular ancestor views (2–6 generations), siblings, relatives and events\n- Personal circular chart settings: sectors, pastel colors, text orientation and rotation\n- Photos, documents, sources, citations and research notes\n- FamilySearch GEDCOM 7 and GEDZIP import with research records\n- Access-controlled sharing and safe ownership transfer to another Nextcloud user\n- Responsive layout with multilingual interface\n\n## Installation\nInstall FamilyTree through Nextcloud Apps. Read the user guides in the project repository for setup and usage.\n\n## Requirements\n- Nextcloud 35\n- Hacesoft Shared App Core 0.18.8 or newer, installed and enabled\n\n## Documentation\nhttps://github.com/hacesoft/familytree",
+    "hash": "sha256-BkirJmxMpIrxRvdek95zYq52Rb9Th+QIDCXfgsghRGQ=",
+    "url": "https://github.com/hacesoft/FamilyTree/releases/download/v1.4.12/hc_familytree-1.4.12.tar.gz",
+    "version": "1.4.12",
+    "description": "# FamilyTree\n\nKeep family history in your own Nextcloud instance. Create, explore and share family trees without publishing personal records to an external service.\n\n## Features\n- Interactive classic and circular ancestor views (2–6 generations), siblings, relatives and events\n- Personal circular chart settings: sectors, pastel colors, text orientation and rotation\n- Photos, documents, sources, citations and research notes\n- FamilySearch GEDCOM 7 and GEDZIP import with research records\n- Access-controlled sharing and safe ownership transfer to another Nextcloud user\n- Responsive layout with multilingual interface\n\n## Installation\nInstall FamilyTree through Nextcloud Apps. Read the user guides in the project repository for setup and usage.\n\n## Requirements\n- Nextcloud 35\n- Hacesoft Shared App Core 0.20.9 or newer, installed and enabled",
     "homepage": "https://github.com/hacesoft/familytree",
     "licenses": [
       "AGPL-3.0-or-later"
@@ -2290,9 +2340,9 @@
     ]
   },
   "hc_shared_app_core": {
-    "hash": "sha256-lXWPeJUYxoZdvFb+q4cJzscbtHBQ4Ky6rwVeJCALAGk=",
-    "url": "https://github.com/hacesoft/core/releases/download/v0.20.9/hc_shared_app_core-0.20.9.tar.gz",
-    "version": "0.20.9",
+    "hash": "sha256-Be61fg14qFl68dkV2561Y0OPYCU4rWBQkMKPxBtrHR4=",
+    "url": "https://github.com/hacesoft/core/releases/download/v0.30.2/hc_shared_app_core-0.30.2.tar.gz",
+    "version": "0.30.2",
     "description": "# HC Shared App Core\n\n**A shared runtime foundation for Nextcloud applications.**\n\nHC Shared App Core provides reusable user interface components and services for developers building applications on Nextcloud 35. It helps dependent apps share a consistent foundation instead of implementing the same features separately.\n\n## Included services\n\n- **User interface:** layouts, workspaces, dialogs, forms, toolbars, pickers, notifications and settings.\n- **Content editing:** reusable Markdown editor components.\n- **Maps and lists:** map services, places, hierarchical lists and sharing helpers.\n- **App infrastructure:** events, application backgrounds, version compatibility checks and optimistic-concurrency helpers.\n- **Developer resources:** public API documentation and a reference application.\n\n## Who should install it?\n\nThis is a **dependency for other Nextcloud apps**, not a standalone app with its own workspace. Install or enable it when a compatible application requires HC Shared App Core.\n\nEach consuming application remains responsible for its own business logic, access control, data storage and server-side authorization.\n\n## Applications built on Core\n\n- [GridSight](https://github.com/hacesoft/GridSight)\n- [Sticky Notes (Žluté lístečky)](https://github.com/hacesoft/StickyNotes)\n- [Weather (Počasí)](https://github.com/hacesoft/Weather)\n- [Places & Navigation](https://github.com/hacesoft/Places-and-Navigation)\n- [Home Wiki](https://github.com/hacesoft/Wiki)\n- [FamilyTree (Rodokmen)](https://github.com/hacesoft/familytree)\n\n**Developer example:** [HC Shared App Core Playground](https://github.com/hacesoft/Playground) is a separate demonstration/reference project, intended for GitHub, **not for publication in the Nextcloud App Store**. The source package also includes a minimal example under `build/examples/empty-app/`.\n\n## Compatibility\n\n- **Nextcloud:** version 35.\n- **PHP:** version 8.2 or later (subject to Nextcloud compatibility).\n\nSupport for other Nextcloud major versions must be tested and declared separately.\n\n## Documentation\n\n- [Installation and updates](https://github.com/hacesoft/core/blob/main/docs/en/INSTALLATION.md)\n- [Developer guide](https://github.com/hacesoft/core/blob/main/docs/en/DEVELOPMENT.md)\n- [Public API and services](https://github.com/hacesoft/core/blob/main/docs/en/SERVICES.md)\n- [Czech documentation](https://github.com/hacesoft/core/blob/main/docs/cz/README.md)\n\n**Source code:** https://github.com/hacesoft/core\n\n**Issues:** https://github.com/hacesoft/core/issues",
     "homepage": "https://github.com/hacesoft/core",
     "licenses": [
@@ -2330,10 +2380,10 @@
     ]
   },
   "healthcheck": {
-    "hash": "sha256-Ezxm4v+x6LMzEikvrXlgxaNXcmqoZZSnrZ4FGXYAgHg=",
-    "url": "https://github.com/Mikweb2025-design/healthcheck/releases/download/v0.6.0/healthcheck-0.6.0.tar.gz",
-    "version": "0.6.0",
-    "description": "Health Check turns the Apple Health export of your iPhone (also data from smart watches that write to Apple Health) or the Health Connect export of an Android phone into a private dashboard inside Nextcloud.\n\n* Drop Export.zip (iPhone), the Health Connect zip (Android) or a CSV into /Health/Import: a background job detects and imports it with a streaming parser (the Apple export can be close to 1 GB)\n* Daily push from the phone with a personal token (Apple Shortcuts, Tasker, HTTP Shortcuts)\n* One row per day: steps, distance, active energy, heart rate, resting heart rate, SpO2, VO2max, weight, body fat, blood pressure, blood glucose, sleep stages\n* Sleep stages per night with a hypnogram and 7/30-day averages against your own normal\n* Blood pressure and glucose: every reading, manual entry, trends, general reference categories (never a diagnosis)\n* Body age: an estimate in years from VO2max, resting heart rate, HRV, sleep duration, sleep regularity and steps, with the factors that make you younger or older and a 12-month history\n* Body radar: combines resting heart rate, HRV, night SpO2 and sleep against your own robust normal into one daily strain signal – the pattern often seen before a cold or after a hard week\n* \"Your year\": an animated year-in-review story computed from your own data\n* Three transparent rings (sleep, recovery, movement), trend charts, infographic for week, month and year\n* Neutral early hints compared with your own baseline, never diagnoses\n* Doctor report (print or PDF) for 30 or 90 days, and read-only share links that expire (optional password, access log)\n* Goals with adaptive weekly targets, streaks and a weekly plan from the AI (via a signed webhook to an automation such as n8n)\n* \"Ask your data\" chat on aggregates only (optional, needs an OpenAI-compatible endpoint)\n* Workouts in a private calendar, dashboard widget, installable web app\n\nData stays per user. Administrators cannot see other people's data in the app.",
+    "hash": "sha256-PQfXCajeA9P5pBY9Xv2KvxSiKyMfDlJ28iCVa04TWAc=",
+    "url": "https://github.com/Mikweb2025-design/healthcheck/releases/download/v0.7.0/healthcheck-0.7.0.tar.gz",
+    "version": "0.7.0",
+    "description": "Health Check turns the Apple Health export of your iPhone (also data from smart watches that write to Apple Health) or the Health Connect export of an Android phone into a private dashboard inside Nextcloud.\n\n* Drop Export.zip (iPhone), the Health Connect zip (Android) or a CSV into /Health/Import: a background job detects and imports it with a streaming parser (the Apple export can be close to 1 GB)\n* Automatic Android sync with the companion app Health Check Sync (QR pairing, status, freshness per metric, stale alert); daily push from the iPhone (Apple Shortcuts) or any automation app with a personal token\n* Habit Lab (what moves your sleep, HRV and resting heart rate), Sleep Coach (need, debt, chronotype, bedtime), training load and readiness, optional Home Assistant output\n* One row per day: steps, distance, active energy, heart rate, resting heart rate, SpO2, VO2max, weight, body fat, blood pressure, blood glucose, sleep stages\n* Sleep stages per night with a hypnogram and 7/30-day averages against your own normal\n* Blood pressure and glucose: every reading, manual entry, trends, general reference categories (never a diagnosis)\n* Body age: an estimate in years from VO2max, resting heart rate, HRV, sleep duration, sleep regularity and steps, with the factors that make you younger or older and a 12-month history\n* Body radar: combines resting heart rate, HRV, night SpO2 and sleep against your own robust normal into one daily strain signal – the pattern often seen before a cold or after a hard week\n* \"Your year\": an animated year-in-review story computed from your own data\n* Three transparent rings (sleep, recovery, movement), trend charts, infographic for week, month and year\n* Neutral early hints compared with your own baseline, never diagnoses\n* Doctor report (print or PDF) for 30 or 90 days, and read-only share links that expire (optional password, access log)\n* Goals with adaptive weekly targets, streaks and a weekly plan from the AI (via a signed webhook to an automation such as n8n)\n* \"Ask your data\" chat on aggregates only (optional, needs an OpenAI-compatible endpoint)\n* Workouts in a private calendar, dashboard widget, installable web app\n\nData stays per user. Administrators cannot see other people's data in the app.",
     "homepage": "https://github.com/Mikweb2025-design/healthcheck",
     "licenses": [
       "agpl"
@@ -3050,9 +3100,9 @@
     ]
   },
   "kanso": {
-    "hash": "sha256-XDRVv73EInZYRC0T0dRZ0xbWEUAEo8aar4MqIzLymBg=",
-    "url": "https://github.com/aktasfatih/kanso/releases/download/v0.48.0/kanso.tar.gz",
-    "version": "0.48.0",
+    "hash": "sha256-STUgy0fImXz/SdxLAd/aucQ/2BA9gg9fEc0Nlm6U3VE=",
+    "url": "https://github.com/aktasfatih/kanso/releases/download/v0.49.0/kanso.tar.gz",
+    "version": "0.49.0",
     "description": "Kanso is a kanban board app for Nextcloud, built for speed. Boards, stacks and\ncards with instant drag & drop, optimistic updates and payloads sized for large\nboards (2,000+ cards). Realtime updates via notify_push, with a polling fallback.\n\nRich cards with markdown, labels, due dates, assignees, priorities, checklists,\nparent/child cards and threaded comments with @mentions and watchers. File\nattachments (up to 100 MiB each), custom fields per board (text, number, date or\na select list), time tracking with a per-card total, and private reminders on a\ncard or a single comment. Board sharing with per-user and per-group access\ncontrol, plus an optional read-only public link that needs no Nextcloud account.\n\nA review workflow (request review, approve / request changes, customizable\nreview types, and an optional done-gate). A cross-board My Work hub (my tasks,\nreviews, inbox), cross-board Projects, and per-board and per-project analytics\n(velocity, cycle time, throughput). Board, List and Timeline (Gantt) views, with\nswimlanes, saved filters and display sort.\n\nRecurring cards on RRULE schedules, auto-archive rules, WIP limits and stack\nroles, card templates, a command palette with full-text search, and trash with\nrestore.\n\nEvery board you can read also appears as a read-only CalDAV task list of its\ndue-dated cards, with an optional per-board .ics feed. Email intake turns mail in\nan IMAP folder into cards in a column you choose, and GitHub and Forgejo links\nand webhooks keep cards in step with pull requests and issues. One-click Import\nfrom Deck, import from a Trello JSON export or a CSV, board export and re-import\nas a zip with attachments, board duplication, and scheduled periodic backups of\nevery board for administrators.",
     "homepage": "https://aktasfatih.com/kanso/",
     "licenses": [
@@ -3270,8 +3320,8 @@
     ]
   },
   "libresign": {
-    "hash": "sha256-er6HlKvtXwxKjZfXauJTVw8QfN8w5Phfwc+E+nG4lnI=",
-    "url": "https://github.com/LibreSign/libresign/releases/download/v15.0.12/libresign-v15.0.12.tar.gz",
+    "hash": "sha256-MkhFLCq7SzwclKYQ/+KHO2P1mpGbwKjGqJisuG7EvZ0=",
+    "url": "https://github.com/LibreSign/libresign/releases/download/nightly/libresign-nightly.tar.gz",
     "version": "15.0.12",
     "description": "**LibreSign helps organizations manage document signing inside Nextcloud.**\n\nIt is built for teams that need clear signing rules, traceable actions, and workflows that follow internal processes and legal requirements.\n\nLibreSign has been a verified [Digital Public Good](https://digitalpublicgoods.net/r/libresign) since 2025.\n\n**What LibreSign enables**\n\n- Define signing order and signer roles\n- Support internal and external signers\n- Keep a traceable record of requests and validations\n- Use digital certificates for compliant signing workflows\n- Validate documents using QR codes\n- Work directly with Nextcloud files and users\n- Integrate signing with other systems through APIs\n\n**Support LibreSign**\nIf your organization uses LibreSign, support its development:\n\n[![Sponsor](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/libresign)\n\nFor enterprise support, contact LibreCode:\nhttps://libresign.coop",
     "homepage": "https://github.com/LibreSign/libresign",
@@ -4152,9 +4202,9 @@
     ]
   },
   "pantry": {
-    "hash": "sha256-dIyJzKzKc99/J6aUIvPK3hZHjfegPVnbu4ob9z3uEDI=",
-    "url": "https://github.com/chenasraf/nextcloud-pantry/releases/download/v0.40.0/pantry-v0.40.0.tar.gz",
-    "version": "0.40.0",
+    "hash": "sha256-fA7mWziYojjvznlgoRLkdineskjX5KtDid6EPZZRKYs=",
+    "url": "https://github.com/chenasraf/nextcloud-pantry/releases/download/v0.41.0/pantry-v0.41.0.tar.gz",
+    "version": "0.41.0",
     "description": "Pantry helps households stay organized in Nextcloud.\n\n- **Houses** group members and their shared data. A person can belong to multiple houses and switch between them freely.\n- **Checklists** support recurring items (e.g. milk every week) that automatically reappear when due. Share lists with the whole household so everyone knows what to pick up.\n- **Shopping mode** turns your lists into a store-by-store trip — pick the lists and the route, check items off as you walk, see which housemates are out shopping, and finish with a priced review that lands in your shopping history.\n- **Barcode scanning** prefills an item from a product's EAN or UPC. Scan with the camera or type the code in, and Pantry looks up the name, category and photo for you to review.\n- **Custom fields** attach your own information to checklist items — an expiry date, an aisle number, a size, a yes/no flag. Define a field once for the house or a single list; date fields can send a reminder before they come due.\n- **Photo boards** let you keep shared reference photos organized in folders — the right brand of dog food, a favorite recipe card, a product label, and so on.\n- **Notes wall** gives the household a lightweight shared space for reminders, pinned messages, and quick notes with customizable colors.\n- **Notifications** keep everyone in the loop when photos are uploaded or notes are added or edited.\n\nAll data is scoped to a house; members only see the houses they belong to.\n\nPantry also has companion apps for mobile, watch and desktop that let you manage your lists, photos and notes on the go and keep everything in sync with your Nextcloud instance.\n\n**Companion apps:** Android ([Google Play](https://play.google.com/store/apps/details?id=dev.casraf.pantry), [F-Droid](https://f-droid.org/en/packages/dev.casraf.pantry/)) | iOS/macOS ([App Store](https://apps.apple.com/us/app/pantry-for-nextcloud/id6762161619)) | Wear OS ([Google Play](https://play.google.com/store/apps/details?id=dev.casraf.pantry)) | [Windows](https://pantry.casraf.dev/docs/getting-started/apps#desktop) | [Linux](https://pantry.casraf.dev/docs/getting-started/apps#desktop)\n\n**Website:** [pantry.casraf.dev](https://pantry.casraf.dev) | **Documentation:** [pantry.casraf.dev/docs](https://pantry.casraf.dev/docs)",
     "homepage": "https://pantry.casraf.dev",
     "licenses": [
@@ -4162,10 +4212,10 @@
     ]
   },
   "paperflow": {
-    "hash": "sha256-uQcYYUi4aDxDxTr1xNHVP98xGS4u7CjvxI9l5AM4AjI=",
-    "url": "https://github.com/Mikweb2025-design/paperflow/releases/download/v0.2.2/paperflow-0.2.2.tar.gz",
-    "version": "0.2.2",
-    "description": "**Paperflow turns a folder into a paperless office, natively inside Nextcloud. No external server, no cloud service.**\n\nDrop invoices, receipts, contracts, tax notices, bank statements, payslips or letters into **/Paperflow/Inbox** (from the browser, the desktop client or the phone's auto-upload). Paperflow then:\n\n* **reads** them: PDF text layer (poppler or a built-in reader), scans and photos with OCR (ocrmypdf / tesseract when installed, or a Nextcloud AI provider), German, Italian and English\n* **understands** them: document type, sender, date, amount, invoice number, IBAN (checksum validated), VAT id, payment due dates, cancellation deadlines and warranty ends\n* **files** them: renames (`2026-11-03 Stadtwerke Rechnung 86,35 EUR.pdf`) and moves them into `/Paperflow/Archive/{year}/{type}/`, applies collaborative tags, and every step can be undone\n* **learns** from your corrections: a small per-user classifier and a directory of known senders improve the next suggestions\n* **reminds** you: notifications before due dates, an optional private calendar \"Paperflow\", and a dashboard widget \"Due soon\"\n* **finds** everything: full-text search inside the app and in the Nextcloud unified search, filters by type, sender, tag, year and amount\n\nUncertain documents wait in a **review queue** (swipe or use the keyboard). Rules (\"if sender is X then tag Y and file to Z\") automate the rest.\nThe interface comes with an animated sorting machine, interactive charts (spending per month, documents per type, deadlines timeline) and an archive with a timeline scrubber.\n\nOptional AI refinement uses only the text-generation provider configured in your own Nextcloud (off by default).",
+    "hash": "sha256-OuVDZuVC0czsM74eTbcg3o4oia+quZEvSZVdU4jFymE=",
+    "url": "https://github.com/Mikweb2025-design/paperflow/releases/download/v0.4.0/paperflow-0.4.0.tar.gz",
+    "version": "0.4.0",
+    "description": "**Paperflow turns a folder into a paperless office, natively inside Nextcloud. No external server, no cloud service.**\n\nDrop invoices, receipts, contracts, tax notices, bank statements, payslips or letters into **/Paperflow/Inbox** (from the browser, the desktop client or the phone's auto-upload). Paperflow then:\n\n* **reads** them: PDF text layer (poppler or a built-in reader), scans and photos with OCR (ocrmypdf / tesseract when installed, or a Nextcloud AI provider), German, Italian and English\n* **understands** them: document type, sender, date, amount, invoice number, IBAN (checksum validated), VAT id, payment due dates, cancellation deadlines and warranty ends\n* **files** them: renames (`2026-11-03 Stadtwerke Rechnung 86,35 EUR.pdf`) and moves them into `/Paperflow/Archive/{year}/{type}/`, applies collaborative tags, and every step can be undone\n* **learns** from your corrections: a small per-user classifier and a directory of known senders improve the next suggestions\n* **reminds** you: notifications before due dates, an optional private calendar \"Paperflow\", and a dashboard widget \"Due soon\"\n* **finds** everything: full-text search inside the app and in the Nextcloud unified search, filters by type, sender, tag, year and amount\n\nA calm **five-tab navigation** with a Ctrl/Cmd+K **command palette**, **saved views**, **bulk actions** with one undo, a page per **sender** and **send to your accountant** as an expiring Nextcloud link round it off.\n\nNew in 0.4: a **Savings Finder** (money you could keep, with evidence), a **Stack Splitter** (one scan with many documents becomes many documents), a **Retention Advisor** (how long to keep what, guarded clean-up), **Your Paperwork Year** (an animated, shareable year in review) and **Share to Paperflow** from the Android share sheet.\n\nUncertain documents wait in a **review queue** (swipe or use the keyboard). Rules (\"if sender is X then tag Y and file to Z\") automate the rest.\nThe interface comes with an animated sorting machine, interactive charts (spending per month, documents per type, deadlines timeline) and an archive with a timeline scrubber.\n\nOptional AI refinement uses only the text-generation provider configured in your own Nextcloud (off by default).",
     "homepage": "https://github.com/Mikweb2025-design/paperflow",
     "licenses": [
       "agpl"
@@ -4302,9 +4352,9 @@
     ]
   },
   "photosphere_photos_integration": {
-    "hash": "sha256-2HFNdTkxHKIE9NJcWIL65WVKp92cmSfuLEko84HqDL4=",
-    "url": "https://github.com/napoweb/photosphere_photos_integration/releases/download/v0.4.68/photosphere_photos_integration-0.4.68.tar.gz",
-    "version": "0.4.68",
+    "hash": "sha256-mPlORkFXXaZqKeW7XwhpKXXQuCZ1TCN1Rc80GNI+TBI=",
+    "url": "https://github.com/napoweb/photosphere_photos_integration/releases/download/v0.4.69/photosphere_photos_integration-0.4.69.tar.gz",
+    "version": "0.4.69",
     "description": "**Erlebe deine 360°-Panoramen direkt in Nextcloud – entdecke virtuelle Rundgänge, verbinde verschiedene Standorte und teile deine Touren mit anderen.**\n\nPhoto Sphere erweitert **Nextcloud Fotos und Dateien** um einen interaktiven 360°-Panorama-Viewer und leistungsfähige Werkzeuge zur Erstellung virtueller Touren.\n\nGeeignete 360°-JPEG-Bilder werden erkannt und können mit einem Klick in einer immersiven Rundumsicht geöffnet werden. Die gewohnte Bildanzeige bleibt dabei erhalten.\n\nOb Urlaubserinnerungen, Immobilienrundgänge, Landschaftspanoramen oder virtuelle Besichtigungen – mit Photo Sphere lassen sich mehrere Panoramaaufnahmen zu einem zusammenhängenden Erlebnis verbinden.\n\n### 🌐 Interaktiver 360°-Panorama-Viewer\n\n- Nahtlose Integration in Nextcloud Fotos und Dateien\n- Unterstützung geeigneter öffentlicher Dateifreigaben und Fotoalben\n- Intuitive Steuerung per Maus, Tastatur und Touch-Gesten\n- Optionale Bewegungssensor-Steuerung auf unterstützten Mobilgeräten\n- Individuell einstellbare Zoomgrenzen und Startansichten für Desktop und Mobilgeräte\n- Konfigurierbare Wasserzeichen mit Ordnerzuweisung und Vererbung auf Unterordner\n- Automatische Panoramadrehung und mobile Vollbildsteuerung\n- Originalbilder bleiben unverändert\n\n### 🧭 Virtuelle 360°-Touren erstellen\n\n**Verbinde einzelne Panoramen zu interaktiven Rundgängen.**\n\n- Eigene Touren aus mehreren Panoramaaufnahmen zusammenstellen\n- Interaktive Hotspots direkt in den Panoramabildern platzieren\n- Nahtlos zwischen miteinander verbundenen Standorten wechseln\n- Startpanorama und Darstellung individuell konfigurieren\n- Touren übersichtlich erstellen, bearbeiten und verwalten\n- Automatische Speicherung während der Bearbeitung\n- Optionaler Zugriff über das Nextcloud-App-Menü\n\n### 🎬 Dynamische Autorotation und Kinomodus\n\n**Erlebe virtuelle Rundgänge mit einer sanften automatischen Kamerafahrt.**\n\n- Horizontale Drehung, freie Blickhöhe oder dynamischer Kameraschwenk\n- Individuell einstellbare Drehgeschwindigkeit und vertikale Kamerabewegung\n- Optionales automatisches Ein- und Auszoomen\n- Geräteabhängige Standardgeschwindigkeiten für Desktop und Mobilgeräte\n- Automatische Menüausblendung und Vollbildsteuerung\n- TV-Verbindungsassistent für kompatible Bildschirmübertragungsfunktionen\n\n### 🏠 Individuelle Startseiten und Designvorlagen\n\n**Präsentiere mehrere virtuelle Touren auf einer gemeinsamen Startseite.**\n\n- Persönliche Startseiten mit ausgewählten 360°-Touren erstellen\n- Responsive Layouts für Desktop, Tablet und Smartphone\n- Anpassbare Gestaltung und wiederverwendbare Designvorlagen\n- Integrierte Live-Vorschau für die Gestaltung\n- Reihenfolge und Zusammenstellung der angezeigten Touren festlegen\n- Startseiten unabhängig von den einzelnen Touren verwalten und teilen\n- Touren direkt aus dem Startseiten-Editor bearbeiten oder als Vorschau öffnen\n\n### 🎨 Persönliches Erscheinungsbild\n\n- Helles, dunkles oder automatisches Farbschema\n- Automatische benutzerspezifische Speicherung der Design-Auswahl\n- Adaptive oder kompakte Kachelansicht\n- Individuelle Sortierung der Touren- und Startseitenübersicht\n\n### 🔗 Flexible öffentliche Freigaben\n\n**Entscheide selbst, wer deine Touren und Startseiten ansehen darf.**\n\n- Öffentliche Freigabelinks für Touren und Startseiten\n- Mehrere voneinander unabhängige Links mit eigenen Bezeichnungen\n- Optionaler Passwortschutz und individuelle Ablaufdaten\n- Freigaben jederzeit aktivieren, deaktivieren oder widerrufen\n- Link-Tokens erneuern, um bisherige Freigabelinks ungültig zu machen\n- Konfigurierbare Passwortregeln für Touren innerhalb öffentlicher Startseiten\n- Serverseitige Berechtigungs- und Zugriffsprüfungen\n\n### ⚡ Optimierte Panorama-Darstellung\n\nGroße 360°-Panoramen können besonders auf mobilen Geräten viel Speicher und Übertragungszeit benötigen.\n\nPhoto Sphere bietet deshalb eine optionale serverseitige Bildoptimierung:\n\n- Separate optimierte Panoramaauflösungen für Desktop und Mobilgeräte\n- Automatische Verarbeitung über Nextcloud-Hintergrundjobs\n- Privater, app-spezifischer Panorama-Cache\n- Administrationsbereich mit Cache-Statistiken und Einstellungen\n- Automatische Bereinigung nicht mehr benötigter Cachedateien nach einer Schutzfrist\n- Fallback auf reguläre Vorschaubilder oder Originaldateien, wenn keine optimierte Version verfügbar ist\n\nDie ursprünglichen Panoramaaufnahmen und der allgemeine Nextcloud-Vorschau-Cache bleiben dabei unverändert.\n\n### Technische Hinweise\n\nPhoto Sphere unterstützt **Nextcloud 35**.\n\nFür die automatische serverseitige Bildoptimierung werden PHP Imagick und funktionierende Nextcloud-Hintergrundjobs benötigt. Ohne diese Voraussetzungen stehen alternative Bildladewege zur Verfügung.\n\nDie App verwendet für öffentliche Inhalte serverseitige Zugriffsprüfungen. Wasserzeichen dienen der visuellen Kennzeichnung und sind kein Kopier- oder Downloadschutz für berechtigt zugängliche Originaldateien.\n\n---\n\n**Photo Sphere – 360° Panorama**\n\nEntdecke deine Panoramabilder aus einer neuen Perspektive und verwandle einzelne Aufnahmen in interaktive virtuelle Erlebnisse – direkt in deiner Nextcloud.",
     "homepage": "https://github.com/napoweb/photosphere_photos_integration",
     "licenses": [
@@ -4531,6 +4581,16 @@
       "agpl"
     ]
   },
+  "qrcode": {
+    "hash": "sha256-vOODpaJkYLHcVo3jcwBjyhrFFiB4O89d9Cx0Y+Lc85w=",
+    "url": "https://github.com/svihra/qrcode/releases/download/v0.7.1/qrcode.tar.gz",
+    "version": "0.7.1",
+    "description": "Generate styled QR codes inside Nextcloud.\n\n- Generator page: encode a URL, text, email, SMS, location, Wi-Fi, or a contact (vCard). Choose colours, transparency, error-correction level and size; download as PNG or SVG, or save straight into your Files.\n- Files sharing sidebar: a QR code for a file's internal link or one of its existing public links, using your colours and presets. It is read-only and never creates a share.\n- Save reusable colour presets and appearance defaults in Personal settings.\n\nQR codes render entirely in your browser; nothing is sent to an external service. Available in English, German, French, Spanish, Slovak, Czech and Polish.",
+    "homepage": "https://github.com/svihra/qrcode",
+    "licenses": [
+      "agpl"
+    ]
+  },
   "quantumchess": {
     "hash": "sha256-sXm0KxpXAgk4g6BEz7S6yCVeIvyp//Hi4Lr9FsxoBXM=",
     "url": "https://github.com/Bee-Flow/Quantum_Chess/releases/download/v2.3.1/quantumchess-v2.3.1.tar.gz",
@@ -4672,10 +4732,10 @@
     ]
   },
   "rewind": {
-    "hash": "sha256-wK0NuSze0hGp7y9t01zY+ZmRSjGiQ9EgPZBwHYqEm3E=",
-    "url": "https://github.com/Mikweb2025-design/rewind/releases/download/v0.3.0/rewind-0.3.0.tar.gz",
-    "version": "0.3.0",
-    "description": "**Your cloud can no longer be ruined.**\n\n* **Rewind**: pick a folder and a moment in the past, preview exactly what will change, and bring the folder back as it was. Undo is one click.\n* **Ransomware shield**: detects mass encryption in seconds (volume, ransom extensions, ransom notes, encrypted content), freezes the attacking device or account and alerts you.\n* **Decoy files**: tripwires in every account. When a device changes, renames, deletes or encrypts one, the shield freezes it at once, no volume needed.\n* **Rewind to… in the Files app**: right-click any file or folder, pick a moment, see the preview, rewind.\n* **Coverage check**: shows admins how far back a rewind can reach (versions, trash bin, background jobs) with the recommended settings, and warns weekly when it is not enough.\n* **Activity timeline**: see what changed, when and from which device. An attack shows up as a red spike.\n* **Dashboard widget and occ commands**: `rewind:status`, `rewind:restore`, `rewind:undo`, `rewind:incidents`.\n\nRewind restores what Nextcloud keeps (file versions and the trash bin) and is **not** a replacement for backups.\nRequires the core apps \"Versions\" and \"Deleted files\".",
+    "hash": "sha256-vDK+tB0BEUA0FQrf6+4m55JKg3C+zwkktaqB1SvSh1U=",
+    "url": "https://github.com/Mikweb2025-design/rewind/releases/download/v0.4.2/rewind-0.4.2.tar.gz",
+    "version": "0.4.2",
+    "description": "**Your cloud can no longer be ruined.**\n\n* **Rewind**: pick a folder and a moment in the past, preview exactly what will change, and bring the folder back as it was. Undo is one click.\n* **Ransomware shield**: detects mass encryption in seconds (volume, ransom extensions, ransom notes, encrypted content), freezes the attacking device or account and alerts you.\n* **Decoy files**: tripwires in every account. When a device changes, renames, deletes or encrypts one, the shield freezes it at once, no volume needed.\n* **Rewind to… in the Files app**: right-click any file or folder, pick a moment, see the preview, rewind.\n* **Coverage check**: shows admins how far back a rewind can reach (versions, trash bin, background jobs) with the recommended settings, and warns weekly when it is not enough.\n* **Activity timeline**: see what changed, when and from which device. An attack shows up as a red spike.\n* **Security Center**: a 0 to 100 security score with one-click fixes, a live attack radar, a harmless attack drill that tests your shield end to end, and a lockdown panic button.\n* **Data theft guard**: mass downloads, bulk public links and wiped trash or versions are detected too.\n* **Tamper-evident journal**: hash-chained records, signed forensic report export, signed webhook and ntfy alerts.\n* **Dashboard widget and occ commands**: `rewind:status`, `rewind:restore`, `rewind:undo`, `rewind:incidents`, `rewind:verify`, `rewind:lockdown`, `rewind:drill-attack`.\n\nRewind restores what Nextcloud keeps (file versions and the trash bin) and is **not** a replacement for backups.\nRequires the core apps \"Versions\" and \"Deleted files\".",
     "homepage": "https://github.com/Mikweb2025-design/rewind",
     "licenses": [
       "agpl"
@@ -4762,9 +4822,9 @@
     ]
   },
   "s3_api": {
-    "hash": "sha256-dcCDw0zlygMyLCnAwoUPITJdNANM+ei23V3VXxgyUBk=",
-    "url": "https://github.com/markuman/nextcloud-s3-api/releases/download/v1.7.3/s3_api-1.7.3.tar.gz",
-    "version": "1.7.3",
+    "hash": "sha256-+NCuWzzQA+iE1m0C24eiFL/Q+bLb9K4yWT+kaiORU9g=",
+    "url": "https://github.com/markuman/nextcloud-s3-api/releases/download/v1.8.1/s3_api-1.8.1.tar.gz",
+    "version": "1.8.1",
     "description": "**Point any S3 client at a Nextcloud folder.**\n\nMark a folder as a bucket in your personal settings, create an API key, and use it with the AWS\nCLI, boto3, rclone or any other S3-compatible client. The files stay ordinary Nextcloud files —\nvisible in the web UI, synced by the desktop client, shareable, versioned. Nothing is duplicated\ninto a separate object store.\n\nRather than the handful of calls a file sync needs, this implements the parts that make an S3\nendpoint usable as a real backend:\n\n* Conditional writes (`If-Match` / `If-None-Match`) that serialise concurrent writers, so the\n  store works as a compare-and-swap primitive\n* Multipart uploads, including `UploadPartCopy` for server-side compose\n* Ranged and conditional reads, delimited listings, presigned URLs\n* Streaming uploads — bodies are never buffered in memory, and `aws-chunked` payloads have their\n  per-chunk signature chain verified\n* Correct S3 ETags (content MD5, compound form for multipart) rather than Nextcloud's internal\n  etag, which is too coarse to build a compare-and-swap on\n\nAuthentication is AWS Signature V4, via header or presigned URL. Each API key is scoped to exactly\none bucket and is either readonly or readwrite.\n\nVerified against [gits3](https://github.com/markuman/gits3srv), a git server that keeps bare\nrepositories in a bucket: its own S3 client and a real push / clone / gc cycle run against this\napp in the test suite, exercising compare-and-swap, content ETags, ranged reads and delimited\nlistings.\n\n**Note:** every request passes through PHP and Nextcloud's storage layer. This is a convenient way\nto talk S3 to data you already keep in Nextcloud — not a replacement for a high-throughput object\nstore.",
     "homepage": "https://github.com/markuman/nextcloud-s3-api",
     "licenses": [
@@ -4782,9 +4842,9 @@
     ]
   },
   "salattime": {
-    "hash": "sha256-8RSZSaDpJFhzg6UrTWu6tfhwR9kX/9zpSTH5TIyiJhE=",
-    "url": "https://github.com/medismail/salattime/releases/download/v1.0.1/salattime_1.0.1.tar.gz",
-    "version": "1.0.1",
+    "hash": "sha256-vE8rQ6Jnq2njQpRAwp81q2VpSW1Po1Hfk4qPxscYaVw=",
+    "url": "https://github.com/medismail/salattime/releases/download/v1.1.0/salattime_1.1.0.tar.gz",
+    "version": "1.1.0",
     "description": "# Salat Time\n * 5 muslim daily prayer times\n * Hijri date with optional auto adjustment according to local observation capability\n * Qibla direction degrees and according to the sun and/or moon position\n * DAV Calendar Integration for prayer times and hijri date\n * Adhan notification\n * Widget on Dashboard\n * and many others useful informations.",
     "homepage": "https://github.com/medismail/salattime",
     "licenses": [
@@ -5671,6 +5731,16 @@
       "agpl"
     ]
   },
+  "tobistats": {
+    "hash": "sha256-rIJShJPkQpb79yPeIptDkcv4Fqt+koOlb/PNzvcCNp0=",
+    "url": "https://bitbucket.org/tobinet/tobistats/raw/releases/tobistats-0.16.0.tar.gz",
+    "version": "0.16.0",
+    "description": "Shows your Strava export as statistics, explored tiles, a map of all tracks, an activity list, running statistics and your training load over the year. New activities can come straight from Garmin Connect in between exports (optional, with your own Garmin Connect Personal API key). Everything is computed in your browser; nothing is sent to other servers unless you choose a background map or the Garmin sync. tobistats is not made by, affiliated with or endorsed by Strava. Strava is a trademark of Strava, Inc. tobistats is not made by, affiliated with or endorsed by Garmin.",
+    "homepage": "https://bitbucket.org/tobinet/tobistats",
+    "licenses": [
+      "AGPL-3.0-or-later"
+    ]
+  },
   "todofolder": {
     "hash": "sha256-eqGXaR9NKSuPLw77XZInqtg+L5u9Y3OJc+IUGGWPW6s=",
     "url": "https://github.com/Remedy233/todofolder/releases/download/v0.1.2/todofolder-0.1.2.tar.gz",
@@ -5722,9 +5792,9 @@
     ]
   },
   "tutamail": {
-    "hash": "sha256-fFtUl7A+/GSVSl5EnVesOD+w4nMtLtG8Hd3CSqsTcsY=",
-    "url": "https://github.com/tutao/tutanota/releases/download/tutamail-nextcloud-release-1.3.3712611230/tutamail.tar.gz",
-    "version": "1.3.3712611230",
+    "hash": "sha256-w0ycrgF3qnlooWm+UWCgzhoM6UJUdP7seswLXQSPwQM=",
+    "url": "https://github.com/tutao/tutanota/releases/download/tutamail-nextcloud-release-1.4.3752612021/tutamail.tar.gz",
+    "version": "1.4.3752612021",
     "description": "Seamless integration of Tuta Mail into Nextcloud.",
     "homepage": "",
     "licenses": [
@@ -6092,9 +6162,9 @@
     ]
   },
   "weekplanner": {
-    "hash": "sha256-nl4paopM8zmaUc7amgvkp2+f3cCd65jRVEFmzrM4G+M=",
-    "url": "https://github.com/sorenjohanson/weekplanner-nextcloud/releases/download/v1.17.0/weekplanner-v1.17.0.tar.gz",
-    "version": "1.17.0",
+    "hash": "sha256-8/KSyQHMmLVzimKg60wekO4DVzfNkoqHs4B8ig1N1bc=",
+    "url": "https://github.com/sorenjohanson/weekplanner-nextcloud/releases/download/v1.17.1/weekplanner-v1.17.1.tar.gz",
+    "version": "1.17.1",
     "description": "**Your week, at a glance — self-hosted and distraction-free!**\n\nA simple weekly planner inspired by [Tweek](https://tweek.so), living right inside your Nextcloud.\n\n- **🗓️ Weekly overview:** See all your tasks laid out across the seven days of the week in one clean view.\n- **🖱️ Drag & drop:** Effortlessly reschedule tasks by dragging them from one day to another — no friction, no hassle.\n- **✅ Tick things off:** Mark tasks as done and get that satisfying sense of progress throughout your week.\n- **🔒 Your data stays yours:** Unlike Tweek, Todoist, or other cloud-based planners, all your tasks remain on your own Nextcloud instance.\n- **📱 Mobile friendly:** The interface works well on smaller screens so you can plan on the go.\n- **🧩 Nextcloud native:** Fully integrated into the Nextcloud navigation — no external accounts, no third-party sync, no tracking.",
     "homepage": "https://github.com/sorenjohanson/weekplanner-nextcloud",
     "licenses": [
