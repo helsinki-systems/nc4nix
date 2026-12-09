@@ -70,9 +70,9 @@
     ]
   },
   "aiquila": {
-    "hash": "sha256-iCUaYq3/k78B/Xs665CtwNGPm2JJthiO+4rsFqNTju4=",
-    "url": "https://github.com/elgorro/aiquila/releases/download/nc-v0.7.1/aiquila.tar.gz",
-    "version": "0.7.1",
+    "hash": "sha256-X6NMSShU34k5et+jAuLDH5kQPVPrhUKypEQF6vhfOsw=",
+    "url": "https://github.com/elgorro/aiquila/releases/download/nc-v0.7.2/aiquila.tar.gz",
+    "version": "0.7.2",
     "description": "**AIquila** brings AI into your [Nextcloud](https://nextcloud.com) — private, self-hosted, and under your control. You choose which AI provider processes your data, including models running entirely on your own hardware.\n\n### Nextcloud App\n\n- **Chat** — Converse with an AI assistant about your files and documents\n- **Projects** — Scope a conversation to selected folders, so the assistant only sees what you choose\n- **Coworkers** — Save repeatable AI jobs and run them on demand or on a schedule\n- **Summarise & rewrite** — Condense, draft, rephrase and proofread text\n- **Model picker** — Switch provider and model per conversation\n- **Usage metrics** — Token and conversation counters exported via OpenMetrics\n\n### Choose your AI provider\n\nAdmins enable the providers they want, and can restrict them per user or group:\n\n- **Claude (Anthropic)** — The default, and the most deeply integrated: vision, thinking budgets, native MCP connector, and PDF handling with citations.\n- **Hetzner Inference** — OpenAI-compatible API from the German provider Hetzner, billed by usage. Requests are processed only in Hetzner's EU datacenters and not retained. The default model is Kolibri 1 by Aleph Alpha; GLM 5.3 Flash adds image input.\n- **Mistral** — French provider, also supporting the native MCP connector. EU-only processing is available through Mistral's regional inference endpoints.\n- **Local model** — Ollama, LM Studio or llama.cpp on your own hardware. Nothing leaves your infrastructure.\n- **DeepSeek** — OpenAI-compatible API.\n\nAPI keys are stored encrypted, and base URLs are admin-only settings. Provider choice\napplies to chat and to the Nextcloud Assistant integrations alike. Assistant actions\nthat send images need a vision-capable provider.\n\n### MCP Server\n\nAIquila includes a [Model Context Protocol](https://modelcontextprotocol.io) server with 316 tools that gives any MCP client — Claude Desktop, Claude Code, Claude.ai and the Claude mobile app, Cursor, VS Code and others — direct access to your Nextcloud:\n\n- **Files & sharing** — Browse, read, write, search, share, tag, and restore from trash or older versions\n- **Calendar, Tasks & Contacts** — Events, to-dos and address books over CalDAV and CardDAV, plus Deck boards and Projects\n- **Talk, Mail & Notifications** — Conversations, polls and reactions, mail accounts and messages, notification triage\n- **Photos & Maps** — Albums and metadata, GPS tracks and devices, favourites, and photo geotagging\n- **Notes, News, Recipes & Bookmarks** — Markdown notes, RSS feeds, recipes, and bookmark folders and tags\n- **Coworkers & administration** — Run saved AI jobs, manage users, groups and apps, run `occ`, and check integrity\n\n### Resources\n\n- [Documentation](https://github.com/elgorro/aiquila/blob/main/docs/README.md)\n- [Source Code](https://github.com/elgorro/aiquila)\n- [Report Issues](https://github.com/elgorro/aiquila/issues)\n- [Discussions](https://github.com/elgorro/aiquila/discussions)\n\n---\n\nBuilt on the [Nextcloud](https://nextcloud.com) open-source community, the [Model Context Protocol](https://modelcontextprotocol.io), and the open and commercial AI providers listed above.",
     "homepage": "https://github.com/elgorro/aiquila",
     "licenses": [
@@ -260,10 +260,10 @@
     ]
   },
   "astrolabe": {
-    "hash": "sha256-o5/Se8yRPvTKo+jkn+9/oD48DNc3ut2pQ1kH1ofn+Xs=",
-    "url": "https://github.com/cbcoutinho/astrolabe/releases/download/v0.59.0/astrolabe-0.59.0.tar.gz",
-    "version": "0.59.0",
-    "description": "# Astrolabe - Semantic Search for Nextcloud\n\nFind your content by meaning, not just keywords. Astrolabe brings AI-powered semantic search to your Nextcloud, helping you discover documents, notes, calendar events, and files through natural language.\n\n## Features\n\n- **Semantic Search**: Search across Notes, Files, Calendar, Deck, and more using natural language queries\n- **Unified Search Integration**: Results appear in Nextcloud's global search bar alongside traditional results\n- **Background Indexing**: Your content is automatically indexed for instant semantic search\n- **Vector Visualization**: Explore your content in an interactive 2D visualization showing semantic relationships\n- **Hybrid Search**: Combines semantic understanding with keyword matching for best results\n\n## How It Works\n\nAstrolabe connects to a semantic search service that understands the meaning of your content. Instead of exact keyword matches, you can search for concepts - ask \"meeting notes from last week\" or \"recipes with chicken\" and find relevant documents even if they don't contain those exact words.\n\n## Getting Started\n\n1. Install and enable the app\n2. Grant background access to allow indexing of your content\n3. Start searching with natural language in Nextcloud's search bar\n\nSee [documentation](https://github.com/cbcoutinho/astrolabe) for configuration details.",
+    "hash": "sha256-DOvkYnaTP4FVkv+GBTlfbENyuhrW3SgoW4kfqXI8yZY=",
+    "url": "https://github.com/cbcoutinho/astrolabe/releases/download/v0.59.1/astrolabe-0.59.1.tar.gz",
+    "version": "0.59.1",
+    "description": "# Astrolabe - Semantic Search for Nextcloud\n\nFind your content by meaning, not just keywords. Astrolabe brings AI-powered semantic search to your Nextcloud, helping you discover documents, notes, calendar events, and files through natural language.\n\n## Features\n\n- **Semantic Search**: Search across Notes, Files, Calendar, Deck, and more using natural language queries\n- **Unified Search Integration**: Results appear in Nextcloud's global search bar alongside traditional results\n- **Background Indexing**: Your content is automatically indexed for instant semantic search\n- **Vector Visualization**: Explore your content in an interactive 2D visualization showing semantic relationships\n- **Hybrid Search**: Combines semantic understanding with keyword matching for best results\n\n## How It Works\n\nAstrolabe connects to a semantic search service that understands the meaning of your content. Instead of exact keyword matches, you can search for concepts - ask \"meeting notes from last week\" or \"recipes with chicken\" and find relevant documents even if they do not contain those exact words.\n\n## Getting Started\n\n1. Install and enable the app\n2. Grant background access to allow indexing of your content\n3. Start searching with natural language in Nextcloud's search bar\n\nSee [documentation](https://github.com/cbcoutinho/astrolabe) for configuration details.",
     "homepage": "",
     "licenses": [
       "agpl"
@@ -280,9 +280,9 @@
     ]
   },
   "atrium_secureshare": {
-    "hash": "sha256-QwILGnlZoPuVbf9gKPPkUSpHmwU880uMoWyFt+ZzRgk=",
-    "url": "https://github.com/atrium-secureshare/atrium-plugin-nextcloud/releases/download/atrium-secureshare-v1.1.1/atrium_secureshare-1.1.1.tar.gz",
-    "version": "1.1.1",
+    "hash": "sha256-Tr48nidT7pa+KsYN+mM5ZwMKkviOAOPUrtyyz45tkDI=",
+    "url": "https://github.com/atrium-secureshare/atrium-plugin-nextcloud/releases/download/atrium-secureshare-v1.2.0/atrium_secureshare-1.2.0.tar.gz",
+    "version": "1.2.0",
     "description": "Integrates Atrium Secureshare into the native Nextcloud sharing sidebar.\nExternal recipients are identified by email address; access is governed by the Atrium gateway\n(identity-bound, MFA via OIDC, mandatory terms-of-service acceptance and a full audit trail).",
     "homepage": "",
     "licenses": [
@@ -510,10 +510,20 @@
     ]
   },
   "brsprechstundenbuch": {
-    "hash": "sha256-scVI6KT/97t8BJRzonGHGKBP2CmxcSi01y2/me4EIR8=",
-    "url": "https://github.com/Filzmann/nextcloud-brsprechstundenbuch/releases/download/v0.2.0/brsprechstundenbuch-store-v0.2.0-signed.tar.gz",
-    "version": "0.2.0",
-    "description": "Documents works-council consultation hours centrally and traceably.\n\n**Features**\n- Record handled concerns per configurable area (sender/participants, short content, action taken, filing digital or analog)\n- Mark important entries and link individual cases\n- Provide consultation reports for the minutes of the following meeting\n\nServer-side permissions (app-locally selected council group), council data retention by deadline. Open app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "hash": "sha256-Jmoqi8BlxgGwRHh0pj8TgpB98LH8BpWgLxY5RDX3XJM=",
+    "url": "https://github.com/Filzmann/nextcloud-brsprechstundenbuch/releases/download/v0.2.1/brsprechstundenbuch-store-v0.2.1-signed.tar.gz",
+    "version": "0.2.1",
+    "description": "Documents works-council consultation hours centrally and traceably.\n\n**Features**\n- Record handled concerns per configurable area (sender/participants, short content, action taken, filing digital or analog)\n- Mark important entries and link individual cases\n- Provide consultation reports for the minutes of the following meeting\n\nServer-side permissions (app-locally selected council group), council data retention by deadline. Open app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/\n\nAvailable in the official Nextcloud App Store.\n\nAll data stays on your own Nextcloud server (self-hosted / on-prem): no US cloud, no third-country transfer, no DPA with US providers required. Open source under the AGPL — the source code and data sovereignty stay with you.",
+    "homepage": "https://github.com/Filzmann/flz-full-suite",
+    "licenses": [
+      "agpl"
+    ]
+  },
+  "brstunden": {
+    "hash": "sha256-xttKfQKhFcU0PytKmald//R7Mz1UpyiQahwZxogqBco=",
+    "url": "https://github.com/Filzmann/nextcloud-brstunden/releases/download/v0.4.4/brstunden-store-nc35-rc20261208-01-signed.tar.gz",
+    "version": "0.4.4",
+    "description": "Records works-council hours per council member and month and generates yearly overviews.\n\n**Features**\n- Monthly hour recording per council member\n- Monthly and yearly overviews\n- End-of-month reminder for missing entries\n\nServer-side permissions based on the app-locally selected council groups (fail-closed). Open app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/\n\nAll data stays on your own Nextcloud server (self-hosted / on-prem): no US cloud, no third-country transfer, no DPA with US providers required. Open source under the AGPL — the source code and data sovereignty stay with you.\n\nPart of the Filzmann Full Suite for Nextcloud (open source, AGPL).",
     "homepage": "https://github.com/Filzmann/flz-full-suite",
     "licenses": [
       "agpl"
@@ -871,9 +881,9 @@
     ]
   },
   "contacts": {
-    "hash": "sha256-A12UMRXxKdIPuroZshJKDS9lpZw1yr4UJJW7auZQ1Uk=",
-    "url": "https://github.com/nextcloud-releases/contacts/releases/download/v8.10.0/contacts-v8.10.0.tar.gz",
-    "version": "8.10.0",
+    "hash": "sha256-UPaTkCQRyoqkSEtamr0ztjbaDhy2eExPqjemtfsGX8I=",
+    "url": "https://github.com/nextcloud-releases/contacts/releases/download/v8.10.1/contacts-v8.10.1.tar.gz",
+    "version": "8.10.1",
     "description": "The Nextcloud contacts app is a user interface for Nextcloud's CardDAV server. Easily sync contacts from various devices with your Nextcloud and edit them online.\n\n* 🚀 **Integration with other Nextcloud apps!** Currently Mail and Calendar – more to come.\n* 🎉 **Never forget a birthday!** You can sync birthdays and other recurring events with your Nextcloud Calendar.\n* 👥 **Sharing of Adressbooks!** You want to share your contacts with your friends or coworkers? No problem!\n* 🙈 **We’re not reinventing the wheel!** Based on the great and open SabreDAV library.",
     "homepage": "https://github.com/nextcloud/contacts#readme",
     "licenses": [
@@ -901,9 +911,9 @@
     ]
   },
   "contractmanager": {
-    "hash": "sha256-WYBmXNTvo7+SZxOLslHilEwPzyqUlbpuLhKYlmL8bjk=",
-    "url": "https://github.com/cpcMomentum/contractmanager/releases/download/v1.17.1/contractmanager-v1.17.1.tar.gz",
-    "version": "1.17.1",
+    "hash": "sha256-+EDUDmvbxhAihhZy6KbSAtnXZy3rTAdXukAmqCezWgA=",
+    "url": "https://github.com/cpcMomentum/contractmanager/releases/download/v1.17.2/contractmanager-v1.17.2.tar.gz",
+    "version": "1.17.2",
     "description": "# VertragsWerk\n\nVerwalten Sie Ihre Verträge zentral in Nextcloud:\n\n- **Vertragsübersicht** mit allen wichtigen Daten\n- **Automatische Erinnerungen** vor Kündigungsfristen\n- **Kategorien** zur Organisation\n- **Archiv** für beendete Verträge\n- **Dateianhänge** aus Nextcloud Files\n\nBehalten Sie den Überblick über Laufzeiten, Kosten und Kündigungsfristen.\n\n## WerkPlus (optional)\n\nVertragsWerk ist kostenlos und Open Source (AGPL-3.0-or-later).\nDamit die Werk-Apps gepflegt bleiben, gibt es WerkPlus: Zusatzfunktionen in allen\nWerk-Apps. Alle bisherigen Funktionen von VertragsWerk sind ohne Lizenz nutzbar.\nUnter Verwaltung › WerkPlus lässt sich WerkPlus 30 Tage kostenlos testen.\nEin Schlüssel gilt für alle Werk-Apps einer Nextcloud. Welche Funktionen WerkPlus in VertragsWerk freischaltet, steht auf https://werkwolke.de/funktionen#vertragswerk.\n\nOhne Lizenzschlüssel nimmt die App erst Kontakt zu unserem Server auf, wenn Sie den\nTestzeitraum starten. Übertragen werden dann eine aus der Nextcloud abgeleitete Kennung\nund die Versionen der aktivierten Werk-Apps, mit Schlüssel zusätzlich der Lizenzschlüssel.\nKeine Verträge, keine Vertragspartner, keine Personendaten, keine Nextcloud-Benutzer- oder\nDatei-IDs. Ist der Server nicht erreichbar, arbeitet VertragsWerk normal weiter.",
     "homepage": "",
     "licenses": [
@@ -981,10 +991,10 @@
     ]
   },
   "crewledger": {
-    "hash": "sha256-cQhXrvOYxQicPNnL0+d5tquiNfK299tDNKA9VsD1IV8=",
-    "url": "https://github.com/jnovgrod/crewledger/releases/download/v0.1.2/crewledger-0.1.2.tar.gz",
-    "version": "0.1.2",
-    "description": "CrewLedger tracks crew hours against jobs for small fabrication, machining and field-service shops.\n\n- Phone time entry by each worker or by a foreman for a whole crew\n- Job, quote and overhead codes, with work location recorded on every hour\n- Approvals, pay-period close and payroll spreadsheet export\n- Office page for companies, people and jobs",
+    "hash": "sha256-SDqEbwEZOK51BrDFWBqxXJ6I0sbTI4oTgSuPDJuuXS4=",
+    "url": "https://github.com/jnovgrod/crewledger/releases/download/v0.4.3/crewledger-0.4.3.tar.gz",
+    "version": "0.4.3",
+    "description": "CrewLedger tracks crew hours against jobs for small fabrication, machining and field-service shops.\n\n- Phone time entry by each worker or by a foreman for a whole crew\n- Job, quote and overhead codes, with work location recorded on every hour\n- Approvals, pay-period close and payroll spreadsheet export\n- Quotes with automatic numbering, a quote folder and a filled-in copy of your estimate template\n- Office page for companies, people and jobs\n- Won quotes become jobs: job number, folders, crew chat and Deck card in one step\n- Deck cards for quotes and jobs, archived when a job closes or a quote has been lost a while\n- A Talk chat for each job, with the crew and a shared folder for photos and drawings",
     "homepage": "https://github.com/jnovgrod/crewledger",
     "licenses": [
       "agpl"
@@ -1271,10 +1281,10 @@
     ]
   },
   "dienstplan": {
-    "hash": "sha256-1RdlzEHOCs4zhKwssPYH50nw0KSd95e0Y8HNK5vZwsI=",
-    "url": "https://github.com/minichhenoch-sir/dienstplan/releases/download/v1.0.1/dienstplan-1.0.1.tar.gz",
-    "version": "1.0.1",
-    "description": "Plan recurring duties for volunteer teams – e.g. sound technicians, musicians, ushers or key holders.\n\n- Create duties with their own positions, members (groups and/or individual users), responsible persons and rules\n- Plan recurring and single events; one event can need several duties\n- Let the app suggest a fair plan (availability, absences, preferred partners, rhythm per person, priorities) – nobody is assigned twice at the same time\n- Members swap or hand over duties; responsible persons review and publish\n- Team calendars in Nextcloud Calendar, reminders and notifications\n- Print views and an installable web app (PWA) with offline view\n\n**Note:** the user interface is currently available in German only.",
+    "hash": "sha256-mTYyU+wzMxx667QgUv/jI+0ggOhejSv3BqQMZhEWoxg=",
+    "url": "https://github.com/minichhenoch-sir/dienstplan/releases/download/v1.2.0/dienstplan-1.2.0.tar.gz",
+    "version": "1.2.0",
+    "description": "Plan recurring duties for volunteer teams – e.g. sound technicians, musicians, ushers or key holders.\n\n- Create duties with their own positions, members (groups and/or individual users), responsible persons and rules\n- Plan recurring and single events; one event can need several duties\n- Let the app suggest a fair plan (availability, absences, preferred partners, rhythm per person, priorities) – nobody is assigned twice at the same time\n- Members swap or hand over duties; responsible persons review and publish\n- Team calendars in Nextcloud Calendar, reminders and notifications – also as push notifications on phones and optionally by SMS (seven.io, Twilio, your own Android phone or any HTTP SMS service)\n- Members without a Nextcloud account can get a Dienstplan login (username + password via invitation link) that only opens the roster\n- Print views and an installable web app (PWA) with offline view\n\n**Note:** the user interface is currently available in German only.",
     "homepage": "https://github.com/minichhenoch-sir/dienstplan",
     "licenses": [
       "AGPL-3.0-or-later"
@@ -1471,9 +1481,9 @@
     ]
   },
   "ebookreader": {
-    "hash": "sha256-g4Ski8Js+oANQ4sPQGRQ+9bjBF8+o2Wx/vxFbVuugc0=",
-    "url": "https://github.com/SomeCatCode/nextcloud_ebook_reader/releases/download/v1.0.3/ebookreader.tar.gz",
-    "version": "1.0.3",
+    "hash": "sha256-xQwA2P/OBRKMGUMofKch579TPZqehMieoYxqPhV9Sw4=",
+    "url": "https://github.com/SomeCatCode/nextcloud_ebook_reader/releases/download/v1.0.5/ebookreader.tar.gz",
+    "version": "1.0.5",
     "description": "Library, reader and editor for e-books and comics. Your books stay ordinary files in Nextcloud. The app indexes them and syncs your reading position across devices. No extra container or external service needed.\n\n**Reading**\n- EPUB, MOBI, AZW3, FB2, CBZ, CBR, CB7, CBT\n- Opens from the Files app, paginated or scrolled, light, sepia and dark themes\n- Comics as single or double pages, right-to-left for manga\n- Long strip comics (webtoons) scroll down seamlessly\n- Highlights, notes and bookmarks, exportable as Markdown\n- Large files open fast: pages and chapters are streamed\n\n**Library**\n- Cover grid or list with \"Continue reading\" and series progress\n- Filter by genre, tag, author, series, format, rating and status\n- Manual and smart shelves\n- Share books, shelves, series and folders with other users\n- Bulk editing and drag-and-drop upload\n- Dashboard widget and OPDS catalog for e-reader apps\n\n**Editing**\n- Metadata, cover, chapters, pages and table of contents\n- Rename and sort into folders by pattern\n- Convert comics between CBZ, CB7, CBT and EPUB\n- Calibre-compatible sidecar files keep the book file untouched\n\n**Android app**\n[Ebook Reader for Nextcloud](https://play.google.com/store/apps/details?id=com.somecatcode.ebookreader) on Google Play: read offline, sync your reading position, read aloud.\n\n**Requirements**\nCron for background jobs is recommended. 7-Zip or bsdtar on the server is optional and enables server-side handling of CBR and CB7.\n\nThe editor modifies files, so keep a backup of your books.",
     "homepage": "https://github.com/SomeCatCode/nextcloud_ebook_reader",
     "licenses": [
@@ -2021,9 +2031,9 @@
     ]
   },
   "files_zip": {
-    "hash": "sha256-zd17PvYiRAICmrFbPRwO/Pqo1GcSPUnQZa7+wWLD40Q=",
-    "url": "https://github.com/nextcloud-releases/files_zip/releases/download/v3.0.1/files_zip-v3.0.1.tar.gz",
-    "version": "3.0.1",
+    "hash": "sha256-scuG54Paj2x31EJnrbtF4LtoCAmkyxuzYmcVQZmDKCo=",
+    "url": "https://github.com/nextcloud-releases/files_zip/releases/download/v3.1.0/files_zip-v3.1.0.tar.gz",
+    "version": "3.1.0",
     "description": "Allow zipping files directly in your Nextcloud!",
     "homepage": "https://github.com/nextcloud/files_zip",
     "licenses": [
@@ -2110,31 +2120,41 @@
       "AGPL-3.0-or-later"
     ]
   },
+  "flz_organization": {
+    "hash": "sha256-qxALQROvLiBzqTAxJQUcQwV7dQmtrYrU89Knj7hWqXg=",
+    "url": "https://github.com/Filzmann/nextcloud-flz-organization/releases/download/v0.1.0/flz_organization-store-nc35-rc20261208-01-signed.tar.gz",
+    "version": "0.1.0",
+    "description": "Central organization data for Filzmann apps on Nextcloud – no extra infrastructure app required.\n\n**Features**\n- Versioned organization definition: roles with their Nextcloud groups, areas, identity groups (e.g. works council), hierarchy and organization teams\n- Calendar context (country/region) with daily cached school holidays and public holidays for all connected apps\n- Authorization settings that Filzmann Kalender, Filzmann Urlaubsplanung and other local apps evaluate for role- and area-based visibility\n- Public cross-app V1 contracts (events, permission and processing-metadata providers) without any LocalBase dependency\n\n**How it works:** install the app, then set up your organization once in the app's admin area (\"Organisationsdienste\" under Settings → Administration). Connected Filzmann apps pick up roles, areas, teams and holidays automatically. Without this app, the connected apps stay fully usable in standalone mode (all users see everything; restriction via Nextcloud app groups).\n\nServer-side permissions, least privilege and privacy/security by design. Admin area is protected server-side (HTTP 403 for non-admins).\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/\n\nAll data stays on your own Nextcloud server (self-hosted / on-prem): no US cloud, no third-country transfer, no DPA with US providers required. Open source under the AGPL — the source code and data sovereignty stay with you.\n\nPart of the Filzmann Full Suite for Nextcloud (open source, AGPL).",
+    "homepage": "https://github.com/Filzmann/flz-full-suite",
+    "licenses": [
+      "agpl"
+    ]
+  },
   "flzcalendar": {
-    "hash": "sha256-aBL78C5M0/fVkLKXtClGYCjkZizg3q4Grs/OpVg8T44=",
-    "url": "https://github.com/Filzmann/nextcloud-flzcalendar/releases/download/v0.15.5/flzcalendar-store-v0.15.5-signed.tar.gz",
-    "version": "0.15.5",
-    "description": "Shift and appointment planning in one shared overview – without parallel personal calendars and lists.\n\n**Features**\n- Weekly and monthly matrix with person and group filters\n- Shifts, appointments, standard shift times and meeting gap search\n- Optional CalDAV calendar sync and absence markers\n\n**Without `flz_organization` (Filzmann Organization):** all users see all calendars and manage their own entries; restriction happens via Nextcloud app groups. With `flz_organization`, role- and area-based filters and the hierarchy are added.\n\nServer-side permissions, least privilege and privacy/security by design.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "hash": "sha256-YxzTpugxorfIFnv56Bv87exZk8sIdQWd/IRMWY7k+Xk=",
+    "url": "https://github.com/Filzmann/nextcloud-flzcalendar/releases/download/v0.15.6/flzcalendar-store-nc35-rc20261208-03-signed.tar.gz",
+    "version": "0.15.6",
+    "description": "Shift and appointment planning in one shared overview – without parallel personal calendars and lists.\n\n**Features**\n- Weekly and monthly matrix with person and group filters\n- Shifts, appointments, standard shift times and meeting gap search\n- Optional CalDAV calendar sync and absence markers\n\n**Without `flz_organization` (Filzmann Organization):** all users see all calendars and manage their own entries; restriction happens via Nextcloud app groups. With `flz_organization`, role- and area-based filters and the hierarchy are added.\n\nServer-side permissions, least privilege and privacy/security by design.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/\n\nAvailable in the official Nextcloud App Store.\n\nAll data stays on your own Nextcloud server (self-hosted / on-prem): no US cloud, no third-country transfer, no DPA with US providers required. Open source under the AGPL — the source code and data sovereignty stay with you.",
     "homepage": "https://github.com/Filzmann/flz-full-suite",
     "licenses": [
       "agpl"
     ]
   },
   "flzrooms": {
-    "hash": "sha256-+w5DqqXywdFTNs/GWlQp4IKWfqchAH7J8+yzqvXtAZs=",
-    "url": "https://github.com/Filzmann/nextcloud-flzrooms/releases/download/v0.13.4/flzrooms-store-store-2026-12-04-signed.tar.gz",
-    "version": "0.13.4",
-    "description": "Manages rooms and own as well as administrative bookings in a compact monthly matrix.\n\n**Features**\n- Monthly room occupancy with booking dialog (date, time, purpose, title)\n- Booking conflict checks\n- Room administration with role-based access\n\nServer-side permissions, least privilege and privacy/security by design. Fully standalone operational without other Filzmann apps.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "hash": "sha256-ZPFrnjv8Aqv+10eHlwrmGG/yH1Fn6KlI5agxlWhYWZc=",
+    "url": "https://github.com/Filzmann/nextcloud-flzrooms/releases/download/v0.13.5/flzrooms-store-nc35-rc20261208-03-signed.tar.gz",
+    "version": "0.13.5",
+    "description": "Manages rooms and own as well as administrative bookings in a compact monthly matrix.\n\n**Features**\n- Monthly room occupancy with booking dialog (date, time, purpose, title)\n- Booking conflict checks\n- Room administration with role-based access\n\nServer-side permissions, least privilege and privacy/security by design. Fully standalone operational without other Filzmann apps.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/\n\nAvailable in the official Nextcloud App Store.\n\nAll data stays on your own Nextcloud server (self-hosted / on-prem): no US cloud, no third-country transfer, no DPA with US providers required. Open source under the AGPL — the source code and data sovereignty stay with you.",
     "homepage": "https://github.com/Filzmann/nextcloud-flzrooms",
     "licenses": [
       "agpl"
     ]
   },
   "flzurlaub": {
-    "hash": "sha256-HlQvAUI/YYr9DoAeIbnvuHWhnmDP7icS/EXCsMjH3Zc=",
-    "url": "https://github.com/Filzmann/nextcloud-flzurlaub/releases/download/v0.8.2/flzurlaub-store-v0.8.2-signed.tar.gz",
-    "version": "0.8.2",
-    "description": "Plan, approve and keep track of vacation periods in one central place.\n\n**Features**\n- Record full-day vacation periods and distinguish planned from approved times\n- Yearly overview with school holidays and public holidays (with configured organization interface)\n- Approved absences provided read-only to other local apps\n\n**Without `flz_organization` (Filzmann Organization):** all users see all vacation periods and manage their own requests; restriction happens via Nextcloud app groups. With `flz_organization`, role- and area-based visibility and approval workflows apply in addition.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/",
+    "hash": "sha256-yqzhNj2d1ZcLN/6b+yU8XEnHgjRqhbBtHFqAm/0FN0w=",
+    "url": "https://github.com/Filzmann/nextcloud-flzurlaub/releases/download/v0.8.3/flzurlaub-store-nc35-rc20261208-03-signed.tar.gz",
+    "version": "0.8.3",
+    "description": "Plan, approve and keep track of vacation periods in one central place.\n\n**Features**\n- Record full-day vacation periods and distinguish planned from approved times\n- Yearly overview with school holidays and public holidays (with configured organization interface)\n- Approved absences provided read-only to other local apps\n\n**Without `flz_organization` (Filzmann Organization):** all users see all vacation periods and manage their own requests; restriction happens via Nextcloud app groups. With `flz_organization`, role- and area-based visibility and approval workflows apply in addition.\n\nOpen app by Filzmann Software – learn more at https://simonbeyer.de/filzmann/\n\nAvailable in the official Nextcloud App Store.\n\nAll data stays on your own Nextcloud server (self-hosted / on-prem): no US cloud, no third-country transfer, no DPA with US providers required. Open source under the AGPL — the source code and data sovereignty stay with you.",
     "homepage": "https://github.com/Filzmann/flz-full-suite",
     "licenses": [
       "agpl"
@@ -2181,9 +2201,9 @@
     ]
   },
   "forms": {
-    "hash": "sha256-1p1TwWj/uA0RoBipiE4fd20N1tsc7XH2fqpi0cMc5SY=",
-    "url": "https://github.com/nextcloud-releases/forms/releases/download/v5.4.5/forms-v5.4.5.tar.gz",
-    "version": "5.4.5",
+    "hash": "sha256-oedW/HfuQwLixgnX+X8h+ktvFzx2t3WF+pV/PO69L2A=",
+    "url": "https://github.com/nextcloud-releases/forms/releases/download/v5.4.6/forms-v5.4.6.tar.gz",
+    "version": "5.4.6",
     "description": "**Simple surveys and questionnaires, self-hosted!**\n\n- **📝 Simple design:** No mass of options, only the essentials. Works well on mobile of course.\n- **📊 View & export results:** Results are visualized and can also be exported as CSV in the same format used by Google Forms.\n- **🔒 Data under your control!** Unlike in Google Forms, Typeform, Doodle and others, the survey info and responses are kept private on your instance.\n- **🧑‍💻 Connect to your software:** Easily integrate Forms into your service with our full-fledged [REST-API](https://github.com/nextcloud/forms/blob/main/docs/API_v3.md).\n- **🙋 Get involved!** We have lots of stuff planned like more question types, collaboration on forms, [and much more](https://github.com/nextcloud/forms/milestones)!",
     "homepage": "https://github.com/nextcloud/forms",
     "licenses": [
@@ -2366,6 +2386,16 @@
     "version": "4.3.2",
     "description": "Google Synchronization automatically keeps your Nextcloud calendar and contacts up to date with your Google Calendar. Incompatible with Google Integration!",
     "homepage": "https://github.com/MarcelRobitaille/nextcloud_google_synchronization",
+    "licenses": [
+      "agpl"
+    ]
+  },
+  "googletwowaysync": {
+    "hash": "sha256-+jxcnoodKEbt0JJyyv6rhsxQnP+c4GLD200K1RURUUE=",
+    "url": "https://github.com/chanha0406/google-twoway-sync/releases/download/v11.1.8/googletwowaysync-11.1.8.tar.gz",
+    "version": "11.1.8",
+    "description": "Syncs Google calendars, contacts, and tasks with Nextcloud in both directions using the Google Calendar API, People API, and Tasks API. Each task list gets its own calendar that holds only tasks, separate from event calendars. If the same item is changed on both sides, the later change is kept.",
+    "homepage": "https://github.com/chanha0406/google-twoway-sync",
     "licenses": [
       "agpl"
     ]
@@ -3291,9 +3321,9 @@
     ]
   },
   "journeys": {
-    "hash": "sha256-EklXXIxxPlircftyNU5H69O/OfIUqJi7IrKoqGqepDA=",
-    "url": "https://github.com/thrillfall/journeys/releases/download/0.38.0/journeys.tar.gz",
-    "version": "0.38.0",
+    "hash": "sha256-rAdShqePe113mNuybzD7z5oLa7gNZ4HwgiiM4oGWq9o=",
+    "url": "https://github.com/thrillfall/journeys/releases/download/0.38.1/journeys.tar.gz",
+    "version": "0.38.1",
     "description": "Automatically clusters your photos by time and location into journeys (trips, vacations) and creates a Photos album for each. Only photos inside your Memories timeline path are used.\n\n**Requires the Memories and Photos apps.**\n\n- **Journey albums:** created daily in the background (opt-in), with place-and-date names like `Iceland — Aug 12–19, 2024`. Home-aware: local days and trips are clustered with separate thresholds; adjacent trips in the same country are merged.\n- **Journals:** a travel diary with day entries auto-filled from your photos. Share with users for co-editing or publish to a revocable public link with route map and travel stats.\n- **Trips & Videos:** browse your trips in the Journeys app and render any of them, or any Photos album, into an MP4 highlight reel (requires `ffmpeg`), saved to `Documents/Journeys Movies/` and playable right in Nextcloud. Videos for new trips (away from home, at least one night) can be created automatically. Optionally weaves in short clips, with their own sound, from the trip's videos.\n- **Year in review:** with automatic videos on, a film of the whole year is created on 28 December: month chapters, a map before every journey and the year in numbers.\n\n    php occ journeys:cluster-create-albums <user>",
     "homepage": "",
     "licenses": [
@@ -3671,9 +3701,9 @@
     ]
   },
   "mail": {
-    "hash": "sha256-9Uo7eWLU9Rg1fKPKWXkWa1NYwZEsVBXCAOEKI6gjuv4=",
-    "url": "https://github.com/nextcloud-releases/mail/releases/download/v5.13.5/mail-v5.13.5.tar.gz",
-    "version": "5.13.5",
+    "hash": "sha256-FrUw46GOq+/4/ovhAi7bkIBOF+/l5SwWwXYX6hb99F0=",
+    "url": "https://github.com/nextcloud-releases/mail/releases/download/v5.13.6/mail-v5.13.6.tar.gz",
+    "version": "5.13.6",
     "description": "**💌 A mail app for Nextcloud**\n\n- **🚀 Integration with other Nextcloud apps!** Currently Contacts, Calendar & Files – more to come.\n- **📥 Multiple mail accounts!** Personal and company account? No problem, and a nice unified inbox. Connect any IMAP account.\n- **🔒 Send & receive encrypted mails!** Using the great [Mailvelope](https://mailvelope.com) browser extension.\n- **🙈 We’re not reinventing the wheel!** Based on the great [Horde](https://www.horde.org) libraries.\n- **📬 Want to host your own mail server?** We do not have to reimplement this as you could set up [Mail-in-a-Box](https://mailinabox.email)!\n\n## Ethical AI Rating\n\n### Priority Inbox\n\nPositive:\n* The software for training and inferencing of this model is open source.\n* The model is created and trained on-premises based on the user's own data.\n* The training data is accessible to the user, making it possible to check or correct for bias or optimise the performance and CO2 usage.\n\n### Thread Summaries (opt-in)\n\n**Rating:** 🟢/🟡/🟠/🔴\n\nThe rating depends on the installed text processing backend. See [the rating overview](https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html) for details.\n\nLearn more about the Nextcloud Ethical AI Rating [in our blog](https://nextcloud.com/blog/nextcloud-ethical-ai-rating/).",
     "homepage": "https://github.com/nextcloud/mail#readme",
     "licenses": [
@@ -4020,11 +4050,21 @@
       "agpl"
     ]
   },
+  "naversynchronization": {
+    "hash": "sha256-oRvqSTTVPOza9p3Bd57G3pCo7baDGnfqMqeVP/qZS7c=",
+    "url": "https://github.com/chanha0406/naver-synchronization/releases/download/v1.1.1/naversynchronization-1.1.1.tar.gz",
+    "version": "1.1.1",
+    "description": "Imports events from Naver Calendar (caldav.calendar.naver.com) into Nextcloud calendars, one way. Sign in with a Naver ID and password, and choose which calendars to import when the account has more than one. Local edits are reverted on the next sync, and events that exist only in Nextcloud are removed.",
+    "homepage": "https://github.com/chanha0406/naver-synchronization",
+    "licenses": [
+      "agpl"
+    ]
+  },
   "nc_gantt": {
-    "hash": "sha256-uUr3UqVzXg6Se3r01YpgT7rZAAdl/vNdM1ilTQx1P9o=",
-    "url": "https://codeberg.org/fds2610/NC-Gantt/releases/download/v2.8.0-1593a82/nc_gantt-2.8.0-1593a82.tar.gz",
-    "version": "2.8.0",
-    "description": "**Professional project management — inside your own Nextcloud.**\n\nGantt Projects brings structured project planning and day-to-day task execution together in Nextcloud. Plan projects, subprojects, tasks and milestones with a professional Gantt chart — including dependencies, critical path, baselines, resources, capacity, budgets and Earned Value Management.\n\nThe key difference is the integration with **Nextcloud Deck**: connect the project plan with the team's actual work. Link tasks to Deck cards or create cards from project tasks: dates flow from the plan into the cards, progress flows back. The plan works with roles and team capacity, while the team pulls the person-specific cards in Deck itself; assignees are taken over once when a card is created and deliberately not kept in sync in both directions. This connects professional project planning with agile, team-oriented execution without introducing another platform or data silo.\n\nAll project data stays on your own Nextcloud instance: no external service, no tracking, no data leaving your server.\n\n## ✨ Features\n\n* 📊 **Professional Gantt planning**: Projects, subprojects, tasks and milestones in a synchronized Gantt and table view, with day, week, month and sprint scales, inline editing and keyboard navigation.\n* 🔗 **Dependencies & scheduling**: n:m dependencies of all four types (FS, SS, FF, SF), with lag and lead time in working days. Schedule changes propagate through dependency chains and cycles are rejected; while dragging a bar, dependent tasks, derived milestones and summary bars move along live. Select several tasks in the table and chain them in one step.\n* 🎯 **Critical path**: Forward and backward scheduling with float calculation; the chain that determines the project end date is highlighted.\n* 📈 **Earned Value Management & costs**: PV, EV, AC, SPI, CPI and EAC alongside rollup KPIs for progress, effort, budget and risk. Budget, actual cost and variance per task, subproject and project, a cost report and warnings when a budget is exceeded.\n* 📉 **Burndown & cost trend**: Remaining effort against the ideal line and PV, EV and AC as an S-curve with the forecast at completion, built from daily snapshots per project and subproject.\n* 📐 **Baselines & variance reporting**: Freeze a plan, keep the baseline visible and compare the current schedule against it element by element.\n* 🔮 **What-if simulation**: Test schedule changes without modifying the saved plan.\n* 👥 **Resources & capacity**: Resource pools without an owner, shared with users, groups and teams (read, edit, manage), resource groups, roles as a resource type, optional links to Nextcloud user accounts, multiple assignees per task, capacity planning, workload charts and over-allocation warnings. Roles can be linked to a Nextcloud group (Deck cards are then assigned to the group), people maintain their own availability, and a person's workload counts bookings from all projects.\n* ⏱ **Time tracking**: Book hours per task in a week or month grid, close and approve periods, a time entry link for people without a Nextcloud account and a work record with signature lines. Actual and remaining effort flow back into the plan.\n* 📅 **Working calendars**: Week models, regional calendars and holidays are taken into account by date calculations.\n* 🃏 **Nextcloud Deck integration**: Connect projects, subprojects and tasks with Deck boards, lists and cards. Choose between four opt-in synchronization levels, from feedback-only to writing changes with or without confirmation.\n* 🤝 **Sharing & permissions**: Share individual projects with users, groups and teams as viewer, editor or project admin. Owners and administrators can hand a project over to another account.\n* 📎 **Attachments**: Attach any number of files and Notes to projects, subprojects, tasks and milestones; they are shared automatically with everyone who has access to the project.\n* 🗓 **Calendar & Tasks integration**: Subscribe to project dates and milestones via ICS and optionally write your own tasks to the Nextcloud Tasks app.\n* 🔄 **Import & export**: JSON with resources (including the people behind roles), availabilities and working calendars, CSV for spreadsheets and the rendered chart as PNG, SVG or PDF. Anything that cannot be taken over is listed in a summary after the import. Plans from **Microsoft Project** (MSPDI XML, also written by ProjectLibre and GanttProject) can be imported as a new project, including hierarchy, dependencies, resources, working calendar and planned costs. Minutes, Markdown lists and notes become a task structure via a preview; canvases, Deck boards and Netherrack notes, canvases and tables can serve as sources too.\n* 🧬 **Duplicate & templates**: Copy a proven project as the starting point for a new one, with a new start date and a choice of keeping all, only role or no resource assignments. Subprojects can be copied many times, for example room by room, one after the other or in parallel.\n* 🔗 **Search, Smart Picker & link previews**: Find projects, tasks and milestones in the global Nextcloud search, insert them via the Smart Picker (`/`) and see a rich preview in Text, Talk, Notes and other apps.\n* 🧩 **API for other apps**: A versioned PHP API lets other Nextcloud apps create and read projects and tasks on behalf of an account. Tasks created this way show their source app with a back link, and events report every change.\n* 🏠 **Dashboard widgets**: See active projects and your next due or overdue tasks directly on the Nextcloud dashboard.\n* 🧠 **Netherrack knowledge**: Link notes, sections and blocks from Netherrack to tasks and see decisions, risks and open knowledge tasks per project – only references are stored.\n* 💬 **Talk**: Create or link a Talk conversation per project; participants follow the project sharing, and a bot posts schedule changes and due dates. Subprojects, tasks and milestones can have their own conversation with the people of their resources.\n* 🔔 **Notifications**: Configurable reminders for tasks and milestones, plus notifications for assignments and schedule changes. Shares, status changes and schedule changes also appear in the Nextcloud activity stream.\n* ↩ **Undo & audit log**: Undo accidental schedule changes including their propagation chain; field changes are recorded.\n* 🔍 **Search & filters**: Filter by risk, overdue items, budget overruns, resources, assigned tasks and missing Deck links without losing the time context.\n* 📖 **Project management glossary**: Around 30 project-management terms and formulas built into the app.\n* 🌐 **Localisation**: English, German, French, Spanish, Italian, Dutch and Brazilian Portuguese.\n\n## 🔐 Sovereign by design\n\nGantt Projects runs entirely on your Nextcloud instance. Project plans, resources, schedules and reports remain under your control — without a separate SaaS service or external tracking.\n\nRequires Nextcloud 31–35 and PHP 8.1 or newer. Works with MySQL, MariaDB, PostgreSQL and SQLite.\n\n## 📚 Documentation\n\n* 🚀 [HOWTO](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/docs/en/HOWTO.md) — plan a sample project step by step, from the working calendar to the finished report\n* 📋 [Feature reference](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/docs/en/FEATURES.md) — every function with its purpose, input and output\n* 📝 [Changelog](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/CHANGELOG.md) — what changed in each release\n* 💾 [Installation](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/docs/en/INSTALL.md) — setup and update notes\n\n## 🐛 Feedback\n\nBug reports and feature requests are welcome in the [issue tracker](https://codeberg.org/fds2610/NC-Gantt/issues).\n\nPlease rate the app in the App Store!",
+    "hash": "sha256-CIgU15+qvKiBwdqVXEQ+vpdYVJoMo46n6FoVaNlTa8c=",
+    "url": "https://codeberg.org/fds2610/NC-Gantt/releases/download/v2.9.0-656e756/nc_gantt-2.9.0-656e756.tar.gz",
+    "version": "2.9.0",
+    "description": "**Professional project management — inside your own Nextcloud.**\n\nGantt Projects brings structured project planning and day-to-day task execution together in Nextcloud. Plan projects, subprojects, tasks and milestones with a professional Gantt chart — including dependencies, critical path, baselines, resources, capacity, budgets and Earned Value Management.\n\nThe key difference is the integration with **Nextcloud Deck**: connect the project plan with the team's actual work. Link tasks to Deck cards or create cards from project tasks: dates flow from the plan into the cards, progress flows back. The plan works with roles and team capacity, while the team pulls the person-specific cards in Deck itself; assignees are taken over once when a card is created and deliberately not kept in sync in both directions. This connects professional project planning with agile, team-oriented execution without introducing another platform or data silo.\n\nAll project data stays on your own Nextcloud instance: no external service, no tracking, no data leaving your server.\n\n## ✨ Features\n\n* 📊 **Professional Gantt planning**: Projects, subprojects, tasks and milestones in a synchronized Gantt and table view, with day, week, month and sprint scales, inline editing and keyboard navigation.\n* 🔗 **Dependencies & scheduling**: n:m dependencies of all four types (FS, SS, FF, SF), with lag and lead time in working days. Schedule changes propagate through dependency chains and cycles are rejected; while dragging a bar, dependent tasks, derived milestones and summary bars move along live. Select several tasks in the table and chain them in one step.\n* 🎯 **Critical path**: Forward and backward scheduling with float calculation; the chain that determines the project end date is highlighted.\n* 📈 **Earned Value Management & costs**: PV, EV, AC, SPI, CPI and EAC alongside rollup KPIs for progress, effort, budget and risk. Budget, actual cost and variance per task, subproject and project, a cost report and warnings when a budget is exceeded.\n* 📉 **Burndown & cost trend**: Remaining effort against the ideal line and PV, EV and AC as an S-curve with the forecast at completion, built from daily snapshots per project and subproject.\n* 📐 **Baselines & variance reporting**: Freeze a plan, keep the baseline visible and compare the current schedule against it element by element.\n* 🔮 **What-if simulation**: Test schedule changes without modifying the saved plan.\n* 👥 **Resources & capacity**: Resource pools without an owner, shared with users, groups and teams (read, edit, manage), resource groups, roles as a resource type, optional links to Nextcloud user accounts, multiple assignees per task, capacity planning, workload charts and over-allocation warnings. Roles can be linked to a Nextcloud group (Deck cards are then assigned to the group), people maintain their own availability, and a person's workload counts bookings from all projects.\n* ⏱ **Time tracking**: Book hours per task in a week or month grid, close and approve periods, a time entry link for people without a Nextcloud account and a work record with signature lines. Actual and remaining effort flow back into the plan. On the go, a server-side timer, the mobile view \"Today\" and an installable web app let you book even without a network; bookings are sent once the device is back online.\n* 📅 **Working calendars**: Week models, regional calendars and holidays are taken into account by date calculations.\n* 🃏 **Nextcloud Deck integration**: Connect projects, subprojects and tasks with Deck boards, lists and cards. Choose between four opt-in synchronization levels, from feedback-only to writing changes with or without confirmation.\n* 🤝 **Sharing & permissions**: Share individual projects with users, groups and teams as viewer, editor or project admin. Owners and administrators can hand a project over to another account.\n* 📎 **Attachments**: Attach any number of files and Notes to projects, subprojects, tasks and milestones; they are shared automatically with everyone who has access to the project.\n* 🗓 **Calendar & Tasks integration**: Subscribe to project dates and milestones via ICS and optionally write your own tasks to the Nextcloud Tasks app.\n* 🔄 **Import & export**: JSON with resources (including the people behind roles), availabilities and working calendars, CSV for spreadsheets and the rendered chart as PNG, SVG or PDF. Anything that cannot be taken over is listed in a summary after the import. Plans from **Microsoft Project** (MSPDI XML, also written by ProjectLibre and GanttProject) can be imported as a new project, including hierarchy, dependencies, resources, working calendar and planned costs. Minutes, Markdown lists and notes become a task structure via a preview; canvases, Deck boards and Netherrack notes, canvases and tables can serve as sources too.\n* 🧬 **Duplicate & templates**: Copy a proven project as the starting point for a new one, with a new start date and a choice of keeping all, only role or no resource assignments. Subprojects can be copied many times, for example room by room, one after the other or in parallel.\n* 🔗 **Search, Smart Picker & link previews**: Find projects, tasks and milestones in the global Nextcloud search, insert them via the Smart Picker (`/`) and see a rich preview in Text, Talk, Notes and other apps.\n* 🧩 **API for other apps**: A versioned PHP API lets other Nextcloud apps create and read projects and tasks on behalf of an account. Tasks created this way show their source app with a back link, and events report every change.\n* 🏠 **Dashboard widgets**: See active projects and your next due or overdue tasks directly on the Nextcloud dashboard.\n* 🧠 **Netherrack knowledge**: Link notes, sections and blocks from Netherrack to tasks and see decisions, risks and open knowledge tasks per project – only references are stored.\n* 💬 **Talk**: Create or link a Talk conversation per project; participants follow the project sharing, and a bot posts schedule changes and due dates. Subprojects, tasks and milestones can have their own conversation with the people of their resources.\n* 🔔 **Notifications**: Configurable reminders for tasks and milestones, plus notifications for assignments and schedule changes. Shares, status changes and schedule changes also appear in the Nextcloud activity stream.\n* ↩ **Undo & audit log**: Undo accidental schedule changes including their propagation chain; field changes are recorded.\n* 🔍 **Search & filters**: Filter by risk, overdue items, budget overruns, resources, assigned tasks and missing Deck links without losing the time context.\n* 📖 **Project management glossary**: Around 30 project-management terms and formulas built into the app.\n* 🌐 **Localisation**: English, German, French, Spanish, Italian, Dutch and Brazilian Portuguese.\n\n## 🔐 Sovereign by design\n\nGantt Projects runs entirely on your Nextcloud instance. Project plans, resources, schedules and reports remain under your control — without a separate SaaS service or external tracking.\n\nRequires Nextcloud 31–35 and PHP 8.1 or newer. Works with MySQL, MariaDB, PostgreSQL and SQLite.\n\n## 📚 Documentation\n\n* 🚀 [HOWTO](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/docs/en/HOWTO.md) — plan a sample project step by step, from the working calendar to the finished report\n* 📋 [Feature reference](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/docs/en/FEATURES.md) — every function with its purpose, input and output\n* 📝 [Changelog](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/CHANGELOG.md) — what changed in each release\n* 💾 [Installation](https://codeberg.org/fds2610/NC-Gantt/src/branch/main/nc_gantt/docs/en/INSTALL.md) — setup and update notes\n\n## 🐛 Feedback\n\nBug reports and feature requests are welcome in the [issue tracker](https://codeberg.org/fds2610/NC-Gantt/issues).\n\nPlease rate the app in the App Store!",
     "homepage": "https://codeberg.org/fds2610/NC-Gantt",
     "licenses": [
       "agpl"
@@ -4381,9 +4421,9 @@
     ]
   },
   "oidc": {
-    "hash": "sha256-3Ew9EDHltoWRykTFbkHiXVaZOJWRTmZ38OjQbO6tgok=",
-    "url": "https://github.com/H2CK/oidc/releases/download/2.6.4/oidc-2.6.4.tar.gz",
-    "version": "2.6.4",
+    "hash": "sha256-5aThgE1tgkYjZ34iKpOlgg4u04ZEq5Pw83eCF0gO0rQ=",
+    "url": "https://github.com/H2CK/oidc/releases/download/2.6.5/oidc-2.6.5.tar.gz",
+    "version": "2.6.5",
     "description": "Nextcloud as OpenID Connect Identity Provider\n\nWith this app you can use Nextcloud as OpenID Connect Identity Provider. If other services\nare configured correctly, you are able to access those services with your Nextcloud login.\n\nFull documentation can be found at:\n\n- [User Documentation](https://github.com/H2CK/oidc/wiki#user-documentation)\n- [Developer Documentation](https://github.com/H2CK/oidc/wiki#developer-documentation)",
     "homepage": "https://github.com/H2CK/oidc",
     "licenses": [
@@ -4733,9 +4773,9 @@
     ]
   },
   "photosphere_tours": {
-    "hash": "sha256-9t9zzxZ/6fly+G3z+MJWSwSpEPKEc+lwoR6+4LXs5EU=",
-    "url": "https://github.com/weltmaister/photosphere_tours/releases/download/v0.6.2/photosphere_tours.tar.gz",
-    "version": "0.6.2",
+    "hash": "sha256-Ig/ueDLSZJoDlcEPI0XHJMrQpU6QEQ2C+kS6V0nd3UA=",
+    "url": "https://github.com/weltmaister/photosphere_tours/releases/download/v0.6.3/photosphere_tours.tar.gz",
+    "version": "0.6.3",
     "description": "Turn a folder of 360° panoramas into a walkthrough on a floor plan, right inside\nNextcloud – for a home, an office, a venue, an exhibition or any other place you want\nto show or keep on record.\n\n**Create a walkthrough in a minute**\n\n- Put the 360° images and a floor plan (PDF, PNG, JPG, WebP or SVG) into a folder.\n  A bar above the file list offers **Create 360° walkthrough**. A single plan in the\n  folder is taken right away; a PDF is converted once.\n- Pick an image and click its place on the plan. For PDF plans with text the room name\n  from the plan is offered – take it over, correct it or give your own name. The\n  capture date comes from the camera.\n- Set the view direction with one click on the plan, so the cone shows where you are looking.\n- Rename spots in the list – the image files can follow the new name.\n\n**See how places change**\n\nAdd later captures of the same spot. A **visit** shows only the spots captured on\nthat day; *All* shows every spot, and spots with several captures let you pick one.\n\n**Text and photos with markers**\n\nA marker is a short text and/or a photo that belongs to a capture. Place it in the\npanorama and click its icon to see the photo large, or keep photos without a place\nunder *Photos at this spot*. If the images carry a GPS position, a link opens the\nlocation in OpenStreetMap in a new tab – no map is loaded by the app itself.\n\n**Walk through it**\n\nPanorama next to the floor plan and the spot list. The plan zooms and pans, the side\nbar can be resized or hidden, everything works with keyboard, mouse, touch and on\nphones. Share the folder by link and guests see the walkthrough read-only.\n\n**Your data stays plain files**\n\nEverything is stored in one file, `360-Rundgang.json`, next to the images – no\ndatabase, no server component. It syncs with the desktop client, moves with its\nfolder and is versioned like any other file. Removing a spot never deletes an image.\n\nRequires a browser with WebGL 2. Runs alongside *Photo Sphere Viewer*\n(files_photospheres), which keeps opening single panoramas. Based on that app by\nRobin Windey. Languages: English, German.",
     "homepage": "https://github.com/weltmaister/photosphere_tours",
     "licenses": [
@@ -5273,10 +5313,10 @@
     ]
   },
   "scores": {
-    "hash": "sha256-7APNiHTVS7kwVc3x6Q6zRiS0kXVBnBXjN+T7RXXW7Rg=",
-    "url": "https://github.com/micheledimeo/Scores/releases/download/v0.25.3/scores-0.25.3.tar.gz",
-    "version": "0.25.3",
-    "description": "**Scores** turns your Nextcloud into a sheet music library. It finds the scores in your files, displays them with engraving-quality notation (OpenSheetMusicDisplay) and plays them back with real instrument sounds, while a cursor follows the music. Ideal for bands, choirs, orchestras and music students who keep their parts in Nextcloud.\n\n### Supported formats\n- **MusicXML**: `.musicxml`, `.xml`, `.mxml`, exported by almost every notation program (MuseScore, Finale, Sibelius, Dorico, Noteflight, flat.io…)\n- **Compressed MusicXML**: `.mxl`\n- **MuseScore**: `.mscz`, `.mscx`, converted to MusicXML in the browser when opened (the first file takes a few seconds longer while the converter loads). Files saved with MuseScore 4 are converted on the server, if the administrator has installed MuseScore there and set its path with `occ config:app:set scores musescore_path --value=/path/to/mscore`\n\n### Playback\n- Starts at the tempo written in the score and follows tempo changes, *rit.*/*accel.* and fermatas\n- Repeats, first/second endings, D.C., D.S. and Coda in playing order\n- Transposing instruments sound at concert pitch (trumpet and clarinet in B♭, alto sax in E♭, horn in F…)\n- Dynamics and hairpins, articulations (staccato, accent, tenuto, marcato…), ties, grace notes, arpeggios and tremolos\n- Real instrument samples (General MIDI, MusyngKite soundfont): only the notes the score uses are downloaded; percussion is played by a synthesized drum kit\n- The cursor, the measure counter and the time follow what you hear\n\n### Practice tools\n- **Mixer**: play, solo or mute each instrument of the score, and hide or show each part on the page\n- **Tempo** from 20 to 300 BPM, also while playing, and master **volume**\n- **Loop** playback, zoom and full screen\n- **Keyboard shortcuts**: Space (play/pause), ←/→ (previous/next measure), ↑/↓ (zoom), F (back to start), L (loop), M (mixer)\n\n### Library\n- The sidebar lists the scores by folder, with real-time search across all scores and folders\n- Administrators can choose the folders to scan (paths relative to each user's home); without a setting all user files are scanned\n- Works on desktop and mobile, with a collapsible sidebar\n- Available in English, German, Spanish, French, Italian and Dutch\n\n### Privacy note\nInstrument samples are downloaded by the browser from `gleitz.github.io` (the public MIDI.js soundfonts on GitHub Pages). No score content is sent anywhere: only the name of the instrument sample file is requested.",
+    "hash": "sha256-jcAN8vH/Stdp3WQjkAIW8SNd1ggMpmktsGvIK/GAeUQ=",
+    "url": "https://github.com/micheledimeo/Scores/releases/download/v0.26.0/scores-0.26.0.tar.gz",
+    "version": "0.26.0",
+    "description": "**Scores** turns your Nextcloud into a sheet music library. It finds the scores in your files, displays them with engraving-quality notation (OpenSheetMusicDisplay) and plays them back with real instrument sounds, while a cursor follows the music. Ideal for bands, choirs, orchestras and music students who keep their parts in Nextcloud.\n\n### Reads the scores of almost every notation program\nNo need to export or convert anything by hand: Scores opens the files as you saved them.\n- **MusicXML** — `.musicxml`, `.xml`, `.mxml` and compressed `.mxl`: the exchange format of MuseScore, Finale, Sibelius, Dorico, Notion, Capella, Noteflight, flat.io and many more\n- **MuseScore 1, 2, 3 and 4** — `.mscz`, `.mscx`\n- **Guitar Pro 3 to 7** — `.gp`, `.gp3`, `.gp4`, `.gp5`, `.gtp`\n- **Power Tab** — `.ptb`\n\nMuseScore, Guitar Pro and Power Tab files are converted to MusicXML in the browser when first opened (the converter takes a few seconds to load the first time); the result is kept on the server, so the next opening is immediate. Files saved with MuseScore 4 are converted on the server, if the administrator has installed MuseScore there and set its path with `occ config:app:set scores musescore_path --value=/path/to/mscore`.\n\n### Playback\n- Starts at the tempo written in the score and follows tempo changes, *rit.*/*accel.* and fermatas\n- Repeats, first/second endings, D.C., D.S. and Coda in playing order\n- Transposing instruments sound at concert pitch (trumpet and clarinet in B♭, alto sax in E♭, horn in F…)\n- Dynamics and hairpins, articulations (staccato, accent, tenuto, marcato…), ties, grace notes, arpeggios and tremolos\n- Real instrument samples (General MIDI, MusyngKite soundfont): only the notes the score uses are downloaded; percussion is played by a synthesized drum kit\n- The cursor, the measure counter and the time follow what you hear, and the page scrolls with the music\n- Click any measure to start playing from there\n\n### Practice tools\n- **Metronome** clicks while playing, and a **count-in** measure before the music starts\n- **Section loop**: click the first and last measure of a passage to highlight it and repeat it seamlessly\n- **Speed trainer**: each repeat is 5% faster, up to the written tempo\n- **Mixer**: solo, mute, volume and show/hide for each instrument; **My part** puts one part in front and the others softer\n- **Voices**: when two or more voices share a staff, each voice gets its own solo, mute and show/hide buttons\n- **Starting note**: play the next note of any part to find your pitch, even when the part is muted\n- **Tempo** from 20 to 300 BPM, also while playing, and master **volume**\n- **Loop** playback, zoom (also with two fingers on phones and tablets) and full screen; the screen stays on while playing\n- **Keyboard shortcuts**: Space (play/pause), ←/→ (previous/next measure), ↑/↓ (zoom), F (back to start), L (loop), M (mixer), Esc (clear the section)\n\n### View options\n- Follows Nextcloud's light or dark theme: in a dark theme the score is drawn in light colours on a dark background\n- The whole score on a single line that scrolls sideways, or line breaks where the file has them\n- Short part names on the systems after the first one\n- Lyrics and chord symbols on or off\n- **Transposition** by semitones of the notation (key signatures and chord symbols follow), and optionally of the sound: for example, read a concert-pitch score on a B♭ or E♭ instrument\n\n### Library\n- The sidebar lists the scores by folder, with real-time search across all scores and folders\n- **Favorites**: star your scores and show only your favorites with one click\n- Administrators can choose the folders to scan (paths relative to each user's home); without a setting all user files are scanned\n- Works on desktop and mobile, with a collapsible sidebar\n- Available in English, German, Spanish, French, Italian and Dutch\n\n### Privacy note\nInstrument samples are downloaded by the browser from `gleitz.github.io` (the public MIDI.js soundfonts on GitHub Pages), and the MuseScore/Guitar Pro converter (webmscore) from `cdn.jsdelivr.net`. No score content is sent anywhere outside your Nextcloud: only the names of these public files are requested.",
     "homepage": "https://github.com/micheledimeo/Scores",
     "licenses": [
       "agpl"
@@ -5623,9 +5663,9 @@
     ]
   },
   "snappymail": {
-    "hash": "sha256-wiVt9wTmv9WYXO4mc8fpRix+o8V+3OQnBP0QUIKXJEc=",
-    "url": "https://snappymail.eu/repository/nextcloud/snappymail-3.2.1-nextcloud.tar.gz",
-    "version": "3.2.1",
+    "hash": "sha256-WnnKhGCK5AVzRCbwVpPKyMqgxUaKuk85+hDKL4NeHqM=",
+    "url": "https://snappymail.eu/repository/nextcloud/snappymail-3.3.1-nextcloud.tar.gz",
+    "version": "3.3.1",
     "description": "**Lightweight & fast email client.**\n\n- **Dark mode**\n- **Responsive design**\n- **Full Sieve filtering support**\n- **Almost all IMAP features** including advanced searching\n- **Integration with Nextcloud Unified Search**\n- **Integration with other Nextcloud apps** (Contacts, Files and Calendar)\n- **Multiple mail accounts and identities**\n- **Send & receive OpenPGP encrypted/signed emails** (With full HTML support, ECC keys, or plain text with Mailvelope)\n- **Send & receive S/MIME encrypted/signed emails**\n- **Many security features** (Sodium encrypted passwords, Sec-Fetch, TOTP 2FA, DKIM, prevent tracking, etc.)\n- **Kolab integrations**\n\nAfter enabling in Nextcloud, go to Nextcloud admin panel, \"Additional settings\" and you will see a \"SnappyMail webmail\" section.\nThere, click on the link to go to the SnappyMail admin panel.",
     "homepage": "https://snappymail.eu",
     "licenses": [
@@ -5733,9 +5773,9 @@
     ]
   },
   "socklessmail": {
-    "hash": "sha256-4f2uMpVXCq7XXwWgI+QqIJa7Dvd9h7hCnximDxE7ybs=",
-    "url": "https://github.com/sockless-coding/nextcloud-mail/releases/download/v0.61.0/socklessmail.tar.gz",
-    "version": "0.61.0",
+    "hash": "sha256-0mBY1WZwYmEIMJv9WNPANSaXE3jB68d4CngvIXI/KEg=",
+    "url": "https://github.com/sockless-coding/nextcloud-mail/releases/download/v0.65.2/socklessmail.tar.gz",
+    "version": "0.65.2",
     "description": "**Optional companion to the Sockless Mail External App** (app id `sockless_mail`). Install Sockless Mail first; this app adds nothing on its own.\n\n- **A short address**: the mail page opens at `/apps/socklessmail/` instead of AppAPI's `/apps/app_api/embedded/sockless_mail/sockless_mail`, and the Sockless Mail entry of the app menu points there. AppAPI's address keeps working.\n- **An installable browser app**: from that address the browser can install Sockless Mail as an app, named and pictured like it, which shows the unread count on its icon.\n- **Import from Nextcloud Mail**: users can bring their Nextcloud Mail accounts over with the stored passwords. Mail keeps them encrypted with Nextcloud's secret, so only an app inside Nextcloud can read them; this app hands them to the Sockless Mail External App alone, never to a browser. Nextcloud Mail is not changed.\n\nEverything else, including the mail page itself, still comes from the External App.",
     "homepage": "https://github.com/sockless-coding/nextcloud-mail",
     "licenses": [
@@ -5963,9 +6003,9 @@
     ]
   },
   "taskpath": {
-    "hash": "sha256-U1OSHUDcn0T0GwxE9HKau0d+K+5+JTzykcDgpcx/CJU=",
-    "url": "https://github.com/Taskpath/taskpath-nextcloud/releases/download/v0.9.1/taskpath-0.9.1.tar.gz",
-    "version": "0.9.1",
+    "hash": "sha256-7XLSx7+yE5NoeP27jdSopbgLFapMOmr5kCehq+KyNok=",
+    "url": "https://github.com/Taskpath/taskpath-nextcloud/releases/download/v0.9.2/taskpath-0.9.2.tar.gz",
+    "version": "0.9.2",
     "description": "Scans, invoices, letters and contracts land in one shared folder and stay there, because filing them by the house rules is nobody's job. Taskpath recognises each document and proposes a name and a folder following the conventions your archive already uses, learned from the names of what is already filed. Someone approves it on the Taskpath page, and the app files it.\n\n- **Shared, with Nextcloud's own permissions.** The intake folder is shared with the same people as the archive. Everyone sees only the documents they can open in Files, and can approve only where they could put the document themselves. The move is made as that person.\n- **Autonomy is earned, per kind of document.** After a run of approvals nobody changed, the archive's owner can let Taskpath file that kind by itself. It still checks each document and asks when anything is unusual; one undo turns it off.\n- **Everything is on record.** Who dropped a document, who approved it, and why it was filed by itself, with the checks that passed.\n\n**What leaves your Nextcloud:** the documents put in the intake folder (read while this server waits; Taskpath keeps no copy) and the names of folders and files in the archive you choose. Nothing else. Taskpath has no access to your Nextcloud; this app does the filing. Processed in the EU.\n\nRequires a Taskpath workspace: connecting creates one in two steps. Free to start, no card needed.",
     "homepage": "https://taskpath.eu",
     "licenses": [
@@ -5983,9 +6023,9 @@
     ]
   },
   "tasks_board": {
-    "hash": "sha256-Y/oouu+0ZmmcodVrQIIe+xFA3/pgwLWteaxRYpmO9v8=",
-    "url": "https://github.com/its-sven/Tasks-Board/releases/download/v1.7.0/tasks_board.tar.gz",
-    "version": "1.7.0",
+    "hash": "sha256-eHaxwboSTr8VPFwRFRShgANt/z3Hr+tDGo1GMDyuowM=",
+    "url": "https://github.com/its-sven/Tasks-Board/releases/download/v1.7.1/tasks_board.tar.gz",
+    "version": "1.7.1",
     "description": "Tasks Board is based on the [Nextcloud Tasks](https://github.com/nextcloud/tasks) app and uses the same CalDAV task lists. Both apps can be enabled side by side, so you can try it without moving any data.\n\nOn top of the familiar task list it adds:\n\n- **Board** (Kanban) with the columns Open, In progress, Waiting and Done. Drag cards between columns, sort them by hand, show rows per priority, list, main task, tag or person.\n- **Table** with columns you can show, hide, move and sort, subtasks as a tree below their main task, and quick changes right in the cells (status, priority, person, due date).\n- **Timeline**: projects and their subtasks as bars from the start to the due date. Drag them to plan (a project takes its subtasks along), draw the dates of new tasks, dependencies between tasks (arrows, dependent tasks move along), group by list or person, points for tasks with one date, marks for subtasks outside their project.\n- **Dashboard** with the current state, the distribution per person, list, project, priority and tag, the history of the last weeks and the tasks that need attention. Filter by lists, project, persons and tags.\n- **Assign tasks** to a person who has access to the list, with notifications when a task is assigned, completed or commented.\n- **Comments** below the notes for the current state of a task, stored in the task itself; the newest one shows on the board card.\n- **Live updates:** changes by others, from other windows or from CalDAV clients appear without reloading, and so do lists that are new, shared with you or deleted. With Client Push (notify_push) changes in shared lists appear right away.\n- **Lists for a group:** create a list and share it with a group in one step.\n- **Import** of iCalendar files (.ics) into a list with all information, for example the export of another list.\n- **Waiting and follow-up:** mark a task as waiting until a date and get a reminder on that day; start and due date stay as planned. Administrators can choose the waiting tag.\n- **Templates:** copy a task with all its subtasks from a template list.\n- **Fixed tag list** that is suggested to everyone (set by administrators).\n- **Notes editor** with a Markdown toolbar and checklists you can tick off directly.\n- **Preview when pointing at symbols:** the note, checklist, subtasks, comments, dependencies, dates or reminders of a task in a small window (can be switched off).\n- Multi-select with actions for all selected tasks, keyboard shortcuts, collapsible subtasks (one button opens or closes them all), automatic progress of main tasks, one button for completed tasks, collections in your own order, card or compact list style, sidebars you can resize and collapse.\n\nTasks can be synchronized with any CalDAV client (Thunderbird, Evolution, KDE Kontact, DAVx⁵ …), just like with the Tasks app.\n\nTasks Board is an independent project and not affiliated with Nextcloud GmbH.",
     "homepage": "https://github.com/its-sven/Tasks-Board",
     "licenses": [
@@ -6363,8 +6403,8 @@
     ]
   },
   "uniteos_notifier": {
-    "hash": "sha256-yoNEdBloqNFtXTZsR4EN1PoTlGRjQKObaZ2B+qSFp4g=",
-    "url": "https://git.wechange.de/api/v4/projects/467/packages/generic/uniteos_notifier/main/uniteos_notifier.tar.gz",
+    "hash": "sha256-vaWgvCrCGCfm5ygADrXCKR/nRTU9DFar/FQZg59ajus=",
+    "url": "https://git.wechange.de/api/v4/projects/467/packages/generic/uniteos_notifier/1.0.6/uniteos_notifier.tar.gz",
     "version": "1.0.6",
     "description": "This app allows forwarding Nextcloud events for a deeper integration into UniteOS developed by wechange eG by presenting a selected set of events as user notifications.",
     "homepage": "",
@@ -6573,9 +6613,9 @@
     ]
   },
   "verein": {
-    "hash": "sha256-eTmW4JvbnyWac08Q4zkFZRtPm9l4K9OyQ+FIBQbK1So=",
-    "url": "https://github.com/ghostsailorgit/nextcloud-vereinsverwaltung/releases/download/v1.24.0/verein-v1.24.0.tar.gz",
-    "version": "1.24.0",
+    "hash": "sha256-uwps6mWvtQmQ65A41BVuBZYNIND2cjk9O6R/E8hCFPQ=",
+    "url": "https://github.com/ghostsailorgit/nextcloud-vereinsverwaltung/releases/download/v1.26.0/verein-v1.26.0.tar.gz",
+    "version": "1.26.0",
     "description": "Manage the members, membership fees and SEPA direct debits of one or several clubs – inside your own Nextcloud, with the data staying on your server.\n\n- **Several clubs in one installation.** A person can belong to several clubs, each with its own date joined, position and SEPA mandate. Each club has its own bank accounts and creditor identifier.\n- **Members:** personal details, position (member, treasurer, board), joined/left, founding member, deceased; CSV import with preview and duplicate check; deactivate instead of delete.\n- **Groups** inside a club, e.g. training groups or departments, with joining and leaving recorded for each stay.\n- **Fees:** fee categories per club (including fee-exempt), by age if needed, paid yearly, half-yearly, quarterly or monthly, with an optional admission fee and own payment text; a group can add a fee of its own. A fee run with preview (optionally pro rata for new members), unpaid/paid/overdue status and payment reminder letters by email (through the Nextcloud mail server) or as PDF.\n- **SEPA direct debit** (pain.008.001.02) per club and bank account, validated against the official schema; fees are never collected before they are due, and anything that cannot be collected is listed with the reason. Optionally, members get an advance notice of the collection by email. A booking summary per collection (without names) helps to split the credit in the bookkeeping.\n- **Emails** with the club's own text and logo, e.g. a membership confirmation on request.\n- **Membership report** for sports federations: members by year of birth and gender, as a table and as an XML file of the DOSB interface.\n- **Permissions per club**, assigned as roles or derived automatically from a member's position via their linked Nextcloud account.\n- **My data:** linked members see (and download) what the club has stored about them.\n- **Club calendar** with birthdays and membership anniversaries, visible only to the Nextcloud groups you choose.\n- **Data protection:** audit log without personal data in plain text, personal data export, anonymization, daily backups with restore.\n\nNo extra PHP extensions, tools or system cron are needed. **Please** check the first SEPA file with your bank's validation tool before the first real collection.",
     "homepage": "https://github.com/ghostsailorgit/nextcloud-vereinsverwaltung",
     "licenses": [
@@ -6583,9 +6623,9 @@
     ]
   },
   "vereinsbuchhaltung": {
-    "hash": "sha256-FKdRKJ8Cj+ubFBUhh9FITb9s/A+4ampl9UHOXRcrfDQ=",
-    "url": "https://github.com/AndiMb/nc_vereinsbuchhaltung/releases/download/v0.58.0/vereinsbuchhaltung-0.58.0.tar.gz",
-    "version": "0.58.0",
+    "hash": "sha256-VkCl+B3ETeF7w01aVPUKOqYdx1T0d4YVaHBnSeIdwqQ=",
+    "url": "https://github.com/AndiMb/nc_vereinsbuchhaltung/releases/download/v0.59.0/vereinsbuchhaltung-0.59.0.tar.gz",
+    "version": "0.59.0",
     "description": "**Accounting for nonprofit clubs – fully within your own Nextcloud.**\n\nFor treasurers of small and medium-sized clubs who don't run separate\naccounting software and don't want their financial data in some provider's\ncloud. Your data stays wherever your Nextcloud is hosted.\n\nYou don't need to be an accountant: in **simple mode** you record an \"income\"\nor \"expense\" with amount, date and category – the app handles double-entry\nbookkeeping in the background. If you'd rather set debit and credit yourself,\nswitch to expert mode.\n\n**[▶ The app in two minutes (video)](https://youtu.be/QxIaGEKdo5s)** –\nkeep the books, collect membership fees, write invoices, plan and prepare\nthe audit.\n\n## The workflow\n\n1. **Import a bank statement** – CSV-CAMT, CAMT.053 (XML) or MT940 from your\n   online banking; the app detects the format from the content, the file\n   extension doesn't matter. Transactions already present are recognized and\n   skipped, even across formats. A watch folder can even pick up new\n   statements on its own, without a manual import.\n2. **Assign transactions** – every bank entry gets a counter-account. Rules\n   handle recurring assignments (rent, membership fees, charges)\n   automatically.\n3. **Attach receipts** – photo or PDF, either in a Nextcloud folder of your\n   choice or stored inside the app. Or as a watch folder: whatever you drop\n   into it in the Files app can be picked when booking, the app suggests\n   matching receipts, and the overview reports what is not yet assigned to\n   an entry.\n4. **Evaluate and report** – treasurer's report for the general assembly,\n   short report for board meetings, exports for the audit.\n\n## What the app can do\n\n- **Double-entry bookkeeping** with a freely definable chart of accounts; a\n  standard chart of accounts for clubs is included\n- **Treasurer's report** and **short report** as print-ready pages (Ctrl+P),\n  optionally with your club's logo and accent color; the treasurer's report\n  also as a PDF file, optionally filed automatically when the year is closed\n- **Financial plan** with plan/actual comparison, comparison with the previous year and freezable plan snapshots\n- **Structured report** by template, e.g. as a budget for funding bodies or as a result per project\n- **Nonprofit status:** spheres following the German four-sphere model\n  (ideational, asset management, purpose-related business, commercial\n  business) and reserves per § 62 AO\n- **Membership fees & SEPA direct debit** (optional, can be enabled as\n  needed): member management with CSV import, direct debit mandates on paper\n  or electronic, contribution groups with an interval, pre-notification and\n  collection as a pain.008 file for your bank with a release before\n  submission, bank reconciliation, returned debits with dunning, and a \"My\n  contribution\" area for members – its own tab in the main navigation; if you\n  don't need the module, you never see it\n- **Open items** – keep track of unpaid receivables with due dates\n- **Multi-year trend** and result per reporting group\n- **Freely definable fiscal year:** it does not have to match the calendar\n  year – October–September, the school year August–July or half-year\n  periods (semesters) are just as possible\n- **Year-end closing:** a finalized fiscal year can no longer be changed;\n  continuous, gap-free posting numbers per fiscal year\n- **Change log:** who changed what, and when\n- **Backup and migration:** the entire data set encrypted in a single file,\n  restorable on another Nextcloud as well\n- **Roles:** administrator, bookkeeper and auditor – the audit role gets\n  read access to everything without being able to change anything\n- **On the go:** dedicated view for smartphones, photograph receipts\n  directly\n- **Annual audit:** all receipts for a year as a ZIP, print-ready quick\n  guide for the auditor, completeness check of posting numbers and\n  reconciliation of a cash account against the bank statement\n\n## Member management & SEPA direct debit (optional)\n\nFor clubs that collect their membership fees by direct debit: a tab of its own\n(\"Contributions\"), enabled when needed. If you don't need the module, you\nnever see it.\n\n- **Members:** member list with a record per member, intake assistant, CSV\n  import of whole member lists, leaving, information under Art. 15 GDPR and\n  anonymization; the email addresses for a bulk mail can be copied with one\n  click\n- **SEPA mandates:** on paper or electronically via a one-time link, with\n  history, suspension, revocation and a warning before they expire\n- **Contribution groups:** lower limit and allowed intervals (monthly to\n  annual), assignments with a preview, members who pay no fee\n- **Collection:** pre-notification by email, release before submission,\n  collection file (pain.008) for your bank, timeline of collection dates and\n  bank reconciliation with matching suggestions\n- **Returned debits & dunning:** reasons in plain language, payment request\n  with payment details and a GiroCode per item, dunning levels, fees passed on\n  if you wish\n- **\"My contribution\" for members:** maintain contact details, contribution,\n  interval and mandate themselves – with a preview and a confirmation email –,\n  plus contribution confirmation and data overview\n- **Task clipboard:** shows in the header what needs doing next\n\nA **sample club** can be created with one click to try everything out\nrisk-free, and removed again with another click.\n\nExisting data from \"zero Buchhaltung\" can be taken over via its xbuc files.\n\nFull manual in German and English: see documentation.",
     "homepage": "https://github.com/AndiMb/nc_vereinsbuchhaltung",
     "licenses": [
