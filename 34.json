@@ -1131,9 +1131,9 @@
     ]
   },
   "crewledger": {
-    "hash": "sha256-EGkVAfbMmtmULSRMu2+UmBssY8uMeArJ0E11al19zjI=",
-    "url": "https://github.com/jnovgrod/crewledger/releases/download/v0.5.1/crewledger-0.5.1.tar.gz",
-    "version": "0.5.1",
+    "hash": "sha256-mrfsxcS7Vj1ZCZhx7pTz/AWojs95zKniun8dQeWF5SM=",
+    "url": "https://github.com/jnovgrod/crewledger/releases/download/v0.6.0/crewledger-0.6.0.tar.gz",
+    "version": "0.6.0",
     "description": "CrewLedger tracks crew hours against jobs for small fabrication, machining and field-service shops.\n\n- Phone time entry by each worker or by a foreman for a whole crew\n- Job, quote and overhead codes, with work location recorded on every hour\n- Approvals, pay-period close and payroll spreadsheet export\n- Quotes with automatic numbering, a quote folder and a filled-in copy of your estimate template\n- Office page for companies, people and jobs\n- Won quotes become jobs: job number, folders, crew chat and Deck card in one step\n- Deck cards for quotes and jobs, archived when a job closes or a quote has been lost a while\n- A Talk chat for each job, with the crew and a shared folder for photos and drawings\n- Receipts and supplier invoices from the phone or the office, filed with the job\n- Purchasing: a supplier list, a material list per job, quote requests, purchase orders as PDFs, receiving from the phone, and invoices checked against their PO",
     "homepage": "https://github.com/jnovgrod/crewledger",
     "licenses": [
@@ -1341,9 +1341,9 @@
     ]
   },
   "deepvault": {
-    "hash": "sha256-25yxP2ds9m+YqXAcaQUzkJ4/RhCb+TM5YiHwoSLnS0A=",
-    "url": "https://github.com/7uk3y/DVwitness-nextcloud/releases/download/v1.0.0/deepvault-1.0.0.tar.gz",
-    "version": "1.0.0",
+    "hash": "sha256-PKW5Z6eYYpc+EjwwCZDJ6y2GnVisiUB2c2S76T26xQo=",
+    "url": "https://github.com/7uk3y/DVwitness-nextcloud/releases/download/v1.0.1/deepvault-1.0.1.tar.gz",
+    "version": "1.0.1",
     "description": "DeepVault Witness turns Nextcloud into a tamper-evident compliance witness. Seal files manually from the Files explorer or automatically whenever a document is signed in LibreSign—anchoring SHA-256 hashes, signer attestations, and timestamps into an external, forward-linked cryptographic ledger.\n\n**Why an Independent 3rd-Party Witness?**\n\nSelf-hosted systems are only as trustworthy as local server control: databases, file timestamps, and even local signature records can be modified or replaced by anyone with administrative or host access. When a contract, SOP, quality record, or signed agreement faces an audit or litigation, the first question asked is: *\"Could this document have been altered after the fact?\"*\n\nDeepVault eliminates that doubt with **out-of-band cryptographic witnessing**: every seal binds the document's SHA-256 fingerprint, actor attestation, and UTC timestamp to an external, forward-chained mathematical ledger outside your Nextcloud server—independently proving that nothing has been altered since signing.\n\n**Key Features**\n\n- **Seal Any File Type (Not Just PDFs)** — Cryptographically witness any binary or document in Nextcloud (`DOCX`, `XLSX`, `PDF`, `JPG/PNG`, `CAD/STEP`, `DICOM`, archives, or process control records) directly from the Files `...` menu, plus configurable LibreSign auto-sealing (final signature only, every signature event, or manual-only).\n- **Live Drift Detection** — Inline shield badges show green when a file matches its latest seal and turn red immediately if file bytes are modified after signing.\n- **Tamper-Evident Verification Dossiers** — Generate printable, audit-ready PDF/HTML dossiers detailing the full chronological seal chain, drift transitions, and signer attributions.\n- **Compliance-Ready Audit Exports** — Download Asset Manifest and Cryptographic Ledger Audit CSVs directly from Administration → Security.\n- **Granular UI Visibility** — Restrict manual sealing UI to all users, admins only, or specific Nextcloud groups while keeping background LibreSign sealing active.\n- **Read-Only Lapsed Guarantee** — Even if a trial expires or a seal limit is reached, existing dossiers and CSV audit exports remain permanently accessible.\n\n**Compliance Alignment**\n\nProvides technical controls (using **FIPS 180-4 SHA-256** cryptographic hashing and forward-linked audit chains) supporting **FDA 21 CFR Part 11**, **GxP** (GMP/GLP/GCP), **ISO 9001**, **AS9100** (Aerospace), **CMMC / NIST SP 800-171**, **FINRA**, **SOX**, and **Proof of Delivery** recordkeeping workflows.\n\n**Plans & External Service Notice**\n\n- Connects to the hosted **DeepVault Cryptographic Ledger** (`https://getdeepvault.com`).\n- **14-Day Free Trial:** 1-click activation from Nextcloud Security Settings (up to 500 seals, no credit card required).\n- **Pro & Enterprise:** Self-serve Pro upgrades inside Nextcloud; unlimited seals, Bring-Your-Own-S3 (BYOS), and custom integrations available at https://getdeepvault.com.\n\n**Support:** Contact [support@getdeepvault.com](mailto:support@getdeepvault.com).",
     "homepage": "https://getdeepvault.com",
     "licenses": [
@@ -1431,8 +1431,8 @@
     ]
   },
   "digitalsignage": {
-    "hash": "sha256-o4lMRckMbieje8GNRB7Xn72VIMQ9OXGQ3zfg6RPb3CM=",
-    "url": "https://github.com/lmaertin/nextcloud-digitalsignage/releases/download/v0.9.9/digitalsignage-0.9.9.tar.gz",
+    "hash": "sha256-lgt48Ob+UX0L5DAbKjAUKoBTXRNHvoIaOvPSokP8Kko=",
+    "url": "https://github.com/lmaertin/nextcloud-digitalsignage/releases/download/v0.9.10/digitalsignage-0.9.10.tar.gz",
     "version": "0.9.9",
     "description": "Transform Nextcloud into a professional digital signage solution\n\nDisplay calendar events with optional descriptions, weather information and media slideshows (images and videos) on public screens without requiring login. Choose the visible widgets independently for each display preset and let the layout adapt automatically. Perfect for offices, schools, shared spaces and reception areas.\n\n**Key Features:**\n\n- **Calendar Integration** – Display upcoming events from multiple Nextcloud calendars\n- **Event Descriptions** – Optionally show sanitized calendar descriptions below events, limited to three lines\n- **Media Slideshows** – Automated playback of images (JPG, PNG, GIF, WebP) and videos (MP4, WebM, MOV, MKV) from Nextcloud folders\n- **Media Refresh Interval** – Configure how often displays check media folders for changes, in minutes\n- **Video Support** – Native HTML5 video playback with muted autoplay and automatic transitions\n- **Weather Information** – Real-time weather data and icons with a location configurable per display\n- **Display Locations** – Search locations with OpenStreetMap, automatically set weather coordinates and the matching timezone\n- **Customizable Appearance** – Configure layout, colors and font sizes per text class\n- **Preset System** – Switch media folders, crop modes, intervals and visible widgets remotely\n- **Widget Selection** – Enable or disable the slideshow, weather and calendar independently per preset\n- **Smart Event Filtering** – Rule-based event exclusion with match modes, \"show only\" inversion, autocomplete and live preview\n- **Multi-Display Support** – Manage multiple displays with separate tokens and preset assignments\n- **Per-Display Settings** – Configure the display name, timezone and weather location independently for each display\n- **Remote Control** – Change presets through the control API without UI access\n- **Instant Display Messages** – Send short-lived plain-text overlays to individual displays through their control tokens\n- **Notification Sound** – Play a built-in tone or a selected MP3/WAV file when a new instant message appears\n- **Public Access** – Dedicated view tokens for displays without login requirement\n- **Multi-Language** – Available in English, German (formal/informal), French, Dutch, Spanish, Italian, Norwegian Bokmål\n\n**Perfect for:**\nReception screens, meeting room displays, office dashboards, school information boards, team calendars, shared workspace displays.",
     "homepage": "https://github.com/lmaertin/nextcloud-digitalsignage",
@@ -1856,6 +1856,16 @@
     "version": "0.8.0",
     "description": "Familytable is a shared weekly meal plan for families.\n\n- **Vote:** everyone suggests dishes (free text or recipes from the Cookbook app) and votes with 👍. A meal can have several dishes (dumplings, red cabbage, a side for the kids).\n- **Decide:** until a deadline in the previous week everyone can join in, afterwards the parents decide – one by one or with \"take the leaders\".\n- **Shop:** the ingredients of the chosen recipes land on the shopping list as suggestions: need it, partly have it, or have it.\n- **Shopping list** with quantities, partial amounts (\"need 1 l, have 0.5 l\"), units that merge automatically (500 ml + 1 l = 1.5 l), quick-add tiles with icons, autocomplete and \"often bought\".\n- **Several lists**, e.g. one per store; items land on the right list by category. Optionally linked to the Nextcloud app Groceries.\n- **Members in the app:** add Nextcloud accounts as parents or children, no group needed. Several families (patchwork) are supported.\n- **Recipes** are read directly from the Cookbook folder.\n- **JSON API** with app passwords (Login Flow v2) for mobile apps, e.g. the Familytable iOS app with an iPad kitchen display mode.\n\nFamilytable has no public pages: everything needs a Nextcloud login. The user interface is currently in German.",
     "homepage": "https://github.com/holger-dev/nc_familytable",
+    "licenses": [
+      "agpl"
+    ]
+  },
+  "famstock": {
+    "hash": "sha256-jtJx84zuvixRgiKY3g2//89e8PZRMZcPbvNrP1veatQ=",
+    "url": "https://github.com/agautheron/nextcloud-famstock/releases/download/v1.2.1/famstock.tar.gz",
+    "version": "1.2.1",
+    "description": "Keep track of your family's gear: who owns what, which size, where it is stored and what can be handed down.\n\n- **Shared inventory** for the whole family (optionally restricted to one group)\n- **Your own categories**: shoes, bikes, skis and ski boots out of the box; anyone can add more (rollers, helmets, coats…) with their own size label and **extra fields** (text, number, date, yes/no, list of choices)\n- For each item: owner, size, quantity, storage location, condition (new → to give away), purchase date and price, notes and **a photo**\n- **Loans**: what you lent and to whom, what you borrowed, due dates, history and **overdue reminders**\n- Mobile-friendly: take the picture with your phone, +/- quantity buttons, suggestions for owners, brands and locations\n- **QR labels** to print and stick on boxes or skis: scanning one opens the item\n- Cards or a **sortable list**, search, filters, **CSV export** and **import from CSV, Excel or LibreOffice files**\n- **OCS API** with offline sync support, used by the [Nextcloud Stock Android app](https://github.com/agautheron/nextcloud-famstock-android) (available on F-Droid)\n\nNo build step, no external service: pictures are stored in Nextcloud's app data.",
+    "homepage": "https://github.com/agautheron/nextcloud-famstock",
     "licenses": [
       "agpl"
     ]
@@ -2331,10 +2341,10 @@
     ]
   },
   "folder_video_player": {
-    "hash": "sha256-wjZJHiVWnavndtHQw++nqTPzliEhqSsFvrx/JziSvgk=",
-    "url": "https://github.com/castrocristiano/nextcloud-video-player/releases/download/v0.1.11-94/folder_video_player-v0.1.11-94.tar.gz",
-    "version": "0.1.11",
-    "description": "A lightweight, strictly read-only video catalog and HTML5 player for Nextcloud 30-35 inspired by lan-video-player. Supports hybrid folder configuration (global admin folders and per-user personal folders), relational database persistence for playback sessions, multi-device resume progress and preferences, HTTP Range (206 Partial Content) streaming, optional in-memory FFmpeg transcoding, local subtitles (.vtt and .srt), YouTube-style fullscreen controls, and multi-language localization (English default and Brazilian Portuguese).",
+    "hash": "sha256-R+9bfSHZH4kbQECA4vW3l4NdHIpMWKoogDlAP80AmhY=",
+    "url": "https://github.com/castrocristiano/nextcloud-video-player/releases/download/v0.1.12-108/folder_video_player-v0.1.12-108.tar.gz",
+    "version": "0.1.12",
+    "description": "A lightweight, strictly read-only video catalog and HTML5 player for Nextcloud 30-35 inspired by lan-video-player. Supports hybrid folder configuration (global admin folders and per-user personal folders), relational database persistence for playback sessions, multi-device resume progress and preferences, HTTP Range (206 Partial Content) streaming, optional in-memory FFmpeg transcoding, local subtitles (.vtt and .srt), YouTube-style fullscreen controls, and multi-language localization (English default, Brazilian Portuguese, and Spanish).",
     "homepage": "https://github.com/castrocristiano/nextcloud-video-player",
     "licenses": [
       "agpl"
@@ -2371,9 +2381,9 @@
     ]
   },
   "forms": {
-    "hash": "sha256-oedW/HfuQwLixgnX+X8h+ktvFzx2t3WF+pV/PO69L2A=",
-    "url": "https://github.com/nextcloud-releases/forms/releases/download/v5.4.6/forms-v5.4.6.tar.gz",
-    "version": "5.4.6",
+    "hash": "sha256-72Xtl+GvQZmRurlGZBhD4/WnQiL6AQ8EPW7sJNqgP2Y=",
+    "url": "https://github.com/nextcloud-releases/forms/releases/download/v5.5.0/forms-v5.5.0.tar.gz",
+    "version": "5.5.0",
     "description": "**Simple surveys and questionnaires, self-hosted!**\n\n- **📝 Simple design:** No mass of options, only the essentials. Works well on mobile of course.\n- **📊 View & export results:** Results are visualized and can also be exported as CSV in the same format used by Google Forms.\n- **🔒 Data under your control!** Unlike in Google Forms, Typeform, Doodle and others, the survey info and responses are kept private on your instance.\n- **🧑‍💻 Connect to your software:** Easily integrate Forms into your service with our full-fledged [REST-API](https://github.com/nextcloud/forms/blob/main/docs/API_v3.md).\n- **🙋 Get involved!** We have lots of stuff planned like more question types, collaboration on forms, [and much more](https://github.com/nextcloud/forms/milestones)!",
     "homepage": "https://github.com/nextcloud/forms",
     "licenses": [
@@ -2571,9 +2581,9 @@
     ]
   },
   "golblick": {
-    "hash": "sha256-/j7JUOH1izyAZ8NcuvkATlVILJY03uXUrfVa+pJzqUY=",
-    "url": "https://github.com/AkshayRao27/golblick/releases/download/v2026.12.0/golblick-nextcloud-2026.12.0.tar.gz",
-    "version": "2026.12.0",
+    "hash": "sha256-2yt33E2NydamHel3eWqYy7iXQt89wm6b0YK+qv61wA0=",
+    "url": "https://github.com/AkshayRao27/golblick/releases/download/v2026.12.1/golblick-nextcloud-2026.12.1.tar.gz",
+    "version": "2026.12.1",
     "description": "Shows Insta360 `.insp` photos as levelled panoramas instead of a generic icon in Files and Memories, with a button to look around each one as a sphere.\n\nThe camera stores the two lenses' fisheye images rather than a panorama, so this app builds the panorama in plain PHP using GD, which Nextcloud already requires. Photos need no new server-side dependency and no external programs.\n\nOptionally, it stitches `.insv` videos too, in the background with ffmpeg, into ordinary 360° MP4s that play as a sphere steadied by the camera's motion sensor and can show up in Memories. That's off until you switch it on.\n\n⚠️ Needs `\"insp\": [\"image/jpeg\"]` added to `config/mimetypemapping.json`, which has side effects. Read the [README](https://github.com/AkshayRao27/golblick/blob/main/nextcloud-app/README.md) before installing. The app's admin settings page can add it for you, and checks the rest of the setup.",
     "homepage": "https://github.com/AkshayRao27/golblick",
     "licenses": [
@@ -4601,20 +4611,20 @@
     ]
   },
   "nexusloginguard": {
-    "hash": "sha256-88MECWQPGkQUlYgwgGAidxbtpRHFBd7uDpUEkIcoBis=",
-    "url": "https://github.com/nexusbuilding/nexusloginguard/releases/download/v1.2.0/nexusloginguard-1.2.0.tar.gz",
-    "version": "1.2.0",
-    "description": "**Login Guard** shows who failed to log in, how often, from where – and why an account or IP is currently throttled or blocked by Nextcloud's brute-force protection.\n\n- **Security dashboard**: world map of failed logins, rejected requests and admin logins per country, detection of attack patterns (password spraying, distributed attacks on one account, unusual spikes), a security check of the instance (2FA, admins, password policy, public links, reverse proxy …) and a live event feed\n- **Security alerts** to selected users and groups via the notification bell, push to the mobile apps and e-mail: admin login from a new country, attack detected, account locked by the password policy\n- **Per-user overview** of failed logins (24 h / 7 days / selected range), last IP, client and reason (wrong password, unknown login name, disabled account, failed 2FA)\n- **Live brute-force status** read directly from Nextcloud (works with the database and the Redis backend): throttled with current delay, or blocked (HTTP 429) – including a human readable reason\n- **Unblock** an account (all its IPs of the last 48 h) or a single IP with one click, optionally re-enable disabled accounts\n- **Password policy integration**: shows the \"maximum login attempts\" counter per account, detects accounts locked by the policy and unlocks them with one click\n- **Permanent blocking**: block single IPs or whole networks (optionally for a limited time) and block countries – or allow only selected countries. Blocked clients get 403 for every request (web, WebDAV, apps, public links). Country data comes from the public RIR statistics, no license key needed. Exceptions, self lock-out protection and an emergency switch via occ included\n- **Statistics**: failed logins per day, reasons, top accounts and top IPs\n- **IP check** for any address, even for attempts that happened before the app was installed\n- **Audit trail** of every unblock action, also written to the Nextcloud log\n- **Delegation**: besides admins, selected groups (e.g. team leads or helpdesk) can be granted access in *Administration settings → Security*\n- Configurable retention (default 90 days), automatic cleanup\n\nNote: Nextcloud throttles per IP address (IPv6: /64 network), not per account. Make sure `trusted_proxies` is configured correctly when running behind a reverse proxy.",
+    "hash": "sha256-rQ5W3CUf3cH8gRT+XQDEbT4q1pP+9Vzg3Qu65M33M9o=",
+    "url": "https://github.com/nexusbuilding/nexusloginguard/releases/download/v1.3.0/nexusloginguard-1.3.0.tar.gz",
+    "version": "1.3.0",
+    "description": "**Login Guard** shows who failed to log in, how often, from where – and why an account or IP is currently throttled or blocked by Nextcloud's brute-force protection.\n\n- **Security dashboard**: world map of failed logins, rejected requests and admin logins per country, detection of attack patterns (password spraying, distributed attacks on one account, unusual spikes), a security check of the instance (2FA, admins, password policy, public links, reverse proxy …) and a live event feed\n- **Security alerts** to selected users and groups via the notification bell, push to the mobile apps and e-mail: admin login from a new country, impossible travel, attack detected, critical changes (new admin, 2FA disabled, app enabled, new app password), account locked by the password policy\n- **Active protection**: automatic temporary blocks for attacking addresses, trap login names (honeypot) and administrator access only from allowed networks or countries\n- **Session overview**: all browser sessions and app passwords of all accounts, end them individually or sign an account out everywhere\n- **Public links**: find links without password and give them an expiration date or delete them in bulk\n- **Per-user overview** of failed logins (24 h / 7 days / selected range), last IP, client and reason (wrong password, unknown login name, disabled account, failed 2FA)\n- **Live brute-force status** read directly from Nextcloud (works with the database and the Redis backend): throttled with current delay, or blocked (HTTP 429) – including a human readable reason\n- **Unblock** an account (all its IPs of the last 48 h) or a single IP with one click, optionally re-enable disabled accounts\n- **Password policy integration**: shows the \"maximum login attempts\" counter per account, detects accounts locked by the policy and unlocks them with one click\n- **Permanent blocking**: block single IPs or whole networks (optionally for a limited time) and block countries – or allow only selected countries. Blocked clients get 403 for every request (web, WebDAV, apps, public links). Country data comes from the public RIR statistics, no license key needed. Exceptions, self lock-out protection and an emergency switch via occ included\n- **Statistics**: failed logins per day, reasons, top accounts and top IPs\n- **IP check** for any address, even for attempts that happened before the app was installed\n- **Audit trail** of every unblock action, also written to the Nextcloud log\n- **Delegation**: besides admins, selected groups (e.g. team leads or helpdesk) can be granted access in *Administration settings → Security*\n- Configurable retention (default 90 days), automatic cleanup\n\nNote: Nextcloud throttles per IP address (IPv6: /64 network), not per account. Make sure `trusted_proxies` is configured correctly when running behind a reverse proxy.",
     "homepage": "https://github.com/nexusbuilding/nexusloginguard",
     "licenses": [
       "AGPL-3.0-or-later"
     ]
   },
   "ng_backup": {
-    "hash": "sha256-hkYnIzWhK+81+HDYI6h+upQOEtXKGtHXzqQLJ16Hibw=",
-    "url": "https://github.com/dillardblom/ng_backup/releases/download/v1.2.1/ng_backup-1.2.1.tar.gz",
-    "version": "1.2.1",
-    "description": "Back up your whole Nextcloud — data directory, database and configuration — encrypted and\nincremental, to storage you choose. Restore single files, folders, a user, or the whole server from\nthe web interface or `occ`. No shell access or external tools needed, so it also runs on Nextcloud\nAll-in-One and hosted Nextcloud.\n\n**If you like NG Backup, don't forget to give the app a star in the app store and the\n[repository](https://github.com/dillardblom/ng_backup) a star on GitHub!**\n\n**Where to**\n- S3 and S3-compatible storage, SFTP, WebDAV, SMB, FTP, Swift or a local path (NFS mount), through\n  the connection code of the External storage app. A location is never mounted and never shows up\n  in Files.\n\n**How**\n- Deduplicated, compressed and encrypted (XChaCha20-Poly1305) on the server before upload, streamed\n  straight to the location: no local copy, no double disk space. Unchanged files are not read again.\n- Database dump through Nextcloud's own connection, in one consistent transaction (PostgreSQL,\n  MySQL/MariaDB, SQLite).\n- Runs in short steps from the background jobs, so a server or container restart does not lose a\n  running backup.\n- Daily schedule, retention policy, and `occ backup:verify` (optionally `--deep`) to check that a\n  backup can be read.\n\n**Safe**\n- Up to three passphrases plus a recovery kit; the passphrase is the actual key.\n- Deletion delay and append-only locations against ransomware or a compromised server; S3 object\n  lock supported.\n- Admin notifications on failures, stale backups and changes to keys and locations.\n\n**Restore**\n- Files and folders into a new folder, merged, or replacing the original — through Nextcloud, so\n  overwritten files keep a version and removed ones go to the trash.\n- One user (account, files, calendars, contacts) via user_migration.\n- The whole server onto a fresh installation (disaster recovery).\n\nNG Backup needs Nextcloud's background jobs on system cron (a real cron line, not only the setting).\nRead \"Known limitations\" in the README before you rely on it, and test a restore. Feedback is very\nwelcome in the [issues](https://github.com/dillardblom/ng_backup/issues).\n\nDeveloped and sponsored by [Ensembia](https://www.ensembia.com). We can offer (paid) assistance if\nyou need help with restoring a backup after a crash.",
+    "hash": "sha256-M1eP6gA+yLSb1uqX/4n2uzNTsk3Y6j7yF+YfE2+YGFc=",
+    "url": "https://github.com/dillardblom/ng_backup/releases/download/v1.3.0/ng_backup-1.3.0.tar.gz",
+    "version": "1.3.0",
+    "description": "Back up your whole Nextcloud — data directory, database and configuration — encrypted and\nincremental, to storage you choose. Restore single files, folders, a user, or the whole server from\nthe web interface or `occ`. No shell access or external tools needed, so it also runs on Nextcloud\nAll-in-One and hosted Nextcloud.\n\n**If you like NG Backup, don't forget to give the app a star in the app store and the\n[repository](https://github.com/dillardblom/ng_backup) a star on GitHub!**\n\n**Where to**\n- S3 and S3-compatible storage, SFTP, WebDAV, SMB, FTP, Swift or a local path (NFS mount), through\n  the connection code of the External storage app. A location is never mounted and never shows up\n  in Files.\n\n**How**\n- Deduplicated, compressed and encrypted (XChaCha20-Poly1305) on the server before upload, streamed\n  straight to the location: no local copy, no double disk space. Unchanged files are not read again.\n- Database dump through Nextcloud's own connection, in one consistent transaction (PostgreSQL,\n  MySQL/MariaDB, SQLite).\n- Runs in short steps from the background jobs, so a server or container restart does not lose a\n  running backup.\n- Daily schedule, retention policy, and checks that a backup is complete and can be read: from the\n  admin page, weekly, or with `occ backup:verify`.\n\n**Safe**\n- Up to three passphrases plus a recovery kit; the passphrase is the actual key.\n- Deletion delay and append-only locations against ransomware or a compromised server; S3 object\n  lock supported.\n- Admin notifications on failures, stale backups and changes to keys and locations.\n\n**Restore**\n- Files and folders into a new folder, merged, or replacing the original — through Nextcloud, so\n  overwritten files keep a version and removed ones go to the trash.\n- One user (account, files, calendars, contacts) via user_migration.\n- The whole server onto a fresh installation (disaster recovery).\n\nNG Backup needs Nextcloud's background jobs on system cron (a real cron line, not only the setting).\nRead \"Known limitations\" in the README before you rely on it, and test a restore. Feedback is very\nwelcome in the [issues](https://github.com/dillardblom/ng_backup/issues).\n\nDeveloped and sponsored by [Ensembia](https://www.ensembia.com). NG Backup stays free and open\nsource, with no paid-only features; support is optional: see the [support plans and prices](https://www.ensembia.com/en/ng-backup/),\nalso for paid help with restoring a backup after a crash.",
     "homepage": "https://github.com/dillardblom/ng_backup",
     "licenses": [
       "agpl"
@@ -5933,9 +5943,9 @@
     ]
   },
   "shortcuts": {
-    "hash": "sha256-+pLupnpAV8q3J/ausezgqlR3PGLYi4XZ3OhZkatNLRc=",
-    "url": "https://git.lschaefer.xyz/lukasdotcom/nextcloud-shortcuts/releases/download/v1.0.2/shortcuts-v1.0.2.tar.gz",
-    "version": "1.0.2",
+    "hash": "sha256-dEpVD48DXnhTMv+x4KktSpA5+2quF/tIbnxeBaAVdbc=",
+    "url": "https://git.lschaefer.xyz/lukasdotcom/nextcloud-shortcuts/releases/download/v1.0.3/shortcuts-v1.0.3.tar.gz",
+    "version": "1.0.3",
     "description": "Create shortcuts to files and folders from the Files app.\n\nA shortcut is a small `.nextcloudshortcut` file that stores the target file id. Opening it in Files resolves and opens the original file or folder.\n\nThese files only work in the web version.",
     "homepage": "https://git.lschaefer.xyz/lukasdotcom/nextcloud-shortcuts",
     "licenses": [
@@ -6223,9 +6233,9 @@
     ]
   },
   "spiresearch": {
-    "hash": "sha256-r8wP6ELBay7XQOAYhicKxPiBtfHtH1IBmn/6KTw6quQ=",
-    "url": "https://gitlab.com/api/v4/projects/76392015/packages/generic/spiresearch/1.6.0/spiresearch-1.6.0.tar.gz",
-    "version": "1.6.0",
+    "hash": "sha256-Il6GDRvE+amgTETGW7fpU4WUrhUiurfWhv+yE8nxMfI=",
+    "url": "https://gitlab.com/api/v4/projects/76392015/packages/generic/spiresearch/1.7.0/spiresearch-1.7.0.tar.gz",
+    "version": "1.7.0",
     "description": "Add semantic search provided by Spire SE, a semantic search engine currently in development.\n\t\tContact at info+app@spire-se.eu",
     "homepage": "",
     "licenses": [
@@ -6353,9 +6363,9 @@
     ]
   },
   "talk_ai": {
-    "hash": "sha256-WlW8El1/I2vTSfNTrLWAJFl8HPJZ7CXPYW8Huj54xFk=",
-    "url": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v1.3.0/talk_ai-1.3.0.tar.gz",
-    "version": "1.3.0",
+    "hash": "sha256-N/uW8U7r11o1Kd3TuJu6rusV9s8joeZSyKYOlbbvgNE=",
+    "url": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v1.4.0/talk_ai-1.4.0.tar.gz",
+    "version": "1.4.0",
     "description": "A bot for Nextcloud Talk that answers with the AI you choose: Claude or Gemini by API key, any OpenAI-compatible server (OpenAI, OpenRouter, Mistral, Ollama, …), Claude Code on the server for a subscription, or Nextcloud's own AI providers. It is named after the AI that answers (Claude, Gemini, …).\n\n- **Its own AI connection**: native tool calls, images and PDFs, web search, prompt caching, a fallback chain, limits per person and server, the use per day; keys encrypted. It can also serve Nextcloud's Assistant, and other clients through an OCS API\n\n- **Reads what you share**: Word, Excel, PowerPoint (with speaker notes), OpenDocument, old .doc/.xls/.ppt, PDF, text, and images, with OCR for photos and scans\n- **Writes files into the chat**: PDF, Word, Excel (with formulas), PowerPoint, OpenDocument, Markdown, CSV, in designed themes with cover pages, contents, callouts, footnotes, formulas, highlighted code, and embedded charts and images\n- **Learning**: summaries, quizzes, and flash cards to print or to import into Anki or Quizlet\n- **Maths**: step by step, with exact calculation, formulas in documents, statistics, and graphs and charts as images\n- **Sources**: reads web pages, searches the web, Wikipedia and scholarly papers, and cites by DOI, ISBN or URL in APA, MLA, Chicago, Harvard, IEEE, DIN 1505-2 and other styles\n- **Subjects**: curve sketching, linear algebra and vectors, chemistry, physics units and constants, genetics and DNA, statistics and hypothesis tests, geography and climate diagrams, music theory, interest and loans, sport science, truth tables and SQL, timelines and mind maps\n- **Exams by the official rules**: grading tables, error index, weighted and combined grades, the Abitur's average, practice exam checks, study plans; requirements read from the official documents\n- **Studies**: university averages by your Prüfungsordnung, measurement uncertainty, numerics, ANOVA and rank tests, pH and equilibria, automata, legal deadlines, formulas typeset as images\n- **Images drawn with code** (with the document sandbox): diagrams, flowcharts, posters, invitations, icons and illustrations as PNG, SVG or WebP, and changes to a shared photo\n- **Art**: the palette of a painting, colour harmonies, value studies and composition grids\n- **Planning**: events, reminders and tasks in your calendar, and .ics files from dates in a PDF or a photo\n- **Presentations** with 15 layouts, modern themes or its own design, and free photos from Wikimedia Commons; research on the web by default\n- Everything runs **with the asking person's rights**: the bot sees only what they may see\n\nEnable the bot in a conversation (conversation settings, Bots). In a conversation with one person it answers every message; with more people, when it is named (@Claude) or replied to. Office formats need Nextcloud Office (Collabora); reading PDFs needs pdftotext, OCR needs Tesseract on the server.",
     "homepage": "https://git.ciepiela.org/dawid/nextcloud-talk-ai",
     "licenses": [
@@ -6543,9 +6553,9 @@
     ]
   },
   "tickbuddy": {
-    "hash": "sha256-U8aHHNNNua6VIO8Rzya/Bl+gYT7MI2pKoLdgbkkJToU=",
-    "url": "https://github.com/martinhammer/tickbuddy/releases/download/v3.3.0/tickbuddy-v3.3.0.tar.gz",
-    "version": "3.3.0",
+    "hash": "sha256-HzzLi2jQoXEwToYOm/AQXq362e0bu2tzPQyvLkZgknc=",
+    "url": "https://github.com/martinhammer/tickbuddy/releases/download/v3.3.1/tickbuddy-v3.3.1.tar.gz",
+    "version": "3.3.1",
     "description": "Tickbuddy is a daily habit and event tracker. \n\nTickbuddy lets you keep track of what happens each day, such as your meditation, exercise, or how many cups of coffee you had. Your scripts and AI agents can also log automatically, for example to record nightly backups. Tickbuddy is flexible: use it for habits, chores, keeping an eye on automations, or anything else that matters to you. Over time, analyse patterns and statistics with the built-in analytics.\n\nYour data is stored in Tickbuddy on your Nextcloud server. These companion apps can all read and write the same data:\n- Tickdroid, the Android app, available on F-Droid\n- Tickcli, a command-line client for your scripts and automations\n- TickLLMe, an MCP server that lets your AI agents log and read your entries",
     "homepage": "https://tickbuddy.app",
     "licenses": [
@@ -6623,10 +6633,10 @@
     ]
   },
   "timesheet": {
-    "hash": "sha256-ZqRRMPMBvjUUbNWUMjjCBjtBAznQy9H/b6ZzOHg0uqs=",
-    "url": "https://github.com/xilleruniversum/Arbeitszeitapp-Xiller/releases/download/v1.4.8/timesheet-1.4.8-store.tar.gz",
+    "hash": "sha256-vikotK7CVbLLsrtFgFVHJXE/vO/DNsvDeRIHTzEDQl0=",
+    "url": "https://github.com/xilleruniversum/Arbeitszeitapp-Xiller/releases/download/v1.4.8/timesheet-1.4.8-store-metadaten.tar.gz",
     "version": "1.4.8",
-    "description": "# Timesheet: Working time records in Nextcloud\n\nTimesheet gives employees a simple way to record their working hours. The app has a modern interface and is designed for small and medium-sized businesses in Germany.\n\n## Recording working time\n\n- **Daily entries:** Record start time, end time, total break duration and comments.\n- **Automatic saving:** Changes are saved when an input field is left or Enter is pressed.\n\n## Balances and timesheets\n\n- **Monthly overview:** View recorded working time, daily differences and the monthly balance together.\n- **Total balance:** Keep track of overtime and existing carryovers.\n- **Excel export:** Download working time records for a single month or a full calendar year as an XLSX file.\n\n## Overview for HR\n\n- **Employee overview:** View balances, last complete entries and warnings in one place.\n- **HR statistics:** Compare actual and target hours over a chosen period with a bar chart and a detailed table.\n- **Individual view:** Open, edit and export an employee's working time entries.\n- **Personal settings:** Set the daily target and public holiday region for each employee.\n\n## Warnings and reminders\n\n- **Identify unusual entries:** Receive warnings about short breaks or long working days, for example.\n- **Follow up on missing entries:** Employees can receive reminders about individual missing or incomplete days. The responsible HR staff receive a separate summary.\n- **Configure the check:** Set the delay, expected weekdays and inspection start date through group rules.\n- **Pause reminders with a comment:** A comment on a workday prevents reminders when the start time, end time or both are missing.\n\n## Settings and responsibilities\n\n- **Use existing Nextcloud groups:** Assign HR responsibility and choose active and inactive employee groups for each rule.\n- **Manage time rules:** Set rules and priorities for different groups.\n- **Show public holidays:** Display public holidays for the selected German federal state.\n- **Balance notifications for HR:** Enable additional email notifications when positive or negative balances exceed their thresholds.\n\n## Getting started and languages\n\n- **Guided introduction:** A tour explains the features available to employees. Employees can dismiss the invitation permanently and open the tour manually at any time.\n- **German and English:** The app provides a German and an English interface.",
+    "description": "# Timesheet: Working time records in Nextcloud\n\nTimesheet gives employees a simple way to record their working hours. The app has a modern interface and is designed for small and medium-sized businesses in Germany.\n\n## Recording working time\n\n- **Daily entries:** Record start time, end time, total break duration and comments.\n- **Automatic saving:** Changes are saved when an input field is left or Enter is pressed.\n\n## Balances and timesheets\n\n- **Monthly overview:** View recorded working time, daily differences and the monthly balance together.\n- **Total balance:** Keep track of overtime and existing carryovers.\n- **Excel export:** Download working time records for a single month or a full calendar year as an XLSX file.\n\n## Overview for HR\n\n- **Employee overview:** View balances, last complete entries and warnings in one place.\n- **HR statistics:** Compare actual and target hours over a chosen period with a bar chart and a detailed table.\n- **Individual view:** Open, edit and export an employee's working time entries.\n- **Personal settings:** Set the daily target and public holiday region for each employee.\n\n## Warnings and reminders\n\n- **Identify unusual entries:** Receive warnings about short breaks or long working days, for example.\n- **Follow up on missing entries:** Employees can receive reminders about individual missing or incomplete days. The responsible HR staff receive a separate summary.\n- **Configure the check:** Set the delay, expected weekdays and inspection start date through group rules.\n- **Pause reminders with a comment:** A comment on a workday prevents reminders when the start time, end time or both are missing.\n\n## Settings and responsibilities\n\n- **Use existing Nextcloud groups:** Assign HR responsibility and choose active and inactive employee groups for each rule.\n- **Manage time rules:** Set rules and priorities for different groups.\n- **Show public holidays:** Display public holidays for the selected German federal state.\n- **Balance notifications for HR:** Enable additional email notifications when positive or negative balances exceed their thresholds.\n\n## Getting started and languages\n\n- **Guided introduction:** A tour explains the features available to employees. Employees can dismiss the invitation permanently and open the tour manually at any time.\n- **Language Support:** The app supports up to 60 different languages.",
     "homepage": "",
     "licenses": [
       "AGPL-3.0-or-later"
@@ -6653,9 +6663,9 @@
     ]
   },
   "tobistats": {
-    "hash": "sha256-P3/t02bLIh7+EiFFpSs3IzWlh3+2rqW3RQHrloqycn4=",
-    "url": "https://bitbucket.org/tobinet/tobistats/raw/releases/tobistats-0.17.0.tar.gz",
-    "version": "0.17.0",
+    "hash": "sha256-QyZ3mxKc7HvdUaJLqiHS1x36icmDFOWUGVi+ET0NekM=",
+    "url": "https://bitbucket.org/tobinet/tobistats/raw/releases/tobistats-0.18.0.tar.gz",
+    "version": "0.18.0",
     "description": "Shows your Strava export as statistics, explored tiles, a map of all tracks, an activity list, running statistics and your training load over the year. New activities can come straight from Garmin Connect in between exports (optional, with your own Garmin Connect Personal API key). Everything is computed in your browser; nothing is sent to other servers unless you choose a background map or the Garmin sync. tobistats is not made by, affiliated with or endorsed by Strava. Strava is a trademark of Strava, Inc. tobistats is not made by, affiliated with or endorsed by Garmin.",
     "homepage": "https://bitbucket.org/tobinet/tobistats",
     "licenses": [
@@ -7023,9 +7033,9 @@
     ]
   },
   "verein": {
-    "hash": "sha256-y6rI5fwbWC4RkYsfxd/EoZ4r1CBbmiRzs66x11XnRZk=",
-    "url": "https://github.com/ghostsailorgit/nextcloud-vereinsverwaltung/releases/download/v1.27.1/verein-v1.27.1.tar.gz",
-    "version": "1.27.1",
+    "hash": "sha256-EedAWKxSZtQrUhjPQJs6spd/O/92qf8i3O3k7TA5AVQ=",
+    "url": "https://github.com/ghostsailorgit/nextcloud-vereinsverwaltung/releases/download/v1.27.2/verein-v1.27.2.tar.gz",
+    "version": "1.27.2",
     "description": "Manage the members, membership fees and SEPA direct debits of one or several clubs – inside your own Nextcloud, with the data staying on your server.\n\n- **Several clubs in one installation.** A person can belong to several clubs, each with its own date joined, position and SEPA mandate. Each club has its own bank accounts and creditor identifier.\n- **Members:** personal details, position (member, treasurer, board), joined/left, founding member, deceased; CSV import with preview and duplicate check; deactivate instead of delete.\n- **Groups** inside a club, e.g. training groups or departments, with joining and leaving recorded for each stay.\n- **Fees:** fee categories per club (including fee-exempt), by age if needed, paid yearly, half-yearly, quarterly or monthly, with an optional admission fee and own payment text; a group can add a fee of its own. A fee run with preview (optionally pro rata for new members), unpaid/paid/overdue status and payment reminder letters by email (through the Nextcloud mail server) or as PDF.\n- **SEPA direct debit** (pain.008.001.02) per club and bank account, validated against the official schema; fees are never collected before they are due, and anything that cannot be collected is listed with the reason. Optionally, members get an advance notice of the collection by email. A booking summary per collection (without names) helps to split the credit in the bookkeeping.\n- **Emails** with the club's own text and logo, e.g. a membership confirmation on request.\n- **Membership report** for sports federations: members by year of birth and gender, as a table and as an XML file of the DOSB interface.\n- **Permissions per club**, assigned as roles or derived automatically from a member's position via their linked Nextcloud account.\n- **My data:** linked members see (and download) what the club has stored about them.\n- **Club calendar** with birthdays and membership anniversaries, visible only to the Nextcloud groups you choose.\n- **Data protection:** audit log without personal data in plain text, personal data export, anonymization, daily backups with restore.\n\nNo extra PHP extensions, tools or system cron are needed. **Please** check the first SEPA file with your bank's validation tool before the first real collection.",
     "homepage": "https://github.com/ghostsailorgit/nextcloud-vereinsverwaltung",
     "licenses": [
