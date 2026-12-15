@@ -20,9 +20,9 @@
     ]
   },
   "admincockpit": {
-    "hash": "sha256-klNCQh2eoZWXOcS8hLKRpm+3MEVmWHY1Rv4t9j/sJ0c=",
-    "url": "https://github.com/zomtec2311/admincockpit/releases/download/1.4.6/admincockpit_1.4.6.tar.gz",
-    "version": "1.4.6",
+    "hash": "sha256-P8QQP6aSk13sNGpMgcekIGunNWOPTRlrVMUXp8zoSO4=",
+    "url": "https://github.com/zomtec2311/admincockpit/releases/download/1.4.7/admincockpit_1.4.7.tar.gz",
+    "version": "1.4.7",
     "description": "**AdminCockpit is an administration tool for Nextcloud**\n- ✅ All important administration pages at a glance\n- ✅ No more clicking back and forth in the menus\n- ✅ Modern and compact look\n- ✅ Intuitive operation without a page-long manual\n- ✅ send notification to users and groups",
     "homepage": "https://github.com/zomtec2311/admincockpit",
     "licenses": [
@@ -250,9 +250,9 @@
     ]
   },
   "assistant": {
-    "hash": "sha256-FYrKfO3SSLkXGV5VRuIamDi4QCLjQPNcaBbj9zE+Lfs=",
-    "url": "https://github.com/nextcloud-releases/assistant/releases/download/v3.5.2/assistant-v3.5.2.tar.gz",
-    "version": "3.5.2",
+    "hash": "sha256-B0hJNPfUqpdZG7G3kWueqR2md4iUbOWwpRamxhESfEo=",
+    "url": "https://github.com/nextcloud-releases/assistant/releases/download/v3.5.3/assistant-v3.5.3.tar.gz",
+    "version": "3.5.3",
     "description": "This app brings a user interface to use the Nextcloud text processing feature.\n\nIt allows users to launch AI tasks, be notified when they finish and see the results.\nThe assistant also appears in others apps like Text to easily process parts of a document.\n\nMore details on the assistant OCS API and frontend integration possibilities in the\n[developer doc](https://github.com/nextcloud/assistant/raw/main/docs/developer)\n\n### How to use it\n\nA new right header menu entry appears. Once clicked, the assistant is displayed and you can select and task type and\nset the input you want to process.\n\nThe task might run immediately or be scheduled depending on the time estimation given by the AI provider.\nOnce a task is scheduled, it will run as a background job. When it is finished, you will receive a notification\nfrom which the results can be displayed.\n\nOther apps can integrate with the assistant. For example, Text will display an inline button besides every paragraph\nto directly select a task type to process this paragraph. Selecting a task this way will open the assistant with the task\nbeing pre-selected and the input text set.\n\nMore details and screenshots in the [user doc](https://github.com/nextcloud/assistant/raw/main/docs/user).\n\n## Features\n\nIn the assistant, the list of available tasks depends on the available providers installed via other apps.\nThis means you have complete freedom over which service/software will actually run your AI tasks.\n\n### Text processing providers\n\nSo far, the [Local Large language model](https://github.com/nextcloud/llm2#readme)\nand the [OpenAi/LocalAI integration](https://apps.nextcloud.com/apps/integration_openai) apps\ninclude text processing providers to:\n* Summarize\n* Extract topics\n* Generate a headline\n* Get an answer from a free prompt\n* Reformulate (OpenAi/LocalAi only)\n* Context writer: Generate text with a specified style. The style can be described or provided via an example text.\n\n### Text to image (Image generation)\n\nKnown providers:\n* [OpenAi/LocalAI integration](https://apps.nextcloud.com/apps/integration_openai)\n* [Text2Image Stable Diffusion](https://apps.nextcloud.com/apps/text2image_stablediffusion)\n\n### Speech to text (Audio transcription)\n\nKnown providers:\n* [OpenAi/LocalAI integration](https://apps.nextcloud.com/apps/integration_openai)\n* [Local Whisper Speech-To-Text](https://apps.nextcloud.com/apps/stt_whisper)\n\nMore details on how to set this up in the [admin docs](https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html)",
     "homepage": "https://github.com/nextcloud/assistant",
     "licenses": [
@@ -260,9 +260,9 @@
     ]
   },
   "astrolabe": {
-    "hash": "sha256-NFvllrBGxKDQPWdP7cjx4ap2vOxl/5XiS+GQh3dH6jo=",
-    "url": "https://github.com/cbcoutinho/astrolabe/releases/download/v0.60.3/astrolabe-0.60.3.tar.gz",
-    "version": "0.60.3",
+    "hash": "sha256-9mMBtuktKdRQNQRS9MRd+Zw8QYPtFAVpkSjH/BCikAk=",
+    "url": "https://github.com/cbcoutinho/astrolabe/releases/download/v0.61.0/astrolabe-0.61.0.tar.gz",
+    "version": "0.61.0",
     "description": "# Astrolabe - Semantic Search for Nextcloud\n\nFind your content by meaning, not just keywords. Astrolabe brings AI-powered semantic search to your Nextcloud, helping you discover documents, notes, calendar events, and files through natural language.\n\n## Features\n\n- **Semantic Search**: Search across Notes, Files, Calendar, Deck, and more using natural language queries\n- **Unified Search Integration**: Results appear in Nextcloud's global search bar alongside traditional results\n- **Background Indexing**: Your content is automatically indexed for instant semantic search\n- **Vector Visualization**: Explore your content in an interactive 2D visualization showing semantic relationships\n- **Hybrid Search**: Combines semantic understanding with keyword matching for best results\n\n## How It Works\n\nAstrolabe connects to a semantic search service that understands the meaning of your content. Instead of exact keyword matches, you can search for concepts - ask \"meeting notes from last week\" or \"recipes with chicken\" and find relevant documents even if they do not contain those exact words.\n\n## Getting Started\n\n1. Install and enable the app\n2. Grant background access to allow indexing of your content\n3. Start searching with natural language in Nextcloud's search bar\n\nSee [documentation](https://github.com/cbcoutinho/astrolabe) for configuration details.",
     "homepage": "",
     "licenses": [
@@ -780,6 +780,16 @@
       "agpl"
     ]
   },
+  "chronos": {
+    "hash": "sha256-QA6ZMrrr0wwp8tJGZ+7YqJkRwZ1eDGe5FEha+q8X6B0=",
+    "url": "https://github.com/Mikweb2025-design/chronos/releases/download/v1.1.1/chronos-1.1.1.tar.gz",
+    "version": "1.1.1",
+    "description": "Chronos brings together three things about time:\n\n* **Time capsule** – seal letters, photos, videos and films that only open on a set day. For yourself or for others, also through a public link with an optional password. Before that day nobody can read the content through Chronos, not even you.\n* **Retrospective film** – turn your own photos and videos into a film with music: a year, a period, an album, a person or a place. Preview it in the browser, cuts land on the beat.\n* **Timelapse** – find every photo of a person over the years and align them so a face grows up in front of you.\n\nEverything stays on your own server. No external services, no CDN, no cloud face recognition. Rendering uses ffmpeg on the server or the optional ExApp `chronos_engine`; without either, capsules work fully and films/timelapses are browser previews.",
+    "homepage": "https://github.com/Mikweb2025-design/chronos",
+    "licenses": [
+      "agpl"
+    ]
+  },
   "churchtools_chat": {
     "hash": "sha256-2i3ALalcpMQyauo2tl0NHn4S0GFNsmUkcb4izvYmLrE=",
     "url": "https://github.com/samuelspagl/nextcloud-churchtools-chat/releases/download/v0.7.5/churchtools_chat-v0.7.5.tar.gz",
@@ -834,7 +844,7 @@
     "hash": "sha256-6ubZXsyvEjEV0F+GSvuAwEDGDwSvMIFV0z5WGbFrBbU=",
     "url": "https://github.com/whollaus/cobudget/releases/download/v0.8.5/cobudget.tar.gz",
     "version": "0.8.5",
-    "description": "CoBudget combines a personal household budget with shared areas in Nextcloud. You record income and expenses and, for shared payments, specify who paid and how the amount is divided. Your personal overview includes your share; the shared area shows the full payment and what members owe each other.\n\nThe web app is designed for smartphones and tablets too. You can record payments directly from your mobile device while on the go.\n\nCoBudget does not connect to bank accounts. Its reports are based on the payments you record.\n\n- Track income and expenses with two-level categories and payment partners, labels and tags. Selected labels prioritize matching categories and payment partners.\n- Plan recurring payments and budget goals; explore reports, comparisons and forecasts\n- Share a household, trip or small-group area: record who paid, choose the split and settle outstanding balances\n- Keep receipts in Nextcloud Files and manage independent or payment-linked reminders\n- Choose Nextcloud notifications, a private Talk chat or optional email for supported events; synchronize reminders with a calendar\n- Optionally import payment files manually or automatically from a Nextcloud folder\n- Print reports, export CSV and create personal exports or administrator backups\n- Use separate workspaces, mobile and desktop layouts, and light or dark appearance\n- Browse personal, area, budget goal and administration settings by topic\n- Connect integrations through the external API (Beta) with personal keys and workspace permissions\n\nAvailable in English, German, French and Spanish. Back up receipt files separately in Nextcloud Files. After restoring an older archive or moving a receipt, you may need to attach the file again.\n\nCoBudget requires Nextcloud 34 or newer.",
+    "description": "CoBudget combines a personal household budget with shared areas in Nextcloud. You record income and expenses and, for shared payments, specify who paid and how the amount is divided. Your personal overview includes your share; the shared area shows the full payment and what members owe each other.\n\nOn phones and tablets, use the calculator beside the amount field to add up a payment as you enter it.\n\nCoBudget does not connect to bank accounts. Its reports are based on the payments you record.\n\n- Track income and expenses with two-level categories and payment partners, labels and tags. Selected labels prioritize matching categories and payment partners.\n- Plan recurring payments and budget goals; explore reports, comparisons and forecasts\n- Split costs by percentage to two decimal places. Record repayments between members as internal payments so they only affect the balances in the shared area.\n- Keep receipts in Nextcloud Files and manage independent or payment-linked reminders\n- Choose Nextcloud notifications, a private Talk chat or optional email for supported events; synchronize reminders with a calendar\n- Optionally import payment files manually or automatically from a Nextcloud folder\n- Print reports, export CSV and create personal exports or administrator backups\n- Use separate workspaces, mobile and desktop layouts, and light or dark appearance\n- Browse personal, area, budget goal and administration settings by topic\n- Connect integrations through the external API (Beta) with personal keys and workspace permissions\n\nAvailable in English, German, French and Spanish. Back up receipt files separately in Nextcloud Files. After restoring an older archive or moving a receipt, you may need to attach the file again.\n\nCoBudget requires Nextcloud 34 or newer.",
     "homepage": "https://github.com/whollaus/cobudget",
     "licenses": [
       "AGPL-3.0-or-later"
@@ -891,9 +901,9 @@
     ]
   },
   "compact_calendar_widget": {
-    "hash": "sha256-hnEwkYKKhZmFmyj5iVm0atbOe8zRQ7o0uciSiSWqICM=",
-    "url": "https://github.com/zomtec2311/compact_calendar_widget/releases/download/1.0.8/compact_calendar_widget_1.0.8.tar.gz",
-    "version": "1.0.8",
+    "hash": "sha256-5kZR4d8XqZD0wF1ORZVgFgVGRcO02EvTR2H5sbHvVqo=",
+    "url": "https://github.com/zomtec2311/compact_calendar_widget/releases/download/1.1.0/compact_calendar_widget_1.1.0.tar.gz",
+    "version": "1.1.0",
     "description": "**Compact Calendar Widget for Dashboard**\n\nA modern and compact calendar widget for your Nextcloud Dashboard that gives you a quick overview of your upcoming appointments.\n\n- 📅 **Week, Month & Year View:** Switch seamlessly between a weekly bar, monthly grid, and full-year overview.\n- 🎨 **Custom Color Schemes:** Choose between a sleek standard theme and a colorful heat map style.\n- 🚦 **Event Heatmap:** Visual indicators show you at a glance how busy your days are based on appointment count.\n- 💬 **Interactive Popovers:** Hover over any day to instantly view detailed event info, times, and locations.\n- 📱 **Mobile Friendly:** Optimized touch interaction for mobile devices.\n- ⚙️ **Configurable Settings:** Easily customize views, default themes, and counters directly from the widget. Personal calendars are selectable.\n\n> ℹ️ **Note:** This widget works best when used alongside the official **Nextcloud Calendar** app to unlock its full potential and display all your events smoothly.",
     "homepage": "https://github.com/zomtec2311/compact_calendar_widget",
     "licenses": [
@@ -911,9 +921,9 @@
     ]
   },
   "contacts": {
-    "hash": "sha256-UPaTkCQRyoqkSEtamr0ztjbaDhy2eExPqjemtfsGX8I=",
-    "url": "https://github.com/nextcloud-releases/contacts/releases/download/v8.10.1/contacts-v8.10.1.tar.gz",
-    "version": "8.10.1",
+    "hash": "sha256-bzisWrUbyrMA3vISuc9x1yzcmegygs6SixX4EqeSLg4=",
+    "url": "https://github.com/nextcloud-releases/contacts/releases/download/v8.10.2/contacts-v8.10.2.tar.gz",
+    "version": "8.10.2",
     "description": "The Nextcloud contacts app is a user interface for Nextcloud's CardDAV server. Easily sync contacts from various devices with your Nextcloud and edit them online.\n\n* 🚀 **Integration with other Nextcloud apps!** Currently Mail and Calendar – more to come.\n* 🎉 **Never forget a birthday!** You can sync birthdays and other recurring events with your Nextcloud Calendar.\n* 👥 **Sharing of Adressbooks!** You want to share your contacts with your friends or coworkers? No problem!\n* 🙈 **We’re not reinventing the wheel!** Based on the great and open SabreDAV library.",
     "homepage": "https://github.com/nextcloud/contacts#readme",
     "licenses": [
@@ -2131,9 +2141,9 @@
     ]
   },
   "findmydroid": {
-    "hash": "sha256-PWOpnao2FNiFR9PQIsI2llnDM8YLxgzPNF4wmzmNlrs=",
-    "url": "https://github.com/dawgydawgydawg/findmydroid/releases/download/v1.5.0/findmydroid-1.5.0.tar.gz",
-    "version": "1.5.0",
+    "hash": "sha256-sSGRMRSDHVN2Nt6YGTGtYG1drn4sexi37heKDA3coEA=",
+    "url": "https://github.com/dawgydawgydawg/findmydroid/releases/download/v1.5.1/findmydroid-1.5.1.tar.gz",
+    "version": "1.5.1",
     "description": "Pair your Android phone with your Nextcloud. When you can't find it, open **Find My Droid** to:\n\n- **See where it is**, live on a map, with its accuracy and a trail of recent positions.\n- **Make it ring loudly**: a siren at full alarm volume, even on silent (and through Do Not Disturb if allowed), with the torch flashing and a STOP button on the lock screen.\n- **Turn on lost mode**: your message is shown on the phone's screen and it keeps sending its location.\n- **Let people help**: give other users of this Nextcloud permission to locate and ring your phone. You are notified when they do.\n\nEverything goes through your own Nextcloud: no Google services, no Firebase, no third-party push. The phone keeps a light long-poll connection open, so a ring arrives within about a second (much faster with a Redis/Valkey memory cache). Map tiles are fetched and cached by the server, so the tile server never sees who looks at which place.\n\n**The phone needs the free Find My Droid companion app** (Android 12+, works on GrapheneOS and without Google services), from F-Droid or GitHub releases. *Add phone* shows a QR code to download it and a second one to pair it. A dashboard widget shows each phone's state.",
     "homepage": "https://github.com/dawgydawgydawg/findmydroid",
     "licenses": [
@@ -2371,9 +2381,9 @@
     ]
   },
   "fundus": {
-    "hash": "sha256-N0nPQEenV4fotj67aTl8Z5UOm9XG1iDjogwnZ4/2010=",
-    "url": "https://github.com/Sergeij2000/fundus/releases/download/v1.2.3.0/fundus-1.2.3.tar.gz",
-    "version": "1.2.3",
+    "hash": "sha256-NfnGVSfPuYfTTRx7Xw5bQBIvo2r2gANg5w90N+5c5UY=",
+    "url": "https://github.com/Sergeij2000/fundus/releases/download/v1.2.4.0/fundus-1.2.4.tar.gz",
+    "version": "1.2.4",
     "description": "**Find anything in your Nextcloud – by its content, not just its name.**\n\nFundus reads your files in the background and builds a private search index for every user, right inside your Nextcloud. Type a word and see every PDF, letter, note, mail and photo that contains it – with the matches highlighted.\n\n### What you get\n- **Full-text search** in PDF, Word/Excel/PowerPoint, OpenDocument, Markdown, text, HTML – and in your **e-mail** (IMAP accounts).\n- **Filters** for type, folder, period and favourites – and **saved filters** you call up with one tap.\n- **A viewer for everything:** PDFs, pictures and videos, mails with attachments, Markdown, office files – in one or two columns.\n- **Music:** albums, artists and a player with covers.\n- **Collect:** keep web pages, notes and photos with one click – bookmark for every browser, a shortcut for iPhone and iPad.\n- **Text recognition (optional):** scanned PDFs become searchable.\n- **An app on every device:** installable web app for desktop, iPhone, iPad and Android, light or dark, German or English.\n- **Your data stays home:** everything runs on your own server – no cloud service involved.\n\n### Getting started\n1. In Nextcloud, open **Fundus** (icon in the top bar), then the **☰** menu on the right → **Open or install Fundus in the browser**.\n2. Install the page as an app: in Chrome/Edge via the install icon in the address bar, in Safari on the Mac via *File → Add to Dock*, on iPhone/iPad via Share → *Add to Home Screen*.\n3. Open the settings with the gear button at the top left.\n4. Under **Manage Fundus+**, add the bookmark (browsers) or the Apple shortcut (iPhone/iPad) to collect pages and files.\n5. The App Store version comes without text recognition (OCR) for scanned PDFs. For it, download the installer from the [GitHub releases](https://github.com/Sergeij2000/fundus/releases) and run it directly on the server (administrator rights needed).\n6. Questions? The help button is in the settings dialog.\n\n*Fundus was created with the help of Anthropic Claude Opus 5.5.*",
     "homepage": "https://jofabry.de/index.html?project=projekt-fundus",
     "licenses": [
@@ -3460,6 +3470,16 @@
       "AGPL-3.0-or-later"
     ]
   },
+  "kommando": {
+    "hash": "sha256-Mo5VEJQyLCOXQOcnY1BkIy/5mwrWYcYvqLjszUSUxzY=",
+    "url": "https://github.com/Mikweb2025-design/kommando/releases/download/v0.3.2/kommando-0.3.2.tar.gz",
+    "version": "0.3.2",
+    "description": "**Kommando is a command palette for your whole Nextcloud: press Ctrl+K (⌘K on a Mac) anywhere, type what you want, and it happens.**\n\nNo mouse, no app switching. Kommando searches and acts through the official Nextcloud APIs with your own permissions:\n\n* **Files** – find files and folders, open them or their parent folder, share with people, groups or by link, copy the link, create folders and documents, rename, move, favourite, tag.\n* **People** – search colleagues and contacts, see their status, write in Talk, call them, mail them, share a file with them.\n* **Talk** – jump to a conversation, send a message (with preview), start a call, create a group conversation, share a file.\n* **Calendar** – “meeting with Anna tomorrow at 10 for 1 hour in Blue room”: checks availability, creates the event and invites the attendees.\n* **Tasks, Deck, Notes** – “task: call Bianchi on Friday !high”, “card: Bianchi offer in Sales/To do due Friday @Marco”, “note: meeting ideas …”.\n* **Status** – “in a meeting for 1 hour”, “do not disturb until 14:00”.\n* **Navigation and settings** – open any app, any settings page, go to a folder.\n* **Utilities** – calculator, unit and date conversions, copy to clipboard.\n* **Admins** – create or disable users, add people to groups, enable apps, open the logs, always behind an explicit confirmation.\n\n**Fast and deterministic.** The boot script is tiny; the palette loads on first use and stays cached. Local language parsing works without any AI (Italian, German, English, French and Spanish dates). AI is optional: if your instance offers a text-generation provider, prefix a request with `!` and Kommando proposes a command — you still confirm everything before it runs.\n\n**Extensible.** Other apps can register their own commands via `window.OCA.Kommando.registerCommand()` or the `RegisterCommandsEvent` PHP event. Search providers of all installed apps appear automatically.\n\n**Private by design.** No data leaves your server. Kommando only uses APIs you already have access to; nothing is executed without preview and confirmation. See `docs/API.md`.",
+    "homepage": "https://github.com/Mikweb2025-design/kommando",
+    "licenses": [
+      "AGPL-3.0-or-later"
+    ]
+  },
   "ktec_talkbot": {
     "hash": "sha256-e05Ac5fWd0SS9ROMjA659QDZU9zwIZAQSXpFZeGju3E=",
     "url": "https://github.com/ktec-nc-apps/Talk-Bot/releases/download/v2.2.3/ktec_talkbot-2.2.3.tar.gz",
@@ -3481,9 +3501,9 @@
     ]
   },
   "lager": {
-    "hash": "sha256-lrFV3ZcYLH922ozBxs2HHB6SfaulxKGz4GT4dfkioUo=",
-    "url": "https://github.com/wenigdigital/lager/releases/download/v0.2.3/lager-0.2.3.tar.gz",
-    "version": "0.2.3",
+    "hash": "sha256-iVJHIpbSvFxjfoQwQ9DQT8IZJC5NDG6NFVae+w1MTrA=",
+    "url": "https://github.com/wenigdigital/lager/releases/download/v0.2.4/lager-0.2.4.tar.gz",
+    "version": "0.2.4",
     "description": "# Lagerverwaltung\n\nLagerverwaltung bringt eine übersichtliche Bestandsverwaltung direkt in Nextcloud. Organisiere Lagerorte, Regale oder Schränke und Fächer, erfasse Artikel mit EAN oder Code und behalte Bestände sowie jede Bewegung nachvollziehbar im Blick.\n\n## Funktionen\n\n- Lagerstruktur mit Lagerorten, Regalen oder Schränken und Fächern oder Flächen\n- Artikel mit Beschreibung, EAN oder Code und optionalem Foto\n- Wareneingänge und Entnahmen mit Menge, Notiz, Datum und Benutzer\n- Vollständige Bewegungs-Historie pro Artikel\n- Artikel- und EAN-Suche\n- Barcode- und QR-Code-Scan mit Kamera oder aus Bilddateien\n- QR-Codes und EAN-Barcodes für Artikel erzeugen\n- Deutsche und englische Oberfläche\n\n## Datenschutz\n\nAlle Daten, Bestände und Fotos bleiben in der eigenen Nextcloud-Instanz. Es werden keine Daten an externe Server übertragen.\n\n## Berechtigungen\n\nDas Löschen von Lagerorten, Regalen, Fächern und Artikeln ist ausschließlich Nextcloud-Administratoren erlaubt.",
     "homepage": "https://wenigdigital.github.io/lager/",
     "licenses": [
@@ -3551,9 +3571,9 @@
     ]
   },
   "learning": {
-    "hash": "sha256-VELP6EJVOM7ijgtch1y3Zc+efxPZ1oIk97JXtvmkhVc=",
-    "url": "https://github.com/andremadstop/learning-nc/releases/download/v5.21.0/learning-5.21.0.tar.gz",
-    "version": "5.21.0",
+    "hash": "sha256-Mx65Fc10yYfu9hPWTja22oBOVrXhXd924E6zuAQDXMc=",
+    "url": "https://github.com/andremadstop/learning-nc/releases/download/v5.22.0/learning-5.22.0.tar.gz",
+    "version": "5.22.0",
     "description": "**Learning** is a self-hosted learning platform for Nextcloud. Your questions, progress, and student data never leave your server.\n\nBuilt for IT certification bootcamps (Cisco, AWS and others) but works for any subject. Instructors create courses, track student progress, and identify at-risk learners. Students drill with scientifically-backed spaced repetition and hands-on simulations.\n\n## Why Learning?\n\n- **Your data stays on your server** — no cloud dependency, full GDPR compliance\n- **FSRS adaptive scheduling** — cards are prioritized by memory strength, not rigid intervals\n- **9 interactive IT simulators** — CLI terminals, firewall builders, DNS resolvers, subnet calculators, network topology placement\n- **AI tutor (optional)** — answers questions by citing your uploaded course materials\n- **Verifiable certificates** — issue cryptographically signed, publicly verifiable completion credentials\n\n## For Instructors\n\n- Course management with pool assignment and student enrollment\n- **At-risk warnings** — automatic detection of struggling students\n- **Chapter heatmaps** — see where the class struggles at a glance\n- **Curriculum timeline** — plan course schedule with milestones\n- **Admin dashboard** — CSV export, course archiving, cohort merging\n- Campaign selection — choose which story scenarios are available per course\n\n## Certification &amp; Compliance\n\n- **Signed completion certificates** — every passing learner receives a cryptographically signed (Ed25519) certificate, minted automatically\n- **Public verification portal** — anyone can verify a certificate's authenticity via its permanent URL, no login required\n- **Compliance reports** — organization-wide completion overview for audits and works agreements\n- **Mandatory training &amp; recertification** — assign required courses, track certificate expiry, and automate recertification reminders\n- **Tamper-proof audit trail** — every issuance, revocation, and completion is logged\n\n## For Learners\n\n- **Smart Queue** — one-click review of all due cards, sorted by urgency\n- **Training &amp; Exam Mode** — practice or simulate timed exams\n- **PBQ Simulations** — performance-based questions with interactive CLI, drag-and-drop placement, and wiring tasks\n- **Story Campaigns** — learn through real IT incident scenarios (WannaCry, SolarWinds, Log4Shell)\n- **Live Duels &amp; Sprint** — real-time multiplayer quiz battles via Server-Sent Events\n- **Gamification** — XP, levels, streaks, 10 badges, seasonal league\n- **Maintenance Mode** — long-term retention schedule after course ends\n- **Trouble-spot cheat sheet** — export your weakest topics for exam prep\n\n## AI Features (optional)\n\nOptional: the admin connects Google Gemini (API key) or a local Ollama server. Without a connection, the app is fully functional — AI features are simply off. Each user must explicitly consent to the configured recipient before any data is sent; the consent is asked again if the recipient or the consent text changes, and can be withdrawn at any time.\n\n- **VirtuProf** — AI learning assistant with RAG-powered answers and source citations\n- **Question Generator** — create flashcards from pasted text\n- **Note Generator** — AI-powered topic summaries saved to Nextcloud Files\n\n## Question Types\n\n- Multiple Choice, Free Text with fuzzy matching, PBQ Simulations\n- CSV/JSON import &amp; export, pool sharing, multi-language translations\n\n## Technical\n\n- Vue 3, Vite, Pinia — modern frontend stack\n- 1830 automated tests, PHPStan Level 5, pre-push quality gates\n- Native Nextcloud integration: Dashboard widgets, Notifications, Talk, Files\n- AGPL-3.0 — fully open source\n\n## Requirements\n\n- Nextcloud 33–35\n- PHP 8.1+\n- PostgreSQL 13+ or MySQL 8+\n\n**Looking for pilot partners!** If you run Nextcloud at a school, university, or training provider — we'd love your feedback. Open an issue with a bit of context and we're happy to walk you through it.",
     "homepage": "https://github.com/andremadstop/learning-nc",
     "licenses": [
@@ -3581,9 +3601,9 @@
     ]
   },
   "leiterrunde": {
-    "hash": "sha256-pQKbpG9ZUHREjnTEEv9cSHruxm5a+1nusx2/Ew/N0sA=",
-    "url": "https://github.com/ollimaz/leiterrunde/releases/download/v0.0.11/leiterrunde-0.0.11.tar.gz",
-    "version": "0.0.11",
+    "hash": "sha256-CJ2nvltmG4oXxDb3Do6ZvNN4d/D/R3T1MP2qSMkxOOg=",
+    "url": "https://github.com/ollimaz/leiterrunde/releases/download/v0.0.12/leiterrunde-0.0.12.tar.gz",
+    "version": "0.0.12",
     "description": "Interne Verwaltungs-App der Leiterrunde.\n\nZentrale Verwaltung für die gesamte Runde:\n\n• Personenverzeichnis mit Status, Funktionen, eigenen Feldern, CSV-Import und Zuordnung zu Nextcloud-Konten\n• Pflichtdokumente (z. B. Datenschutzformular oder Nutzungsbedingungen) mit Unterschrifts-Anforderung – unterschrieben wird per Zeichnen, Tippen oder Datei-Upload, inklusive Zielgruppen, Statusübersicht und Nachverfolgung\n• Schulungs- und Führungszeugnis-Status pro Person\n• Rechte- und Rollenverwaltung auf Basis von Nextcloud-Gruppen sowie vollständiges Änderungsprotokoll (Audit-Log)\n• Übersicht mit Kennzahlen und anstehenden Aufgaben aus allen Bereichen\n• „Mein Profil“ zeigt jeder Person ihre gesammelten Daten und ausstehenden Dokumente\n\nDie Modul-Apps Finanzen, Messdienerplan, Schulungen und Veranstaltungen ergänzen die Leiterrunde um ihre jeweiligen Bereiche und setzen diese App voraus.",
     "homepage": "",
     "licenses": [
@@ -3591,9 +3611,9 @@
     ]
   },
   "leiterrunde_finanzen": {
-    "hash": "sha256-1RnFouTRxDtd2ywW4AaWL8s74JfJMLAmCrrYtUTHA0Y=",
-    "url": "https://github.com/ollimaz/leiterrunde_finanzen/releases/download/v0.0.7/leiterrunde_finanzen-0.0.7.tar.gz",
-    "version": "0.0.7",
+    "hash": "sha256-a/06vxvUFLKi2QUNPc7iIeL1WP3aNiA+/V8WuOMmbpk=",
+    "url": "https://github.com/ollimaz/leiterrunde_finanzen/releases/download/v0.0.8/leiterrunde_finanzen-0.0.8.tar.gz",
+    "version": "0.0.8",
     "description": "Finances module of the Leiterrunde suite – requires the Leiterrunde app.\n\nFull finance administration for the group:\n\n• Bank accounts with transaction import (CSV, camt.053) and automatic IMAP mailbox polling\n• Books and categories to organize the ledger\n• Payment obligations with due dates and payment tracking\n• Expense claims (Auslagen) with approve/reject workflow, receipt files and payout status\n• Transaction matching to persons, books and obligations\n• Dashboard widget for open expenses\n\nRequires the Leiterrunde app for persons, roles and permissions.",
     "homepage": "",
     "licenses": [
@@ -3611,19 +3631,19 @@
     ]
   },
   "leiterrunde_schulungen": {
-    "hash": "sha256-z3FlX0axNX0PEMITNN314LbpQEfJfqPkx/MnXA5ABGE=",
-    "url": "https://github.com/ollimaz/leiterrunde_schulungen/releases/download/v0.0.9/leiterrunde_schulungen-0.0.9.tar.gz",
-    "version": "0.0.9",
-    "description": "Training module of the Leiterrunde suite – requires the Leiterrunde app.\n\nTraining and certificate management:\n\n• Training types with validity periods, hour credits and required flags\n• Training records per person with certificate file upload and approve/reject workflow\n• Group training sessions that create records for all attendees\n• Organisations (organizing body) with typo-tolerant suggestions and an admin list\n• Certificates of conduct (Führungszeugnisse) with issue date and validity tracking\n• Automatic status checks and expiry reminders via background job\n• Per-person training status overview used across the suite\n\nRequires the Leiterrunde app for persons, roles and permissions.",
+    "hash": "sha256-r0D946cqTEs4yb2LF8a5SZqmjRHCUcKg4wafOYEEn98=",
+    "url": "https://github.com/ollimaz/leiterrunde_schulungen/releases/download/v0.0.10/leiterrunde_schulungen-0.0.10.tar.gz",
+    "version": "0.0.10",
+    "description": "Training module of the Leiterrunde suite – requires the Leiterrunde app.\n\nTraining and certificate management:\n\n• Training types with validity periods, hour credits, required flags, self-service submission settings, configurable record form fields and per-type viewer/editor/approver access lists\n• Training records per person with certificate file upload and approve/reject workflow\n• Group training sessions that create records for all attendees\n• Organisations (organizing body) with typo-tolerant suggestions and an admin list\n• Certificates of conduct (Führungszeugnisse) as migration-backed training records with per-record validity\n• Automatic status checks and expiry reminders via background job\n• Per-person training status overview used across the suite\n\nRequires the Leiterrunde app for persons, roles and permissions.",
     "homepage": "",
     "licenses": [
       "agpl"
     ]
   },
   "leiterrunde_veranstaltungen": {
-    "hash": "sha256-/qBO789t4jFBGPSc+UTc01rxuZFKSSG47flmZVSOCYU=",
-    "url": "https://github.com/ollimaz/leiterrunde_veranstaltungen/releases/download/v0.0.8/leiterrunde_veranstaltungen-0.0.8.tar.gz",
-    "version": "0.0.8",
+    "hash": "sha256-OFXf2ds3oLteI9247pwnR45kr7xv8s+C0XK45NQ5L7o=",
+    "url": "https://github.com/ollimaz/leiterrunde_veranstaltungen/releases/download/v0.0.9/leiterrunde_veranstaltungen-0.0.9.tar.gz",
+    "version": "0.0.9",
     "description": "Events module of the Leiterrunde suite – requires the Leiterrunde app.\n\nEvent planning and registration management:\n\n• Events with team roles, team check and linked staff\n• Budget calculation and cost tracking per event\n• Registrations for participants\n• Appointment sync (Termine) to the public website with retry via background job\n• Publish workflow with secret-key settings\n• Backfill of payment obligations to the Finances module\n\nRequires the Leiterrunde app for persons, roles and permissions.",
     "homepage": "",
     "licenses": [
@@ -3641,10 +3661,10 @@
     ]
   },
   "library": {
-    "hash": "sha256-78ZBkigShX4EgWAtDENgE1/avzdJt7IfjatBa9iAfpg=",
-    "url": "https://github.com/utrost/Library/releases/download/v0.5.0/library-0.5.0.tar.gz",
-    "version": "0.5.0",
-    "description": "Library helps you browse, organise and improve books, comics, magazines and papers stored in Nextcloud Files. Search your catalogue, browse covers and authors, create private reading lists, review metadata inferred from filenames, and schedule incremental scans.\n\nLibrary 0.5.0 includes optional book-detail lookup through Open Library, Google Books, DNB and Library of Congress, reviewed bulk metadata changes, and read-only sharing of shelves or selected books with other Nextcloud users. Curation tools include incoming-book review, change history, portable curation archives, linked Files notes, genre hierarchies and classification controls. Nextcloud Search, Smart Picker and Dashboard integrations keep books accessible from other apps.\n\nNormal metadata editing stays in Library. A separate, explicitly confirmed workflow can write selected fields into eligible EPUB and PDF files on writable local filesystem storage, with retained originals and guarded recovery. Remote and encrypted source storage is not supported by that write-back workflow. Library includes readers for supported EPUBs, PDFs and comics, a private OPDS catalogue and optional KOReader progress sync. PDF OCR review can send working copies to FineReader and compare returned text and metadata before accepting a searchable copy. This version targets Nextcloud 33–35.",
+    "hash": "sha256-N2Y/8oYDANqd4xlw3bmMEKJTpADQBu5qdQYDC5Qqawc=",
+    "url": "https://github.com/utrost/Library/releases/download/v0.5.2/library-0.5.2.tar.gz",
+    "version": "0.5.2",
+    "description": "Library helps you browse, organise and improve books, comics, magazines and papers stored in Nextcloud Files. Search your catalogue, browse covers and authors, create private reading lists, review metadata inferred from filenames, and schedule incremental scans.\n\nLibrary 0.5.2 includes optional book-detail lookup through Open Library, Google Books, DNB and Library of Congress, reviewed bulk metadata changes, and read-only sharing of shelves or selected books with other Nextcloud users. Curation tools include incoming-book review, change history, portable curation archives, linked Files notes, genre hierarchies and classification controls. Nextcloud Search, Smart Picker and Dashboard integrations keep books accessible from other apps.\n\nNormal metadata editing stays in Library. A separate, explicitly confirmed workflow can write selected fields into eligible EPUB and PDF files on writable local filesystem storage, with retained originals and guarded recovery. Remote and encrypted source storage is not supported by that write-back workflow. Library includes readers for supported EPUBs, PDFs and comics, a private OPDS catalogue and optional KOReader progress sync. PDF OCR review can send working copies to FineReader and compare returned text and metadata before accepting a searchable copy. This version targets Nextcloud 33–35.",
     "homepage": "https://github.com/utrost/Library",
     "licenses": [
       "AGPL-3.0-or-later"
@@ -3771,9 +3791,9 @@
     ]
   },
   "mail": {
-    "hash": "sha256-FrUw46GOq+/4/ovhAi7bkIBOF+/l5SwWwXYX6hb99F0=",
-    "url": "https://github.com/nextcloud-releases/mail/releases/download/v5.13.6/mail-v5.13.6.tar.gz",
-    "version": "5.13.6",
+    "hash": "sha256-jQBwLMPeEa2/e7Ut9nTLPxnWj5XRb7K2puIsSA2UjjQ=",
+    "url": "https://github.com/nextcloud-releases/mail/releases/download/v5.13.7/mail-v5.13.7.tar.gz",
+    "version": "5.13.7",
     "description": "**💌 A mail app for Nextcloud**\n\n- **🚀 Integration with other Nextcloud apps!** Currently Contacts, Calendar & Files – more to come.\n- **📥 Multiple mail accounts!** Personal and company account? No problem, and a nice unified inbox. Connect any IMAP account.\n- **🔒 Send & receive encrypted mails!** Using the great [Mailvelope](https://mailvelope.com) browser extension.\n- **🙈 We’re not reinventing the wheel!** Based on the great [Horde](https://www.horde.org) libraries.\n- **📬 Want to host your own mail server?** We do not have to reimplement this as you could set up [Mail-in-a-Box](https://mailinabox.email)!\n\n## Ethical AI Rating\n\n### Priority Inbox\n\nPositive:\n* The software for training and inferencing of this model is open source.\n* The model is created and trained on-premises based on the user's own data.\n* The training data is accessible to the user, making it possible to check or correct for bias or optimise the performance and CO2 usage.\n\n### Thread Summaries (opt-in)\n\n**Rating:** 🟢/🟡/🟠/🔴\n\nThe rating depends on the installed text processing backend. See [the rating overview](https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html) for details.\n\nLearn more about the Nextcloud Ethical AI Rating [in our blog](https://nextcloud.com/blog/nextcloud-ethical-ai-rating/).",
     "homepage": "https://github.com/nextcloud/mail#readme",
     "licenses": [
@@ -4018,6 +4038,16 @@
     "homepage": "https://voxcloud.nl",
     "licenses": [
       "AGPL-3.0-or-later"
+    ]
+  },
+  "missivus": {
+    "hash": "sha256-HOYJIrWwe4qzgBvcwgAfpRfzWHzFcbs/EFD0jA1njXw=",
+    "url": "https://github.com/Missivus/missivus-nextcloud/releases/download/v0.3.0/missivus-0.3.0.tar.gz",
+    "version": "0.3.0",
+    "description": "**Send all of Nextcloud's outgoing email — share notifications, password resets, activity digests, admin alerts — through Microsoft Graph using application permissions and one shared mailbox.**\r\n\r\nMicrosoft is retiring basic-authentication SMTP for Microsoft 365 — disabled by default for existing tenants from the end of December 2026, unavailable to new tenants from 2027, with final removal to follow — and Nextcloud's outgoing mail settings only speak SMTP or sendmail. The usual answers are an external relay daemon or a mailer that makes a person click \"Connect\" and then sends as that person. Missivus is neither: OAuth2 client credentials, the `Mail.Send` application permission, and an Exchange scope (RBAC for Applications or an application access policy) that locks the app to a single mailbox. No user account, no license for a shared mailbox, nothing to click, nothing that breaks when someone leaves.\r\n\r\n- Replaces the system mailer for core **and** every app; installing it changes nothing until you switch it on\r\n- Client secret or certificate credentials; tokens cached in Nextcloud's distributed cache\r\n- From is always the configured mailbox — or an alias of it via the optional `from_address` setting, which needs `SendFromAliasEnabled` in Exchange; a user mailbox is the supported setup, because Microsoft does not officially support sending from an alias of a shared mailbox (a differing requested sender is kept as Reply-To and logged)\r\n- Attachments up to Graph's inline ceiling and beyond it via upload sessions\r\n- Optional fallback to Nextcloud's own mailer, **off by default**; every failure is logged loudly, never swallowed\r\n- Whoever triggers a failed email sees a generic message with a reference; the details are in the Nextcloud log and on the settings page under that reference\r\n- Never follows a redirect from Microsoft's endpoints\r\n- Admin settings with a test-email button, `config.php` overrides for every value, and `occ missivus:test` / `occ missivus:status`\r\n- In English, German (informal and formal), French, Italian, Portuguese (Portugal) and Spanish\r\n\r\n**Privacy:** when enabled, this app connects to `login.microsoftonline.com` (to obtain access tokens) and `graph.microsoft.com` (to send mail); attachments of 3 MB or more are uploaded to the Outlook host Microsoft names (`outlook.office.com` or `outlook.office365.com`). No other external service is contacted, and nothing is sent anywhere until you configure and enable it.\r\n\r\nMissivus is free and open source (GPLv3). If you would rather not do the Entra and Exchange setup yourself, [Solvetus](https://solvetus.com) offers paid installation and support.",
+    "homepage": "https://missivus.com/en/nextcloud",
+    "licenses": [
+      "GPL-3.0-or-later"
     ]
   },
   "mjms_pdf_viewer": {
@@ -5113,9 +5143,9 @@
     ]
   },
   "rechnungswerk": {
-    "hash": "sha256-R4yR8xcTlDaC2h3pcg1j4hi7ZL96jbdyrEhtn1Edccg=",
-    "url": "https://github.com/cpcMomentum/rechnungswerk/releases/download/v0.9.3/rechnungswerk-v0.9.3.tar.gz",
-    "version": "0.9.3",
+    "hash": "sha256-zhctnjVkVGlykkb9Jzo+FwsFge5spCy/2smdCkmdKOU=",
+    "url": "https://github.com/cpcMomentum/rechnungswerk/releases/download/v0.10.0/rechnungswerk-v0.10.0.tar.gz",
+    "version": "0.10.0",
     "description": "# RechnungsWerk\n\nSchlanke Nextcloud-App zum Erstellen von Rechnungen und **E-Rechnungen** (ZUGFeRD/EN16931)\nfür deutsche Unternehmen — mit frei wählbarem Empfänger pro Rechnung und automatischer\nÜbergabe an DATEV, ohne den starren Zwang von DATEV Auftragswesen Next.\n\n## Features\n\n- **Rechnungs-Editor** — Positionen mit Menge, Maßeinheit, Einzelpreis und USt-Satz pro Zeile, Live-Summen\n- **ZUGFeRD-Erzeugung** — eine lesbare PDF, die zugleich eine gültige E-Rechnung ist (PDF/A-3 + EN16931-CII-XML)\n- **Festschreibung** — GoBD-konform: Entwurf → festgeschrieben (unveränderbar) → Storno/Gutschrift\n- **DATEV-Übergabe** — automatisch per Upload Mail beim Festschreiben\n- **Kundenversand** — PDF-Download und In-App-Versand mit Empfängerwahl aus Nextcloud-Kontakten\n- **Produktkatalog** — wiederkehrende Leistungen einmal pflegen\n- **Auswertung** — Umsatz nach Jahr, Quartal, Monat oder Woche, nach Rechnungsdatum oder Zahlungseingang, aufgeteilt nach Steuersatz; Export als CSV und PDF\n- **Stammdaten** — Firmendaten, Logo, Standardtexte, Nummernformat, Kleinunternehmer §19\n\n## WerkPlus (optional)\n\nRechnungsWerk ist kostenlos und Open Source (AGPL-3.0-or-later).\nDamit die Werk-Apps gepflegt bleiben, gibt es WerkPlus: Zusatzfunktionen in allen\nWerk-Apps, in RechnungsWerk ab 0.7 der API-Zugang für Automatisierungen. Alle bisherigen\nFunktionen sind ohne Lizenz nutzbar. Unter Verwaltung › WerkPlus lässt sich WerkPlus\n30 Tage kostenlos testen. Mehr dazu auf https://werkwolke.de.\n\nOhne Lizenzschlüssel nimmt die App erst Kontakt zu unserem Server auf, wenn du den\nTestzeitraum startest. Übertragen werden dann eine aus der Nextcloud abgeleitete Kennung\nund die Versionen der aktivierten Werk-Apps, mit Schlüssel zusätzlich der Lizenzschlüssel.\nKeine Rechnungen, keine Kunden.\nIst der Server nicht erreichbar, arbeitet RechnungsWerk normal weiter.",
     "homepage": "",
     "licenses": [
@@ -5360,6 +5390,16 @@
     "homepage": "https://github.com/Glenn-Dandy/ScanToPdf",
     "licenses": [
       "AGPL-3.0-or-later"
+    ]
+  },
+  "schachtrainer": {
+    "hash": "sha256-JRXrzJgNaeYdqGJy1IdwLL290JEbLsybngnMiiiqO+w=",
+    "url": "https://github.com/mahatmaglueck/Schachtrainer/releases/download/v1.28.4/schachtrainer.tar.gz",
+    "version": "1.28.4",
+    "description": "Schachtrainer – a complete chess training center inside your cloud, with a personal coach.\n\n- **Today**: your coach greets you with a short daily plan – at most three exercises, ticked off automatically – and a glimpse of your journey map\n- **Learn openings step by step**: each line in short sections – discover it with Granny Erna, play your first moves with hints, then show Theo you know them by heart; spaced repetition (1 · 3 · 7 · 14 · 30 days) keeps them fresh\n- **Coach**: a skill chart (opening, middlegame, endgame, tactics, safety) from your last 30 games, with trend arrows and a concrete suggestion what to practise next. Five coach characters – from the kind Granny Erna to the iron grandmaster Irina – comment while you play, in their own voice.\n- **Learn**: openings explained move by move, tactics puzzles (Lichess puzzle database, CC0), basic endgames\n- **Practise**: import your Lichess and Chess.com games; they are analysed with Stockfish in the background. Practise **your own mistakes**, grouped by type (hanging pieces, missed mates, overlooked threats, missed tactics). Prepare for a specific opponent.\n- **Play**: characters with different strength, style and sayings – or build bots from real players (with the optional engine)\n- **Friends**: correspondence chess against other users of your Nextcloud, with notifications; paste the game link into Talk and it shows up as a card with the board\n- **Hero's journey**: a story in eight chapters on an illustrated map that changes as you learn, with a travel diary – the coaches are your mentors, the bots your opponents; training, duels, stars, levels and a family leaderboard\n- **Tournaments**: run a club or family tournament under Play → Live – guests join by QR code without an account, a TV view, a shared chess clock, Swiss or round-robin pairings\n- **Gustav's fool's calendar**: 12 quirky days a year (Rubber Duck Day, Thick Sweater Day, World Chess Day, Talk Like a Pirate Day …) as mini chapters with guest characters, funny duel conditions and a sticker album – each sheet is open for one week\n- **Trophies**: achievements, weekly-mission crests and the fool's calendar in one place\n- **Gentle start**: new players are introduced to one feature at a time by the characters of the story; experienced players unlock everything at once\n- **Optional AI coach**: chat about your games using the AI provider of your Nextcloud (Assistant); suggested moves are checked by Stockfish\n\n**Background analysis** of your games: install Stockfish on the server (`apt install stockfish`) or use the Schachtrainer Engine; otherwise games are analysed in the browser. Use system cron for real background work.\n\n**Languages:** fully translated into 11 languages – English, German, French, Spanish, Portuguese, Russian, Dutch, Italian, Polish, Chinese (Simplified) and Japanese, including the story. Admins can improve translations in the settings and suggest them to the project.\n\n**External services:** your browser contacts Lichess (lichess.org) and Chess.com (api.chess.com) only when you import games or show your public ratings.\n\nRuns without Docker. Optionally connect a **Schachtrainer Engine** (Docker/AppAPI, on this or another server) for human-like opponents (Maia) and opponents built from real players.\n\n**Why it exists:** Schachtrainer is my thank-you to Nextcloud and to everyone who makes open source possible. It is meant to belong to everyone: copy it, use it, improve it – and please give your improvements back to the community, just as the AGPL intends. – Rene Wolff, developed with the help of Claude (Anthropic)",
+    "homepage": "https://github.com/mahatmaglueck/Schachtrainer",
+    "licenses": [
+      "agpl"
     ]
   },
   "schoolplanner": {
@@ -5953,9 +5993,9 @@
     ]
   },
   "starrate": {
-    "hash": "sha256-ork+yEK6ERdf53h+BlbGkMx2mnESiGuPZdembSXT0L0=",
-    "url": "https://github.com/merlin1de/StarRate/releases/download/v1.4.5/starrate.tar.gz",
-    "version": "1.4.5",
+    "hash": "sha256-vMpBJc9rJqIOSbO9o1cBBD0lM83iW3WLy3TDrlGpXik=",
+    "url": "https://github.com/merlin1de/StarRate/releases/download/v1.4.6/starrate.tar.gz",
+    "version": "1.4.6",
     "description": "StarRate is a professional photo rating and culling tool for photographers, seamlessly integrated into Nextcloud.\n\nRate photos with 1–5 stars and color labels, flag picks and rejects with keyboard shortcuts, and share a guest gallery link with your client or model. They pick their favorites in the browser — no Nextcloud account required. Leave comments on individual images for feedback rounds, and export the final rating list as CSV when you're done.\n\n**Ratings are written as XMP metadata directly into the JPEG file.** Open it in Lightroom Classic, digiKam, F-Stop or Darktable — the stars are already there. No re-export, no sidecar files.\n\n**Shooting RAW?** Turn on camera RAWs and rate NEF, CR3 & Co. right in the grid — StarRate shows the preview the camera embeds and keeps the ratings in a Lightroom-style XMP sidecar, the RAW itself stays untouched.\n\n**Coming from Lightroom?** Import your existing XMP ratings with one `occ` command — your years of curation travel with you.\n\n**Browse a whole folder tree at once.** Recursive folder view flattens nested directories into a single sortable, filterable grid — perfect for working through an entire shoot week or a multi-event archive without clicking into every subfolder.\n\n**Built for client presentations.** Slideshow mode in the loupe auto-advances through filtered images at a configurable interval — pre-filter to your three-star picks, hand over the keyboard, and let it run.\n\n**Read the workflow guide:** [Nextcloud photo workflow: rate photos in the browser](https://whitespace.de/en/artikel/nextcloud-foto-workflow/)\n\n**Features:**\n- Star ratings (0–5) + color labels (Red/Yellow/Green/Blue/Purple) + Pick/Reject flags\n- **Recursive folder view** — browse an entire folder tree as a flat stream or grouped by folder depth. Opt-in — enable it once under Personal → StarRate. [How it works](https://github.com/merlin1de/starrate/blob/master/docs/recursive-folders.en.md)\n- **Loupe slideshow mode** — auto-advance with configurable interval, ideal for client presentations\n- XMP metadata written into JPEG — Lightroom / Bridge / digiKam compatible\n- **Camera RAW (opt-in)** — NEF, CR2, CR3, ARW, DNG, ORF, RW2, RAF, PEF in grid, loupe and guest galleries, using the preview the camera embeds (no extra server packages); ratings go into Lightroom-style XMP sidecars that follow the RAW on rename, move and delete\n- Configurable XMP label language: Lightroom (German localization) or Bridge / digiKam / English tools\n- Self-healing XMP read on loupe open — externally-edited files (Lightroom, digiKam) sync their new ratings the next time you click into them, no manual `occ` run needed\n- Import existing XMP ratings from Lightroom/digiKam via `occ starrate:import-xmp` (with `--recursive` for whole folder trees)\n- Comments on individual images — for client feedback rounds or personal notes, optional in guest galleries\n- Export the rating list as CSV (filename, stars, color, pick/reject) — download or copy to clipboard\n- Download original images — a single image from the loupe, or the whole selection as a ZIP; available to logged-in users and, per share, to guests\n- Guest share links for clients and models (no Nextcloud login required), with optional password, expiry, and per-share permissions (rate / pick / download / export / comments / recursive)\n- Keyboard shortcuts like Lightroom: 0–5 stars, 6–9 colors, P/X pick/reject, S slideshow\n- Batch rating and batch pick/reject with Shift+click / Ctrl+click / Ctrl+A\n- Combinable filters: stars, color, Pick/Reject, unrated\n- Full-screen loupe view with zoom up to 400%, pan, pinch-to-zoom\n- Dark professional UI theme optimized for photo work\n- English and German",
     "homepage": "https://github.com/merlin1de/starrate",
     "licenses": [
@@ -6033,9 +6073,9 @@
     ]
   },
   "talk_ai": {
-    "hash": "sha256-N/uW8U7r11o1Kd3TuJu6rusV9s8joeZSyKYOlbbvgNE=",
-    "url": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v1.4.0/talk_ai-1.4.0.tar.gz",
-    "version": "1.4.0",
+    "hash": "sha256-EAucuU/1GCgvMXxCrhWhEjus8kRHigKRCuQa5IglC3M=",
+    "url": "https://git.ciepiela.org/dawid/nextcloud-talk-ai/releases/download/v1.4.2/talk_ai-1.4.2.tar.gz",
+    "version": "1.4.2",
     "description": "A bot for Nextcloud Talk that answers with the AI you choose: Claude or Gemini by API key, any OpenAI-compatible server (OpenAI, OpenRouter, Mistral, Ollama, …), Claude Code on the server for a subscription, or Nextcloud's own AI providers. It is named after the AI that answers (Claude, Gemini, …).\n\n- **Its own AI connection**: native tool calls, images and PDFs, web search, prompt caching, a fallback chain, limits per person and server, the use per day; keys encrypted. It can also serve Nextcloud's Assistant, and other clients through an OCS API\n\n- **Reads what you share**: Word, Excel, PowerPoint (with speaker notes), OpenDocument, old .doc/.xls/.ppt, PDF, text, and images, with OCR for photos and scans\n- **Writes files into the chat**: PDF, Word, Excel (with formulas), PowerPoint, OpenDocument, Markdown, CSV, in designed themes with cover pages, contents, callouts, footnotes, formulas, highlighted code, and embedded charts and images\n- **Learning**: summaries, quizzes, and flash cards to print or to import into Anki or Quizlet\n- **Maths**: step by step, with exact calculation, formulas in documents, statistics, and graphs and charts as images\n- **Sources**: reads web pages, searches the web, Wikipedia and scholarly papers, and cites by DOI, ISBN or URL in APA, MLA, Chicago, Harvard, IEEE, DIN 1505-2 and other styles\n- **Subjects**: curve sketching, linear algebra and vectors, chemistry, physics units and constants, genetics and DNA, statistics and hypothesis tests, geography and climate diagrams, music theory, interest and loans, sport science, truth tables and SQL, timelines and mind maps\n- **Exams by the official rules**: grading tables, error index, weighted and combined grades, the Abitur's average, practice exam checks, study plans; requirements read from the official documents\n- **Studies**: university averages by your Prüfungsordnung, measurement uncertainty, numerics, ANOVA and rank tests, pH and equilibria, automata, legal deadlines, formulas typeset as images\n- **Images drawn with code** (with the document sandbox): diagrams, flowcharts, posters, invitations, icons and illustrations as PNG, SVG or WebP, and changes to a shared photo\n- **Art**: the palette of a painting, colour harmonies, value studies and composition grids\n- **Planning**: events, reminders and tasks in your calendar, and .ics files from dates in a PDF or a photo\n- **Presentations** with 15 layouts, modern themes or its own design, and free photos from Wikimedia Commons; research on the web by default\n- Everything runs **with the asking person's rights**: the bot sees only what they may see\n\nEnable the bot in a conversation (conversation settings, Bots). In a conversation with one person it answers every message; with more people, when it is named (@Claude) or replied to. Office formats need Nextcloud Office (Collabora); reading PDFs needs pdftotext, OCR needs Tesseract on the server.",
     "homepage": "https://git.ciepiela.org/dawid/nextcloud-talk-ai",
     "licenses": [
@@ -6423,9 +6463,9 @@
     ]
   },
   "twofactor_admin": {
-    "hash": "sha256-RUwlQUmKDQrUdUpzOYCSiQH4Fq+iIw23tQjwlXPl3Ws=",
-    "url": "https://github.com/nextcloud-releases/twofactor_admin/releases/download/v4.13.0/twofactor_admin-v4.13.0.tar.gz",
-    "version": "4.13.0",
+    "hash": "sha256-M2HP2b3YQoV4gCRJEpN5cksLZKtFm7pJ1CZOqh2AzIA=",
+    "url": "https://github.com/nextcloud-releases/twofactor_admin/releases/download/v4.14.0/twofactor_admin-v4.14.0.tar.gz",
+    "version": "4.14.0",
     "description": "This two-factor auth (2FA) provider for Nextcloud allows admins to generate a one-time\n\t\tcode for users to log into a 2FA protected account. This is helpful in situations where\n\t\tusers have lost access to their other 2FA methods or mandatory 2FA without any previously\n\t\tenabled 2FA provider.",
     "homepage": "",
     "licenses": [
@@ -6973,9 +7013,9 @@
     ]
   },
   "x2mail": {
-    "hash": "sha256-ktk8fzeazx4BjeRBwsh/odUosqwiE47TAmP6IhQwcSE=",
-    "url": "https://github.com/NK-IT-CLOUD/x2mail/releases/download/v0.8.8/x2mail-0.8.8.tar.gz",
-    "version": "0.8.8",
+    "hash": "sha256-NG0tE3P7QIbnVpOxsp7ugeSofvJ3AF7ob1DqHigAO6s=",
+    "url": "https://github.com/NK-IT-CLOUD/x2mail/releases/download/v0.8.9/x2mail-0.8.9.tar.gz",
+    "version": "0.8.9",
     "description": "X2Mail is webmail for Nextcloud with native SSO.\n\nLog in to Nextcloud through your OIDC provider and open Email. X2Mail passes your OIDC token to the mail server via OAuth2 (OAUTHBEARER/XOAUTH2), so users never enter a separate mail password or see a second login form.\n\nX2Mail uses Nextcloud's own APIs. It needs no external services and no database of its own.\n\n### Nextcloud integration\n- Contacts: read, create and edit contacts in all your Nextcloud address books\n- Files: attach files from Nextcloud Files, save emails and attachments there\n- Calendar: add ICS invitations to your calendar, with a warning if the event already exists\n- Dashboard: widget for unread mail, with automatic OIDC token refresh\n- Search: find emails through Nextcloud Unified Search\n- SSO: IMAP access with your OIDC login instead of stored credentials\n\n### Features\n- SSO without extra configuration in X2Mail: OAUTHBEARER and XOAUTH2 are detected automatically and the token is refreshed before it expires\n- Nextcloud admins manage X2Mail in the Nextcloud settings, without a separate admin password\n- Setup wizard with preflight checks for IMAP, SMTP and OIDC, plus token diagnostics\n- Nextcloud theme with light and dark mode\n- Server-side mail filters (Sieve)\n- Multiple sender identities\n- OpenPGP and S/MIME\n- Command line: `occ x2mail:setup`, `occ x2mail:status`\n\n### Setup\n```\nocc x2mail:setup --imap-host mail.example.com --domain example.com --sieve\n```\n\n### Requirements\n- Nextcloud 33 to 35, PHP 8.3+\n- Mail server with OAuth2 SASL (OAUTHBEARER) on IMAP and SMTP submission; tested with Dovecot 2.4+ with Postfix, and with Stalwart 0.16+\n- `user_oidc` with an OIDC provider; tested with Keycloak",
     "homepage": "https://github.com/NK-IT-CLOUD/x2mail",
     "licenses": [
